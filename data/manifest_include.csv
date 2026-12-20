@@ -1,0 +1,736 @@
+clip_id,video_path,text,raw_label,parent_label,include_50,split
+inc_days_and_time_66_sunday_mvi_4586_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/66. Sunday/MVI_4586.MOV,Sunday,66. Sunday,Days_and_Time,False,train
+inc_days_and_time_66_sunday_mvi_4588_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/66. Sunday/MVI_4588.MOV,Sunday,66. Sunday,Days_and_Time,False,dev
+inc_days_and_time_66_sunday_mvi_4589_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/66. Sunday/MVI_4589.MOV,Sunday,66. Sunday,Days_and_Time,False,train
+inc_days_and_time_66_sunday_mvi_4590_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/66. Sunday/MVI_4590.MOV,Sunday,66. Sunday,Days_and_Time,False,train
+inc_days_and_time_66_sunday_mvi_5005_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/66. Sunday/MVI_5005.MOV,Sunday,66. Sunday,Days_and_Time,False,train
+inc_days_and_time_66_sunday_mvi_5006_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/66. Sunday/MVI_5006.MOV,Sunday,66. Sunday,Days_and_Time,False,train
+inc_days_and_time_66_sunday_mvi_5008_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/66. Sunday/MVI_5008.MOV,Sunday,66. Sunday,Days_and_Time,False,test
+inc_days_and_time_66_sunday_mvi_5442_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/66. Sunday/MVI_5442.MOV,Sunday,66. Sunday,Days_and_Time,False,train
+inc_days_and_time_66_sunday_mvi_5443_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/66. Sunday/MVI_5443.MOV,Sunday,66. Sunday,Days_and_Time,False,train
+inc_days_and_time_66_sunday_mvi_5444_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/66. Sunday/MVI_5444.MOV,Sunday,66. Sunday,Days_and_Time,False,train
+inc_days_and_time_66_sunday_mvi_5445_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/66. Sunday/MVI_5445.MOV,Sunday,66. Sunday,Days_and_Time,False,train
+inc_days_and_time_66_sunday_mvi_9139_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/66. Sunday/MVI_9139.MP4,Sunday,66. Sunday,Days_and_Time,False,train
+inc_days_and_time_66_sunday_mvi_9140_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/66. Sunday/MVI_9140.MP4,Sunday,66. Sunday,Days_and_Time,False,train
+inc_days_and_time_66_sunday_mvi_9141_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/66. Sunday/MVI_9141.MP4,Sunday,66. Sunday,Days_and_Time,False,train
+inc_days_and_time_67_monday_mvi_4591_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/67. Monday/MVI_4591.MOV,Monday,67. Monday,Days_and_Time,True,train
+inc_days_and_time_67_monday_mvi_4592_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/67. Monday/MVI_4592.MOV,Monday,67. Monday,Days_and_Time,True,train
+inc_days_and_time_67_monday_mvi_4593_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/67. Monday/MVI_4593.MOV,Monday,67. Monday,Days_and_Time,True,test
+inc_days_and_time_67_monday_mvi_4594_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/67. Monday/MVI_4594.MOV,Monday,67. Monday,Days_and_Time,False,test
+inc_days_and_time_67_monday_mvi_5009_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/67. Monday/MVI_5009.MOV,Monday,67. Monday,Days_and_Time,True,train
+inc_days_and_time_67_monday_mvi_5010_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/67. Monday/MVI_5010.MOV,Monday,67. Monday,Days_and_Time,True,train
+inc_days_and_time_67_monday_mvi_5011_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/67. Monday/MVI_5011.MOV,Monday,67. Monday,Days_and_Time,True,train
+inc_days_and_time_67_monday_mvi_5446_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/67. Monday/MVI_5446.MOV,Monday,67. Monday,Days_and_Time,True,train
+inc_days_and_time_67_monday_mvi_5447_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/67. Monday/MVI_5447.MOV,Monday,67. Monday,Days_and_Time,True,test
+inc_days_and_time_67_monday_mvi_5448_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/67. Monday/MVI_5448.MOV,Monday,67. Monday,Days_and_Time,True,dev
+inc_days_and_time_67_monday_mvi_5449_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/67. Monday/MVI_5449.MOV,Monday,67. Monday,Days_and_Time,False,dev
+inc_days_and_time_67_monday_mvi_9142_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/67. Monday/MVI_9142.MP4,Monday,67. Monday,Days_and_Time,True,train
+inc_days_and_time_67_monday_mvi_9143_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/67. Monday/MVI_9143.MP4,Monday,67. Monday,Days_and_Time,True,train
+inc_days_and_time_67_monday_mvi_9144_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/67. Monday/MVI_9144.MP4,Monday,67. Monday,Days_and_Time,True,train
+inc_days_and_time_68_tuesday_mvi_4595_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/68. Tuesday/MVI_4595.MOV,Tuesday,68. Tuesday,Days_and_Time,False,train
+inc_days_and_time_68_tuesday_mvi_4596_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/68. Tuesday/MVI_4596.MOV,Tuesday,68. Tuesday,Days_and_Time,False,test
+inc_days_and_time_68_tuesday_mvi_4597_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/68. Tuesday/MVI_4597.MOV,Tuesday,68. Tuesday,Days_and_Time,False,train
+inc_days_and_time_68_tuesday_mvi_4598_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/68. Tuesday/MVI_4598.MOV,Tuesday,68. Tuesday,Days_and_Time,False,train
+inc_days_and_time_68_tuesday_mvi_5012_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/68. Tuesday/MVI_5012.MOV,Tuesday,68. Tuesday,Days_and_Time,False,train
+inc_days_and_time_68_tuesday_mvi_5013_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/68. Tuesday/MVI_5013.MOV,Tuesday,68. Tuesday,Days_and_Time,False,train
+inc_days_and_time_68_tuesday_mvi_5014_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/68. Tuesday/MVI_5014.MOV,Tuesday,68. Tuesday,Days_and_Time,False,train
+inc_days_and_time_68_tuesday_mvi_5450_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/68. Tuesday/MVI_5450.MOV,Tuesday,68. Tuesday,Days_and_Time,False,dev
+inc_days_and_time_68_tuesday_mvi_5451_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/68. Tuesday/MVI_5451.MOV,Tuesday,68. Tuesday,Days_and_Time,False,train
+inc_days_and_time_68_tuesday_mvi_5452_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/68. Tuesday/MVI_5452.MOV,Tuesday,68. Tuesday,Days_and_Time,False,train
+inc_days_and_time_68_tuesday_mvi_5453_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/68. Tuesday/MVI_5453.MOV,Tuesday,68. Tuesday,Days_and_Time,False,train
+inc_days_and_time_68_tuesday_mvi_9145_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/68. Tuesday/MVI_9145.MP4,Tuesday,68. Tuesday,Days_and_Time,False,train
+inc_days_and_time_68_tuesday_mvi_9146_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/68. Tuesday/MVI_9146.MP4,Tuesday,68. Tuesday,Days_and_Time,False,train
+inc_days_and_time_68_tuesday_mvi_9147_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/68. Tuesday/MVI_9147.MP4,Tuesday,68. Tuesday,Days_and_Time,False,train
+inc_days_and_time_69_wednesday_mvi_4599_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/69. Wednesday/MVI_4599.MOV,Wednesday,69. Wednesday,Days_and_Time,False,train
+inc_days_and_time_69_wednesday_mvi_4600_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/69. Wednesday/MVI_4600.MOV,Wednesday,69. Wednesday,Days_and_Time,False,test
+inc_days_and_time_69_wednesday_mvi_4601_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/69. Wednesday/MVI_4601.MOV,Wednesday,69. Wednesday,Days_and_Time,False,train
+inc_days_and_time_69_wednesday_mvi_4602_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/69. Wednesday/MVI_4602.MOV,Wednesday,69. Wednesday,Days_and_Time,False,train
+inc_days_and_time_69_wednesday_mvi_5016_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/69. Wednesday/MVI_5016.MOV,Wednesday,69. Wednesday,Days_and_Time,False,train
+inc_days_and_time_69_wednesday_mvi_5017_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/69. Wednesday/MVI_5017.MOV,Wednesday,69. Wednesday,Days_and_Time,False,train
+inc_days_and_time_69_wednesday_mvi_5018_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/69. Wednesday/MVI_5018.MOV,Wednesday,69. Wednesday,Days_and_Time,False,train
+inc_days_and_time_69_wednesday_mvi_5454_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/69. Wednesday/MVI_5454.MOV,Wednesday,69. Wednesday,Days_and_Time,False,train
+inc_days_and_time_69_wednesday_mvi_5455_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/69. Wednesday/MVI_5455.MOV,Wednesday,69. Wednesday,Days_and_Time,False,train
+inc_days_and_time_69_wednesday_mvi_5456_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/69. Wednesday/MVI_5456.MOV,Wednesday,69. Wednesday,Days_and_Time,False,train
+inc_days_and_time_69_wednesday_mvi_5457_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/69. Wednesday/MVI_5457.MOV,Wednesday,69. Wednesday,Days_and_Time,False,train
+inc_days_and_time_69_wednesday_mvi_9148_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/69. Wednesday/MVI_9148.MP4,Wednesday,69. Wednesday,Days_and_Time,False,train
+inc_days_and_time_69_wednesday_mvi_9149_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/69. Wednesday/MVI_9149.MP4,Wednesday,69. Wednesday,Days_and_Time,False,train
+inc_days_and_time_69_wednesday_mvi_9150_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/69. Wednesday/MVI_9150.MP4,Wednesday,69. Wednesday,Days_and_Time,False,dev
+inc_days_and_time_70_thursday_mvi_4603_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/70. Thursday/MVI_4603.MOV,Thursday,70. Thursday,Days_and_Time,False,train
+inc_days_and_time_70_thursday_mvi_4604_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/70. Thursday/MVI_4604.MOV,Thursday,70. Thursday,Days_and_Time,False,train
+inc_days_and_time_70_thursday_mvi_4606_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/70. Thursday/MVI_4606.MOV,Thursday,70. Thursday,Days_and_Time,False,train
+inc_days_and_time_70_thursday_mvi_5019_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/70. Thursday/MVI_5019.MOV,Thursday,70. Thursday,Days_and_Time,False,train
+inc_days_and_time_70_thursday_mvi_5020_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/70. Thursday/MVI_5020.MOV,Thursday,70. Thursday,Days_and_Time,False,train
+inc_days_and_time_70_thursday_mvi_5021_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/70. Thursday/MVI_5021.MOV,Thursday,70. Thursday,Days_and_Time,False,test
+inc_days_and_time_70_thursday_mvi_5458_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/70. Thursday/MVI_5458.MOV,Thursday,70. Thursday,Days_and_Time,False,train
+inc_days_and_time_70_thursday_mvi_5459_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/70. Thursday/MVI_5459.MOV,Thursday,70. Thursday,Days_and_Time,False,train
+inc_days_and_time_70_thursday_mvi_5460_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/70. Thursday/MVI_5460.MOV,Thursday,70. Thursday,Days_and_Time,False,train
+inc_days_and_time_70_thursday_mvi_5461_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/70. Thursday/MVI_5461.MOV,Thursday,70. Thursday,Days_and_Time,False,train
+inc_days_and_time_70_thursday_mvi_9151_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/70. Thursday/MVI_9151.MP4,Thursday,70. Thursday,Days_and_Time,False,train
+inc_days_and_time_70_thursday_mvi_9152_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/70. Thursday/MVI_9152.MP4,Thursday,70. Thursday,Days_and_Time,False,dev
+inc_days_and_time_70_thursday_mvi_9153_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/70. Thursday/MVI_9153.MP4,Thursday,70. Thursday,Days_and_Time,False,train
+inc_days_and_time_71_friday_mvi_4607_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/71. Friday/MVI_4607.MOV,Friday,71. Friday,Days_and_Time,False,train
+inc_days_and_time_71_friday_mvi_4608_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/71. Friday/MVI_4608.MOV,Friday,71. Friday,Days_and_Time,False,train
+inc_days_and_time_71_friday_mvi_4609_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/71. Friday/MVI_4609.MOV,Friday,71. Friday,Days_and_Time,False,test
+inc_days_and_time_71_friday_mvi_4610_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/71. Friday/MVI_4610.MOV,Friday,71. Friday,Days_and_Time,False,train
+inc_days_and_time_71_friday_mvi_5022_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/71. Friday/MVI_5022.MOV,Friday,71. Friday,Days_and_Time,False,train
+inc_days_and_time_71_friday_mvi_5023_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/71. Friday/MVI_5023.MOV,Friday,71. Friday,Days_and_Time,False,train
+inc_days_and_time_71_friday_mvi_5026_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/71. Friday/MVI_5026.MOV,Friday,71. Friday,Days_and_Time,False,train
+inc_days_and_time_71_friday_mvi_5462_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/71. Friday/MVI_5462.MOV,Friday,71. Friday,Days_and_Time,False,dev
+inc_days_and_time_71_friday_mvi_5463_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/71. Friday/MVI_5463.MOV,Friday,71. Friday,Days_and_Time,False,train
+inc_days_and_time_71_friday_mvi_5464_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/71. Friday/MVI_5464.MOV,Friday,71. Friday,Days_and_Time,False,train
+inc_days_and_time_71_friday_mvi_5465_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/71. Friday/MVI_5465.MOV,Friday,71. Friday,Days_and_Time,False,train
+inc_days_and_time_71_friday_mvi_9154_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/71. Friday/MVI_9154.MP4,Friday,71. Friday,Days_and_Time,False,train
+inc_days_and_time_71_friday_mvi_9155_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/71. Friday/MVI_9155.MP4,Friday,71. Friday,Days_and_Time,False,train
+inc_days_and_time_71_friday_mvi_9156_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/71. Friday/MVI_9156.MP4,Friday,71. Friday,Days_and_Time,False,train
+inc_days_and_time_72_saturday_mvi_4611_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/72. Saturday/MVI_4611.MOV,Saturday,72. Saturday,Days_and_Time,False,train
+inc_days_and_time_72_saturday_mvi_4612_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/72. Saturday/MVI_4612.MOV,Saturday,72. Saturday,Days_and_Time,False,train
+inc_days_and_time_72_saturday_mvi_4613_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/72. Saturday/MVI_4613.MOV,Saturday,72. Saturday,Days_and_Time,False,train
+inc_days_and_time_72_saturday_mvi_4614_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/72. Saturday/MVI_4614.MOV,Saturday,72. Saturday,Days_and_Time,False,train
+inc_days_and_time_72_saturday_mvi_5027_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/72. Saturday/MVI_5027.MOV,Saturday,72. Saturday,Days_and_Time,False,dev
+inc_days_and_time_72_saturday_mvi_5028_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/72. Saturday/MVI_5028.MOV,Saturday,72. Saturday,Days_and_Time,False,train
+inc_days_and_time_72_saturday_mvi_5030_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/72. Saturday/MVI_5030.MOV,Saturday,72. Saturday,Days_and_Time,False,train
+inc_days_and_time_72_saturday_mvi_5466_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/72. Saturday/MVI_5466.MOV,Saturday,72. Saturday,Days_and_Time,False,train
+inc_days_and_time_72_saturday_mvi_5467_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/72. Saturday/MVI_5467.MOV,Saturday,72. Saturday,Days_and_Time,False,train
+inc_days_and_time_72_saturday_mvi_5468_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/72. Saturday/MVI_5468.MOV,Saturday,72. Saturday,Days_and_Time,False,train
+inc_days_and_time_72_saturday_mvi_5469_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/72. Saturday/MVI_5469.MOV,Saturday,72. Saturday,Days_and_Time,False,train
+inc_days_and_time_72_saturday_mvi_9157_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/72. Saturday/MVI_9157.MP4,Saturday,72. Saturday,Days_and_Time,False,train
+inc_days_and_time_72_saturday_mvi_9158_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/72. Saturday/MVI_9158.MP4,Saturday,72. Saturday,Days_and_Time,False,test
+inc_days_and_time_72_saturday_mvi_9159_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/72. Saturday/MVI_9159.MP4,Saturday,72. Saturday,Days_and_Time,False,train
+inc_days_and_time_73_today_mvi_4615_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/73. Today/MVI_4615.MOV,Today,73. Today,Days_and_Time,False,train
+inc_days_and_time_73_today_mvi_4616_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/73. Today/MVI_4616.MOV,Today,73. Today,Days_and_Time,False,test
+inc_days_and_time_73_today_mvi_4617_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/73. Today/MVI_4617.MOV,Today,73. Today,Days_and_Time,False,train
+inc_days_and_time_73_today_mvi_4618_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/73. Today/MVI_4618.MOV,Today,73. Today,Days_and_Time,False,train
+inc_days_and_time_73_today_mvi_5031_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/73. Today/MVI_5031.MOV,Today,73. Today,Days_and_Time,False,dev
+inc_days_and_time_73_today_mvi_5032_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/73. Today/MVI_5032.MOV,Today,73. Today,Days_and_Time,False,train
+inc_days_and_time_73_today_mvi_5033_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/73. Today/MVI_5033.MOV,Today,73. Today,Days_and_Time,False,train
+inc_days_and_time_73_today_mvi_5470_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/73. Today/MVI_5470.MOV,Today,73. Today,Days_and_Time,False,train
+inc_days_and_time_73_today_mvi_5471_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/73. Today/MVI_5471.MOV,Today,73. Today,Days_and_Time,False,train
+inc_days_and_time_73_today_mvi_5472_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/73. Today/MVI_5472.MOV,Today,73. Today,Days_and_Time,False,train
+inc_days_and_time_73_today_mvi_5473_mov,data/raw/include/Days_and_Time_1of3/Days_and_Time/73. Today/MVI_5473.MOV,Today,73. Today,Days_and_Time,False,train
+inc_days_and_time_73_today_mvi_9160_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/73. Today/MVI_9160.MP4,Today,73. Today,Days_and_Time,False,train
+inc_days_and_time_73_today_mvi_9161_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/73. Today/MVI_9161.MP4,Today,73. Today,Days_and_Time,False,train
+inc_days_and_time_73_today_mvi_9162_mp4,data/raw/include/Days_and_Time_1of3/Days_and_Time/73. Today/MVI_9162.MP4,Today,73. Today,Days_and_Time,False,train
+inc_days_and_time_74_tomorrow_mvi_4619_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/74. Tomorrow/MVI_4619.MOV,Tomorrow,74. Tomorrow,Days_and_Time,False,train
+inc_days_and_time_74_tomorrow_mvi_4620_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/74. Tomorrow/MVI_4620.MOV,Tomorrow,74. Tomorrow,Days_and_Time,False,train
+inc_days_and_time_74_tomorrow_mvi_4621_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/74. Tomorrow/MVI_4621.MOV,Tomorrow,74. Tomorrow,Days_and_Time,False,train
+inc_days_and_time_74_tomorrow_mvi_4622_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/74. Tomorrow/MVI_4622.MOV,Tomorrow,74. Tomorrow,Days_and_Time,False,train
+inc_days_and_time_74_tomorrow_mvi_5034_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/74. Tomorrow/MVI_5034.MOV,Tomorrow,74. Tomorrow,Days_and_Time,False,train
+inc_days_and_time_74_tomorrow_mvi_5035_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/74. Tomorrow/MVI_5035.MOV,Tomorrow,74. Tomorrow,Days_and_Time,False,train
+inc_days_and_time_74_tomorrow_mvi_5036_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/74. Tomorrow/MVI_5036.MOV,Tomorrow,74. Tomorrow,Days_and_Time,False,train
+inc_days_and_time_74_tomorrow_mvi_5474_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/74. Tomorrow/MVI_5474.MOV,Tomorrow,74. Tomorrow,Days_and_Time,False,train
+inc_days_and_time_74_tomorrow_mvi_5475_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/74. Tomorrow/MVI_5475.MOV,Tomorrow,74. Tomorrow,Days_and_Time,False,train
+inc_days_and_time_74_tomorrow_mvi_5476_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/74. Tomorrow/MVI_5476.MOV,Tomorrow,74. Tomorrow,Days_and_Time,False,train
+inc_days_and_time_74_tomorrow_mvi_5477_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/74. Tomorrow/MVI_5477.MOV,Tomorrow,74. Tomorrow,Days_and_Time,False,test
+inc_days_and_time_74_tomorrow_mvi_9163_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/74. Tomorrow/MVI_9163.MP4,Tomorrow,74. Tomorrow,Days_and_Time,False,train
+inc_days_and_time_74_tomorrow_mvi_9164_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/74. Tomorrow/MVI_9164.MP4,Tomorrow,74. Tomorrow,Days_and_Time,False,dev
+inc_days_and_time_74_tomorrow_mvi_9165_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/74. Tomorrow/MVI_9165.MP4,Tomorrow,74. Tomorrow,Days_and_Time,False,train
+inc_days_and_time_75_yesterday_mvi_4623_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/75. Yesterday/MVI_4623.MOV,Yesterday,75. Yesterday,Days_and_Time,False,train
+inc_days_and_time_75_yesterday_mvi_4624_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/75. Yesterday/MVI_4624.MOV,Yesterday,75. Yesterday,Days_and_Time,False,test
+inc_days_and_time_75_yesterday_mvi_4625_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/75. Yesterday/MVI_4625.MOV,Yesterday,75. Yesterday,Days_and_Time,False,train
+inc_days_and_time_75_yesterday_mvi_4626_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/75. Yesterday/MVI_4626.MOV,Yesterday,75. Yesterday,Days_and_Time,False,train
+inc_days_and_time_75_yesterday_mvi_5037_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/75. Yesterday/MVI_5037.MOV,Yesterday,75. Yesterday,Days_and_Time,False,train
+inc_days_and_time_75_yesterday_mvi_5038_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/75. Yesterday/MVI_5038.MOV,Yesterday,75. Yesterday,Days_and_Time,False,train
+inc_days_and_time_75_yesterday_mvi_5040_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/75. Yesterday/MVI_5040.MOV,Yesterday,75. Yesterday,Days_and_Time,False,train
+inc_days_and_time_75_yesterday_mvi_5478_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/75. Yesterday/MVI_5478.MOV,Yesterday,75. Yesterday,Days_and_Time,False,dev
+inc_days_and_time_75_yesterday_mvi_5479_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/75. Yesterday/MVI_5479.MOV,Yesterday,75. Yesterday,Days_and_Time,False,train
+inc_days_and_time_75_yesterday_mvi_5480_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/75. Yesterday/MVI_5480.MOV,Yesterday,75. Yesterday,Days_and_Time,False,train
+inc_days_and_time_75_yesterday_mvi_5481_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/75. Yesterday/MVI_5481.MOV,Yesterday,75. Yesterday,Days_and_Time,False,train
+inc_days_and_time_75_yesterday_mvi_9166_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/75. Yesterday/MVI_9166.MP4,Yesterday,75. Yesterday,Days_and_Time,False,train
+inc_days_and_time_75_yesterday_mvi_9167_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/75. Yesterday/MVI_9167.MP4,Yesterday,75. Yesterday,Days_and_Time,False,train
+inc_days_and_time_75_yesterday_mvi_9168_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/75. Yesterday/MVI_9168.MP4,Yesterday,75. Yesterday,Days_and_Time,False,train
+inc_days_and_time_76_week_mvi_4627_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/76. Week/MVI_4627.MOV,Week,76. Week,Days_and_Time,False,train
+inc_days_and_time_76_week_mvi_4628_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/76. Week/MVI_4628.MOV,Week,76. Week,Days_and_Time,False,train
+inc_days_and_time_76_week_mvi_4629_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/76. Week/MVI_4629.MOV,Week,76. Week,Days_and_Time,False,train
+inc_days_and_time_76_week_mvi_4630_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/76. Week/MVI_4630.MOV,Week,76. Week,Days_and_Time,False,train
+inc_days_and_time_76_week_mvi_5041_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/76. Week/MVI_5041.MOV,Week,76. Week,Days_and_Time,False,train
+inc_days_and_time_76_week_mvi_5042_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/76. Week/MVI_5042.MOV,Week,76. Week,Days_and_Time,False,train
+inc_days_and_time_76_week_mvi_5043_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/76. Week/MVI_5043.MOV,Week,76. Week,Days_and_Time,False,train
+inc_days_and_time_76_week_mvi_5482_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/76. Week/MVI_5482.MOV,Week,76. Week,Days_and_Time,False,dev
+inc_days_and_time_76_week_mvi_5484_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/76. Week/MVI_5484.MOV,Week,76. Week,Days_and_Time,False,test
+inc_days_and_time_76_week_mvi_5485_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/76. Week/MVI_5485.MOV,Week,76. Week,Days_and_Time,False,train
+inc_days_and_time_76_week_mvi_5486_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/76. Week/MVI_5486.MOV,Week,76. Week,Days_and_Time,False,train
+inc_days_and_time_76_week_mvi_9169_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/76. Week/MVI_9169.MP4,Week,76. Week,Days_and_Time,False,train
+inc_days_and_time_76_week_mvi_9170_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/76. Week/MVI_9170.MP4,Week,76. Week,Days_and_Time,False,train
+inc_days_and_time_76_week_mvi_9171_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/76. Week/MVI_9171.MP4,Week,76. Week,Days_and_Time,False,train
+inc_days_and_time_77_month_mvi_4631_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/77. Month/MVI_4631.MOV,Month,77. Month,Days_and_Time,False,train
+inc_days_and_time_77_month_mvi_4632_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/77. Month/MVI_4632.MOV,Month,77. Month,Days_and_Time,False,train
+inc_days_and_time_77_month_mvi_4633_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/77. Month/MVI_4633.MOV,Month,77. Month,Days_and_Time,False,train
+inc_days_and_time_77_month_mvi_4634_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/77. Month/MVI_4634.MOV,Month,77. Month,Days_and_Time,False,train
+inc_days_and_time_77_month_mvi_5044_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/77. Month/MVI_5044.MOV,Month,77. Month,Days_and_Time,False,train
+inc_days_and_time_77_month_mvi_5045_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/77. Month/MVI_5045.MOV,Month,77. Month,Days_and_Time,False,train
+inc_days_and_time_77_month_mvi_5046_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/77. Month/MVI_5046.MOV,Month,77. Month,Days_and_Time,False,train
+inc_days_and_time_77_month_mvi_5487_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/77. Month/MVI_5487.MOV,Month,77. Month,Days_and_Time,False,test
+inc_days_and_time_77_month_mvi_5488_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/77. Month/MVI_5488.MOV,Month,77. Month,Days_and_Time,False,dev
+inc_days_and_time_77_month_mvi_5489_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/77. Month/MVI_5489.MOV,Month,77. Month,Days_and_Time,False,train
+inc_days_and_time_77_month_mvi_5490_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/77. Month/MVI_5490.MOV,Month,77. Month,Days_and_Time,False,train
+inc_days_and_time_77_month_mvi_9172_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/77. Month/MVI_9172.MP4,Month,77. Month,Days_and_Time,False,train
+inc_days_and_time_77_month_mvi_9173_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/77. Month/MVI_9173.MP4,Month,77. Month,Days_and_Time,False,train
+inc_days_and_time_77_month_mvi_9174_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/77. Month/MVI_9174.MP4,Month,77. Month,Days_and_Time,False,train
+inc_days_and_time_78_year_mvi_4635_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/78. Year/MVI_4635.MOV,Year,78. Year,Days_and_Time,True,test
+inc_days_and_time_78_year_mvi_4636_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/78. Year/MVI_4636.MOV,Year,78. Year,Days_and_Time,True,test
+inc_days_and_time_78_year_mvi_4637_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/78. Year/MVI_4637.MOV,Year,78. Year,Days_and_Time,True,test
+inc_days_and_time_78_year_mvi_4638_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/78. Year/MVI_4638.MOV,Year,78. Year,Days_and_Time,True,test
+inc_days_and_time_78_year_mvi_5047_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/78. Year/MVI_5047.MOV,Year,78. Year,Days_and_Time,True,train
+inc_days_and_time_78_year_mvi_5048_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/78. Year/MVI_5048.MOV,Year,78. Year,Days_and_Time,False,dev
+inc_days_and_time_78_year_mvi_5049_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/78. Year/MVI_5049.MOV,Year,78. Year,Days_and_Time,True,test
+inc_days_and_time_78_year_mvi_5491_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/78. Year/MVI_5491.MOV,Year,78. Year,Days_and_Time,True,train
+inc_days_and_time_78_year_mvi_5492_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/78. Year/MVI_5492.MOV,Year,78. Year,Days_and_Time,True,train
+inc_days_and_time_78_year_mvi_5493_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/78. Year/MVI_5493.MOV,Year,78. Year,Days_and_Time,True,train
+inc_days_and_time_78_year_mvi_5494_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/78. Year/MVI_5494.MOV,Year,78. Year,Days_and_Time,True,test
+inc_days_and_time_78_year_mvi_9175_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/78. Year/MVI_9175.MP4,Year,78. Year,Days_and_Time,True,dev
+inc_days_and_time_78_year_mvi_9176_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/78. Year/MVI_9176.MP4,Year,78. Year,Days_and_Time,True,train
+inc_days_and_time_78_year_mvi_9177_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/78. Year/MVI_9177.MP4,Year,78. Year,Days_and_Time,False,test
+inc_days_and_time_78_year_mvi_9178_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/78. Year/MVI_9178.MP4,Year,78. Year,Days_and_Time,True,train
+inc_days_and_time_79_hour_mvi_4639_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/79. Hour/MVI_4639.MOV,Hour,79. Hour,Days_and_Time,False,test
+inc_days_and_time_79_hour_mvi_4640_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/79. Hour/MVI_4640.MOV,Hour,79. Hour,Days_and_Time,False,train
+inc_days_and_time_79_hour_mvi_4641_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/79. Hour/MVI_4641.MOV,Hour,79. Hour,Days_and_Time,False,train
+inc_days_and_time_79_hour_mvi_4642_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/79. Hour/MVI_4642.MOV,Hour,79. Hour,Days_and_Time,False,train
+inc_days_and_time_79_hour_mvi_5050_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/79. Hour/MVI_5050.MOV,Hour,79. Hour,Days_and_Time,False,train
+inc_days_and_time_79_hour_mvi_5051_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/79. Hour/MVI_5051.MOV,Hour,79. Hour,Days_and_Time,False,dev
+inc_days_and_time_79_hour_mvi_5052_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/79. Hour/MVI_5052.MOV,Hour,79. Hour,Days_and_Time,False,train
+inc_days_and_time_79_hour_mvi_5495_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/79. Hour/MVI_5495.MOV,Hour,79. Hour,Days_and_Time,False,train
+inc_days_and_time_79_hour_mvi_5496_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/79. Hour/MVI_5496.MOV,Hour,79. Hour,Days_and_Time,False,train
+inc_days_and_time_79_hour_mvi_5497_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/79. Hour/MVI_5497.MOV,Hour,79. Hour,Days_and_Time,False,train
+inc_days_and_time_79_hour_mvi_5498_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/79. Hour/MVI_5498.MOV,Hour,79. Hour,Days_and_Time,False,train
+inc_days_and_time_79_hour_mvi_9179_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/79. Hour/MVI_9179.MP4,Hour,79. Hour,Days_and_Time,False,train
+inc_days_and_time_79_hour_mvi_9180_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/79. Hour/MVI_9180.MP4,Hour,79. Hour,Days_and_Time,False,train
+inc_days_and_time_79_hour_mvi_9181_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/79. Hour/MVI_9181.MP4,Hour,79. Hour,Days_and_Time,False,train
+inc_days_and_time_80_minute_mvi_4643_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/80. Minute/MVI_4643.MOV,Minute,80. Minute,Days_and_Time,False,train
+inc_days_and_time_80_minute_mvi_4644_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/80. Minute/MVI_4644.MOV,Minute,80. Minute,Days_and_Time,False,train
+inc_days_and_time_80_minute_mvi_4645_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/80. Minute/MVI_4645.MOV,Minute,80. Minute,Days_and_Time,False,train
+inc_days_and_time_80_minute_mvi_4646_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/80. Minute/MVI_4646.MOV,Minute,80. Minute,Days_and_Time,False,train
+inc_days_and_time_80_minute_mvi_5053_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/80. Minute/MVI_5053.MOV,Minute,80. Minute,Days_and_Time,False,test
+inc_days_and_time_80_minute_mvi_5054_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/80. Minute/MVI_5054.MOV,Minute,80. Minute,Days_and_Time,False,train
+inc_days_and_time_80_minute_mvi_5055_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/80. Minute/MVI_5055.MOV,Minute,80. Minute,Days_and_Time,False,train
+inc_days_and_time_80_minute_mvi_5499_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/80. Minute/MVI_5499.MOV,Minute,80. Minute,Days_and_Time,False,dev
+inc_days_and_time_80_minute_mvi_5500_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/80. Minute/MVI_5500.MOV,Minute,80. Minute,Days_and_Time,False,train
+inc_days_and_time_80_minute_mvi_5501_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/80. Minute/MVI_5501.MOV,Minute,80. Minute,Days_and_Time,False,train
+inc_days_and_time_80_minute_mvi_5502_mov,data/raw/include/Days_and_Time_2of3/Days_and_Time/80. Minute/MVI_5502.MOV,Minute,80. Minute,Days_and_Time,False,train
+inc_days_and_time_80_minute_mvi_9182_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/80. Minute/MVI_9182.MP4,Minute,80. Minute,Days_and_Time,False,train
+inc_days_and_time_80_minute_mvi_9183_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/80. Minute/MVI_9183.MP4,Minute,80. Minute,Days_and_Time,False,train
+inc_days_and_time_80_minute_mvi_9184_mp4,data/raw/include/Days_and_Time_2of3/Days_and_Time/80. Minute/MVI_9184.MP4,Minute,80. Minute,Days_and_Time,False,train
+inc_days_and_time_81_second_mvi_5056_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/81. Second/MVI_5056.MOV,Second,81. Second,Days_and_Time,False,train
+inc_days_and_time_81_second_mvi_5057_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/81. Second/MVI_5057.MOV,Second,81. Second,Days_and_Time,False,train
+inc_days_and_time_81_second_mvi_5058_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/81. Second/MVI_5058.MOV,Second,81. Second,Days_and_Time,False,test
+inc_days_and_time_81_second_mvi_9185_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/81. Second/MVI_9185.MP4,Second,81. Second,Days_and_Time,False,train
+inc_days_and_time_81_second_mvi_9186_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/81. Second/MVI_9186.MP4,Second,81. Second,Days_and_Time,False,train
+inc_days_and_time_81_second_mvi_9187_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/81. Second/MVI_9187.MP4,Second,81. Second,Days_and_Time,False,train
+inc_days_and_time_81_second_mvi_9208_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/81. Second/MVI_9208.MP4,Second,81. Second,Days_and_Time,False,train
+inc_days_and_time_81_second_mvi_9209_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/81. Second/MVI_9209.MP4,Second,81. Second,Days_and_Time,False,train
+inc_days_and_time_81_second_mvi_9210_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/81. Second/MVI_9210.MP4,Second,81. Second,Days_and_Time,False,train
+inc_days_and_time_81_second_mvi_9211_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/81. Second/MVI_9211.MP4,Second,81. Second,Days_and_Time,False,train
+inc_days_and_time_81_second_mvi_9212_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/81. Second/MVI_9212.MP4,Second,81. Second,Days_and_Time,False,train
+inc_days_and_time_81_second_mvi_9213_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/81. Second/MVI_9213.MP4,Second,81. Second,Days_and_Time,False,test
+inc_days_and_time_81_second_mvi_9214_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/81. Second/MVI_9214.MP4,Second,81. Second,Days_and_Time,False,dev
+inc_days_and_time_81_second_mvi_9215_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/81. Second/MVI_9215.MP4,Second,81. Second,Days_and_Time,False,train
+inc_days_and_time_81_second_mvi_9216_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/81. Second/MVI_9216.MP4,Second,81. Second,Days_and_Time,False,train
+inc_days_and_time_82_morning_mvi_4651_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/82. Morning/MVI_4651.MOV,Morning,82. Morning,Days_and_Time,False,test
+inc_days_and_time_82_morning_mvi_4652_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/82. Morning/MVI_4652.MOV,Morning,82. Morning,Days_and_Time,False,train
+inc_days_and_time_82_morning_mvi_4653_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/82. Morning/MVI_4653.MOV,Morning,82. Morning,Days_and_Time,False,train
+inc_days_and_time_82_morning_mvi_4654_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/82. Morning/MVI_4654.MOV,Morning,82. Morning,Days_and_Time,False,train
+inc_days_and_time_82_morning_mvi_5060_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/82. Morning/MVI_5060.MOV,Morning,82. Morning,Days_and_Time,False,train
+inc_days_and_time_82_morning_mvi_5061_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/82. Morning/MVI_5061.MOV,Morning,82. Morning,Days_and_Time,False,train
+inc_days_and_time_82_morning_mvi_5062_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/82. Morning/MVI_5062.MOV,Morning,82. Morning,Days_and_Time,False,train
+inc_days_and_time_82_morning_mvi_5507_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/82. Morning/MVI_5507.MOV,Morning,82. Morning,Days_and_Time,False,train
+inc_days_and_time_82_morning_mvi_5508_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/82. Morning/MVI_5508.MOV,Morning,82. Morning,Days_and_Time,False,train
+inc_days_and_time_82_morning_mvi_5509_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/82. Morning/MVI_5509.MOV,Morning,82. Morning,Days_and_Time,False,train
+inc_days_and_time_82_morning_mvi_5510_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/82. Morning/MVI_5510.MOV,Morning,82. Morning,Days_and_Time,False,train
+inc_days_and_time_82_morning_mvi_9188_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/82. Morning/MVI_9188.MP4,Morning,82. Morning,Days_and_Time,False,dev
+inc_days_and_time_82_morning_mvi_9189_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/82. Morning/MVI_9189.MP4,Morning,82. Morning,Days_and_Time,False,train
+inc_days_and_time_82_morning_mvi_9190_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/82. Morning/MVI_9190.MP4,Morning,82. Morning,Days_and_Time,False,train
+inc_days_and_time_83_afternoon_mvi_4655_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/83. Afternoon/MVI_4655.MOV,Afternoon,83. Afternoon,Days_and_Time,False,train
+inc_days_and_time_83_afternoon_mvi_4656_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/83. Afternoon/MVI_4656.MOV,Afternoon,83. Afternoon,Days_and_Time,False,train
+inc_days_and_time_83_afternoon_mvi_4657_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/83. Afternoon/MVI_4657.MOV,Afternoon,83. Afternoon,Days_and_Time,False,train
+inc_days_and_time_83_afternoon_mvi_4658_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/83. Afternoon/MVI_4658.MOV,Afternoon,83. Afternoon,Days_and_Time,False,train
+inc_days_and_time_83_afternoon_mvi_5063_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/83. Afternoon/MVI_5063.MOV,Afternoon,83. Afternoon,Days_and_Time,False,train
+inc_days_and_time_83_afternoon_mvi_5064_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/83. Afternoon/MVI_5064.MOV,Afternoon,83. Afternoon,Days_and_Time,False,train
+inc_days_and_time_83_afternoon_mvi_5065_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/83. Afternoon/MVI_5065.MOV,Afternoon,83. Afternoon,Days_and_Time,False,train
+inc_days_and_time_83_afternoon_mvi_5511_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/83. Afternoon/MVI_5511.MOV,Afternoon,83. Afternoon,Days_and_Time,False,dev
+inc_days_and_time_83_afternoon_mvi_5512_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/83. Afternoon/MVI_5512.MOV,Afternoon,83. Afternoon,Days_and_Time,False,train
+inc_days_and_time_83_afternoon_mvi_5513_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/83. Afternoon/MVI_5513.MOV,Afternoon,83. Afternoon,Days_and_Time,False,train
+inc_days_and_time_83_afternoon_mvi_5514_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/83. Afternoon/MVI_5514.MOV,Afternoon,83. Afternoon,Days_and_Time,False,test
+inc_days_and_time_83_afternoon_mvi_9191_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/83. Afternoon/MVI_9191.MP4,Afternoon,83. Afternoon,Days_and_Time,False,train
+inc_days_and_time_83_afternoon_mvi_9192_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/83. Afternoon/MVI_9192.MP4,Afternoon,83. Afternoon,Days_and_Time,False,train
+inc_days_and_time_83_afternoon_mvi_9193_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/83. Afternoon/MVI_9193.MP4,Afternoon,83. Afternoon,Days_and_Time,False,train
+inc_days_and_time_84_evening_mvi_4659_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/84. Evening/MVI_4659.MOV,Evening,84. Evening,Days_and_Time,False,train
+inc_days_and_time_84_evening_mvi_4660_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/84. Evening/MVI_4660.MOV,Evening,84. Evening,Days_and_Time,False,train
+inc_days_and_time_84_evening_mvi_4661_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/84. Evening/MVI_4661.MOV,Evening,84. Evening,Days_and_Time,False,train
+inc_days_and_time_84_evening_mvi_4662_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/84. Evening/MVI_4662.MOV,Evening,84. Evening,Days_and_Time,False,train
+inc_days_and_time_84_evening_mvi_5070_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/84. Evening/MVI_5070.MOV,Evening,84. Evening,Days_and_Time,False,train
+inc_days_and_time_84_evening_mvi_5071_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/84. Evening/MVI_5071.MOV,Evening,84. Evening,Days_and_Time,False,train
+inc_days_and_time_84_evening_mvi_5072_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/84. Evening/MVI_5072.MOV,Evening,84. Evening,Days_and_Time,False,test
+inc_days_and_time_84_evening_mvi_5515_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/84. Evening/MVI_5515.MOV,Evening,84. Evening,Days_and_Time,False,train
+inc_days_and_time_84_evening_mvi_5517_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/84. Evening/MVI_5517.MOV,Evening,84. Evening,Days_and_Time,False,dev
+inc_days_and_time_84_evening_mvi_5518_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/84. Evening/MVI_5518.MOV,Evening,84. Evening,Days_and_Time,False,train
+inc_days_and_time_84_evening_mvi_5519_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/84. Evening/MVI_5519.MOV,Evening,84. Evening,Days_and_Time,False,train
+inc_days_and_time_84_evening_mvi_9194_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/84. Evening/MVI_9194.MP4,Evening,84. Evening,Days_and_Time,False,train
+inc_days_and_time_84_evening_mvi_9195_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/84. Evening/MVI_9195.MP4,Evening,84. Evening,Days_and_Time,False,train
+inc_days_and_time_84_evening_mvi_9196_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/84. Evening/MVI_9196.MP4,Evening,84. Evening,Days_and_Time,False,train
+inc_days_and_time_85_night_mvi_4663_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/85. Night/MVI_4663.MOV,Night,85. Night,Days_and_Time,False,train
+inc_days_and_time_85_night_mvi_4664_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/85. Night/MVI_4664.MOV,Night,85. Night,Days_and_Time,False,train
+inc_days_and_time_85_night_mvi_4665_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/85. Night/MVI_4665.MOV,Night,85. Night,Days_and_Time,False,train
+inc_days_and_time_85_night_mvi_4666_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/85. Night/MVI_4666.MOV,Night,85. Night,Days_and_Time,False,test
+inc_days_and_time_85_night_mvi_5073_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/85. Night/MVI_5073.MOV,Night,85. Night,Days_and_Time,False,train
+inc_days_and_time_85_night_mvi_5074_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/85. Night/MVI_5074.MOV,Night,85. Night,Days_and_Time,False,train
+inc_days_and_time_85_night_mvi_5076_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/85. Night/MVI_5076.MOV,Night,85. Night,Days_and_Time,False,train
+inc_days_and_time_85_night_mvi_5520_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/85. Night/MVI_5520.MOV,Night,85. Night,Days_and_Time,False,train
+inc_days_and_time_85_night_mvi_5521_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/85. Night/MVI_5521.MOV,Night,85. Night,Days_and_Time,False,train
+inc_days_and_time_85_night_mvi_5522_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/85. Night/MVI_5522.MOV,Night,85. Night,Days_and_Time,False,train
+inc_days_and_time_85_night_mvi_5523_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/85. Night/MVI_5523.MOV,Night,85. Night,Days_and_Time,False,train
+inc_days_and_time_85_night_mvi_9197_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/85. Night/MVI_9197.MP4,Night,85. Night,Days_and_Time,False,train
+inc_days_and_time_85_night_mvi_9198_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/85. Night/MVI_9198.MP4,Night,85. Night,Days_and_Time,False,dev
+inc_days_and_time_85_night_mvi_9199_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/85. Night/MVI_9199.MP4,Night,85. Night,Days_and_Time,False,train
+inc_days_and_time_85_night_mvi_9200_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/85. Night/MVI_9200.MP4,Night,85. Night,Days_and_Time,False,train
+inc_days_and_time_86_time_mvi_4667_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/86. Time/MVI_4667.MOV,Time,86. Time,Days_and_Time,True,train
+inc_days_and_time_86_time_mvi_4668_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/86. Time/MVI_4668.MOV,Time,86. Time,Days_and_Time,True,train
+inc_days_and_time_86_time_mvi_4669_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/86. Time/MVI_4669.MOV,Time,86. Time,Days_and_Time,True,train
+inc_days_and_time_86_time_mvi_4670_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/86. Time/MVI_4670.MOV,Time,86. Time,Days_and_Time,True,train
+inc_days_and_time_86_time_mvi_5077_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/86. Time/MVI_5077.MOV,Time,86. Time,Days_and_Time,True,test
+inc_days_and_time_86_time_mvi_5078_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/86. Time/MVI_5078.MOV,Time,86. Time,Days_and_Time,True,train
+inc_days_and_time_86_time_mvi_5079_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/86. Time/MVI_5079.MOV,Time,86. Time,Days_and_Time,True,train
+inc_days_and_time_86_time_mvi_5524_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/86. Time/MVI_5524.MOV,Time,86. Time,Days_and_Time,True,train
+inc_days_and_time_86_time_mvi_5525_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/86. Time/MVI_5525.MOV,Time,86. Time,Days_and_Time,True,test
+inc_days_and_time_86_time_mvi_5526_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/86. Time/MVI_5526.MOV,Time,86. Time,Days_and_Time,True,train
+inc_days_and_time_86_time_mvi_5527_mov,data/raw/include/Days_and_Time_3of3/Days_and_Time/86. Time/MVI_5527.MOV,Time,86. Time,Days_and_Time,True,test
+inc_days_and_time_86_time_mvi_9201_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/86. Time/MVI_9201.MP4,Time,86. Time,Days_and_Time,True,train
+inc_days_and_time_86_time_mvi_9202_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/86. Time/MVI_9202.MP4,Time,86. Time,Days_and_Time,False,test
+inc_days_and_time_86_time_mvi_9203_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/86. Time/MVI_9203.MP4,Time,86. Time,Days_and_Time,True,train
+inc_days_and_time_86_time_mvi_9204_mp4,data/raw/include/Days_and_Time_3of3/Days_and_Time/86. Time/MVI_9204.MP4,Time,86. Time,Days_and_Time,False,dev
+inc_greetings_48_hello_mvi_0029_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_0029.MOV,Hello,48. Hello,Greetings,False,test
+inc_greetings_48_hello_mvi_0030_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_0030.MOV,Hello,48. Hello,Greetings,True,test
+inc_greetings_48_hello_mvi_0031_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_0031.MOV,Hello,48. Hello,Greetings,True,test
+inc_greetings_48_hello_mvi_0032_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_0032.MOV,Hello,48. Hello,Greetings,True,train
+inc_greetings_48_hello_mvi_0037_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_0037.MOV,Hello,48. Hello,Greetings,True,train
+inc_greetings_48_hello_mvi_0038_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_0038.MOV,Hello,48. Hello,Greetings,True,train
+inc_greetings_48_hello_mvi_0039_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_0039.MOV,Hello,48. Hello,Greetings,False,dev
+inc_greetings_48_hello_mvi_0089_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_0089.MOV,Hello,48. Hello,Greetings,True,train
+inc_greetings_48_hello_mvi_0090_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_0090.MOV,Hello,48. Hello,Greetings,True,train
+inc_greetings_48_hello_mvi_0091_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_0091.MOV,Hello,48. Hello,Greetings,True,test
+inc_greetings_48_hello_mvi_9914_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_9914.MOV,Hello,48. Hello,Greetings,False,test
+inc_greetings_48_hello_mvi_9915_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_9915.MOV,Hello,48. Hello,Greetings,True,test
+inc_greetings_48_hello_mvi_9916_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_9916.MOV,Hello,48. Hello,Greetings,True,train
+inc_greetings_48_hello_mvi_9917_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_9917.MOV,Hello,48. Hello,Greetings,True,train
+inc_greetings_48_hello_mvi_9954_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_9954.MOV,Hello,48. Hello,Greetings,True,train
+inc_greetings_48_hello_mvi_9955_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_9955.MOV,Hello,48. Hello,Greetings,True,train
+inc_greetings_48_hello_mvi_9956_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_9956.MOV,Hello,48. Hello,Greetings,False,test
+inc_greetings_48_hello_mvi_9957_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_9957.MOV,Hello,48. Hello,Greetings,True,test
+inc_greetings_48_hello_mvi_9982_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_9982.MOV,Hello,48. Hello,Greetings,True,test
+inc_greetings_48_hello_mvi_9983_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_9983.MOV,Hello,48. Hello,Greetings,False,test
+inc_greetings_48_hello_mvi_9984_mov,data/raw/include/Greetings_1of2/Greetings/48. Hello/MVI_9984.MOV,Hello,48. Hello,Greetings,False,dev
+inc_greetings_49_how_are_you_mvi_0033_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_0033.MOV,How are you,49. How are you,Greetings,False,test
+inc_greetings_49_how_are_you_mvi_0034_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_0034.MOV,How are you,49. How are you,Greetings,False,train
+inc_greetings_49_how_are_you_mvi_0035_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_0035.MOV,How are you,49. How are you,Greetings,False,train
+inc_greetings_49_how_are_you_mvi_0036_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_0036.MOV,How are you,49. How are you,Greetings,False,train
+inc_greetings_49_how_are_you_mvi_0040_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_0040.MOV,How are you,49. How are you,Greetings,False,train
+inc_greetings_49_how_are_you_mvi_0041_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_0041.MOV,How are you,49. How are you,Greetings,False,test
+inc_greetings_49_how_are_you_mvi_0042_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_0042.MOV,How are you,49. How are you,Greetings,False,train
+inc_greetings_49_how_are_you_mvi_0092_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_0092.MOV,How are you,49. How are you,Greetings,False,train
+inc_greetings_49_how_are_you_mvi_0093_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_0093.MOV,How are you,49. How are you,Greetings,False,train
+inc_greetings_49_how_are_you_mvi_0094_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_0094.MOV,How are you,49. How are you,Greetings,False,train
+inc_greetings_49_how_are_you_mvi_9918_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_9918.MOV,How are you,49. How are you,Greetings,False,train
+inc_greetings_49_how_are_you_mvi_9919_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_9919.MOV,How are you,49. How are you,Greetings,False,train
+inc_greetings_49_how_are_you_mvi_9920_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_9920.MOV,How are you,49. How are you,Greetings,False,test
+inc_greetings_49_how_are_you_mvi_9921_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_9921.MOV,How are you,49. How are you,Greetings,False,train
+inc_greetings_49_how_are_you_mvi_9959_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_9959.MOV,How are you,49. How are you,Greetings,False,test
+inc_greetings_49_how_are_you_mvi_9960_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_9960.MOV,How are you,49. How are you,Greetings,False,train
+inc_greetings_49_how_are_you_mvi_9961_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_9961.MOV,How are you,49. How are you,Greetings,False,train
+inc_greetings_49_how_are_you_mvi_9962_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_9962.MOV,How are you,49. How are you,Greetings,False,dev
+inc_greetings_49_how_are_you_mvi_9985_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_9985.MOV,How are you,49. How are you,Greetings,False,train
+inc_greetings_49_how_are_you_mvi_9986_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_9986.MOV,How are you,49. How are you,Greetings,False,train
+inc_greetings_49_how_are_you_mvi_9987_mov,data/raw/include/Greetings_1of2/Greetings/49. How are you/MVI_9987.MOV,How are you,49. How are you,Greetings,False,dev
+inc_greetings_50_alright_mvi_0037_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_0037.MOV,Alright,50. Alright,Greetings,False,train
+inc_greetings_50_alright_mvi_0038_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_0038.MOV,Alright,50. Alright,Greetings,False,train
+inc_greetings_50_alright_mvi_0039_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_0039.MOV,Alright,50. Alright,Greetings,False,dev
+inc_greetings_50_alright_mvi_0040_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_0040.MOV,Alright,50. Alright,Greetings,False,train
+inc_greetings_50_alright_mvi_0043_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_0043.MOV,Alright,50. Alright,Greetings,False,train
+inc_greetings_50_alright_mvi_0044_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_0044.MOV,Alright,50. Alright,Greetings,False,test
+inc_greetings_50_alright_mvi_0045_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_0045.MOV,Alright,50. Alright,Greetings,False,test
+inc_greetings_50_alright_mvi_0095_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_0095.MOV,Alright,50. Alright,Greetings,False,train
+inc_greetings_50_alright_mvi_0096_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_0096.MOV,Alright,50. Alright,Greetings,False,train
+inc_greetings_50_alright_mvi_0097_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_0097.MOV,Alright,50. Alright,Greetings,False,train
+inc_greetings_50_alright_mvi_9923_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_9923.MOV,Alright,50. Alright,Greetings,False,train
+inc_greetings_50_alright_mvi_9924_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_9924.MOV,Alright,50. Alright,Greetings,False,test
+inc_greetings_50_alright_mvi_9925_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_9925.MOV,Alright,50. Alright,Greetings,False,train
+inc_greetings_50_alright_mvi_9926_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_9926.MOV,Alright,50. Alright,Greetings,False,train
+inc_greetings_50_alright_mvi_9963_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_9963.MOV,Alright,50. Alright,Greetings,False,train
+inc_greetings_50_alright_mvi_9964_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_9964.MOV,Alright,50. Alright,Greetings,False,train
+inc_greetings_50_alright_mvi_9965_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_9965.MOV,Alright,50. Alright,Greetings,False,train
+inc_greetings_50_alright_mvi_9966_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_9966.MOV,Alright,50. Alright,Greetings,False,train
+inc_greetings_50_alright_mvi_9988_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_9988.MOV,Alright,50. Alright,Greetings,False,dev
+inc_greetings_50_alright_mvi_9989_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_9989.MOV,Alright,50. Alright,Greetings,False,test
+inc_greetings_50_alright_mvi_9990_mov,data/raw/include/Greetings_1of2/Greetings/50. Alright/MVI_9990.MOV,Alright,50. Alright,Greetings,False,train
+inc_greetings_51_good_morning_mvi_0042_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_0042.MOV,Good Morning,51. Good Morning,Greetings,True,train
+inc_greetings_51_good_morning_mvi_0043_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_0043.MOV,Good Morning,51. Good Morning,Greetings,False,test
+inc_greetings_51_good_morning_mvi_0044_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_0044.MOV,Good Morning,51. Good Morning,Greetings,True,dev
+inc_greetings_51_good_morning_mvi_0045_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_0045.MOV,Good Morning,51. Good Morning,Greetings,True,train
+inc_greetings_51_good_morning_mvi_0046_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_0046.MOV,Good Morning,51. Good Morning,Greetings,True,train
+inc_greetings_51_good_morning_mvi_0047_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_0047.MOV,Good Morning,51. Good Morning,Greetings,True,train
+inc_greetings_51_good_morning_mvi_0048_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_0048.MOV,Good Morning,51. Good Morning,Greetings,True,train
+inc_greetings_51_good_morning_mvi_0098_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_0098.MOV,Good Morning,51. Good Morning,Greetings,True,train
+inc_greetings_51_good_morning_mvi_0099_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_0099.MOV,Good Morning,51. Good Morning,Greetings,False,test
+inc_greetings_51_good_morning_mvi_0100_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_0100.MOV,Good Morning,51. Good Morning,Greetings,True,train
+inc_greetings_51_good_morning_mvi_9932_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_9932.MOV,Good Morning,51. Good Morning,Greetings,True,train
+inc_greetings_51_good_morning_mvi_9933_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_9933.MOV,Good Morning,51. Good Morning,Greetings,True,train
+inc_greetings_51_good_morning_mvi_9934_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_9934.MOV,Good Morning,51. Good Morning,Greetings,False,test
+inc_greetings_51_good_morning_mvi_9935_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_9935.MOV,Good Morning,51. Good Morning,Greetings,False,dev
+inc_greetings_51_good_morning_mvi_9968_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_9968.MOV,Good Morning,51. Good Morning,Greetings,True,train
+inc_greetings_51_good_morning_mvi_9969_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_9969.MOV,Good Morning,51. Good Morning,Greetings,True,test
+inc_greetings_51_good_morning_mvi_9970_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_9970.MOV,Good Morning,51. Good Morning,Greetings,True,train
+inc_greetings_51_good_morning_mvi_9971_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_9971.MOV,Good Morning,51. Good Morning,Greetings,True,test
+inc_greetings_51_good_morning_mvi_9991_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_9991.MOV,Good Morning,51. Good Morning,Greetings,True,train
+inc_greetings_51_good_morning_mvi_9992_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_9992.MOV,Good Morning,51. Good Morning,Greetings,False,test
+inc_greetings_51_good_morning_mvi_9993_mov,data/raw/include/Greetings_1of2/Greetings/51. Good Morning/MVI_9993.MOV,Good Morning,51. Good Morning,Greetings,True,test
+inc_greetings_52_good_afternoon_mvi_0046_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_0046.MOV,Good afternoon,52. Good afternoon,Greetings,False,train
+inc_greetings_52_good_afternoon_mvi_0047_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_0047.MOV,Good afternoon,52. Good afternoon,Greetings,False,train
+inc_greetings_52_good_afternoon_mvi_0048_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_0048.MOV,Good afternoon,52. Good afternoon,Greetings,False,train
+inc_greetings_52_good_afternoon_mvi_0049_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_0049.MOV,Good afternoon,52. Good afternoon,Greetings,False,train
+inc_greetings_52_good_afternoon_mvi_0050_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_0050.MOV,Good afternoon,52. Good afternoon,Greetings,False,train
+inc_greetings_52_good_afternoon_mvi_0050_1_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_0050_ (1).MOV,Good afternoon,52. Good afternoon,Greetings,False,test
+inc_greetings_52_good_afternoon_mvi_0050_2_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_0050_ (2).MOV,Good afternoon,52. Good afternoon,Greetings,False,test
+inc_greetings_52_good_afternoon_mvi_0051_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_0051.MOV,Good afternoon,52. Good afternoon,Greetings,False,test
+inc_greetings_52_good_afternoon_mvi_0101_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_0101.MOV,Good afternoon,52. Good afternoon,Greetings,False,train
+inc_greetings_52_good_afternoon_mvi_0102_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_0102.MOV,Good afternoon,52. Good afternoon,Greetings,False,train
+inc_greetings_52_good_afternoon_mvi_0103_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_0103.MOV,Good afternoon,52. Good afternoon,Greetings,False,train
+inc_greetings_52_good_afternoon_mvi_9936_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_9936.MOV,Good afternoon,52. Good afternoon,Greetings,False,dev
+inc_greetings_52_good_afternoon_mvi_9937_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_9937.MOV,Good afternoon,52. Good afternoon,Greetings,False,dev
+inc_greetings_52_good_afternoon_mvi_9938_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_9938.MOV,Good afternoon,52. Good afternoon,Greetings,False,test
+inc_greetings_52_good_afternoon_mvi_9939_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_9939.MOV,Good afternoon,52. Good afternoon,Greetings,False,train
+inc_greetings_52_good_afternoon_mvi_9972_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_9972.MOV,Good afternoon,52. Good afternoon,Greetings,False,test
+inc_greetings_52_good_afternoon_mvi_9973_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_9973.MOV,Good afternoon,52. Good afternoon,Greetings,False,train
+inc_greetings_52_good_afternoon_mvi_9974_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_9974.MOV,Good afternoon,52. Good afternoon,Greetings,False,train
+inc_greetings_52_good_afternoon_mvi_9975_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_9975.MOV,Good afternoon,52. Good afternoon,Greetings,False,train
+inc_greetings_52_good_afternoon_mvi_9994_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_9994.MOV,Good afternoon,52. Good afternoon,Greetings,False,test
+inc_greetings_52_good_afternoon_mvi_9995_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_9995.MOV,Good afternoon,52. Good afternoon,Greetings,False,train
+inc_greetings_52_good_afternoon_mvi_9996_mov,data/raw/include/Greetings_1of2/Greetings/52. Good afternoon/MVI_9996.MOV,Good afternoon,52. Good afternoon,Greetings,False,train
+inc_greetings_53_good_evening_mvi_0001_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_0001.MOV,Good evening,53. Good evening,Greetings,False,train
+inc_greetings_53_good_evening_mvi_0052_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_0052.MOV,Good evening,53. Good evening,Greetings,False,test
+inc_greetings_53_good_evening_mvi_0053_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_0053.MOV,Good evening,53. Good evening,Greetings,False,dev
+inc_greetings_53_good_evening_mvi_0054_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_0054.MOV,Good evening,53. Good evening,Greetings,False,train
+inc_greetings_53_good_evening_mvi_0055_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_0055.MOV,Good evening,53. Good evening,Greetings,False,train
+inc_greetings_53_good_evening_mvi_005_4_1_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_005_4 (1).MOV,Good evening,53. Good evening,Greetings,False,test
+inc_greetings_53_good_evening_mvi_005_4_2_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_005_4 (2).MOV,Good evening,53. Good evening,Greetings,False,test
+inc_greetings_53_good_evening_mvi_005_4_3_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_005_4 (3).MOV,Good evening,53. Good evening,Greetings,False,test
+inc_greetings_53_good_evening_mvi_0105_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_0105.MOV,Good evening,53. Good evening,Greetings,False,test
+inc_greetings_53_good_evening_mvi_0106_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_0106.MOV,Good evening,53. Good evening,Greetings,False,train
+inc_greetings_53_good_evening_mvi_0107_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_0107.MOV,Good evening,53. Good evening,Greetings,False,train
+inc_greetings_53_good_evening_mvi_9940_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_9940.MOV,Good evening,53. Good evening,Greetings,False,train
+inc_greetings_53_good_evening_mvi_9941_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_9941.MOV,Good evening,53. Good evening,Greetings,False,test
+inc_greetings_53_good_evening_mvi_9942_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_9942.MOV,Good evening,53. Good evening,Greetings,False,train
+inc_greetings_53_good_evening_mvi_9943_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_9943.MOV,Good evening,53. Good evening,Greetings,False,train
+inc_greetings_53_good_evening_mvi_9976_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_9976.MOV,Good evening,53. Good evening,Greetings,False,test
+inc_greetings_53_good_evening_mvi_9977_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_9977.MOV,Good evening,53. Good evening,Greetings,False,train
+inc_greetings_53_good_evening_mvi_9978_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_9978.MOV,Good evening,53. Good evening,Greetings,False,train
+inc_greetings_53_good_evening_mvi_9979_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_9979.MOV,Good evening,53. Good evening,Greetings,False,train
+inc_greetings_53_good_evening_mvi_9998_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_9998.MOV,Good evening,53. Good evening,Greetings,False,train
+inc_greetings_53_good_evening_mvi_9999_mov,data/raw/include/Greetings_2of2/Greetings/53. Good evening/MVI_9999.MOV,Good evening,53. Good evening,Greetings,False,train
+inc_greetings_54_good_night_mvi_0002_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_0002.MOV,Good night,54. Good night,Greetings,False,train
+inc_greetings_54_good_night_mvi_0003_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_0003.MOV,Good night,54. Good night,Greetings,False,train
+inc_greetings_54_good_night_mvi_0004_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_0004.MOV,Good night,54. Good night,Greetings,False,dev
+inc_greetings_54_good_night_mvi_0055_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_0055.MOV,Good night,54. Good night,Greetings,False,dev
+inc_greetings_54_good_night_mvi_0056_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_0056.MOV,Good night,54. Good night,Greetings,False,train
+inc_greetings_54_good_night_mvi_0057_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_0057.MOV,Good night,54. Good night,Greetings,False,train
+inc_greetings_54_good_night_mvi_0058_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_0058.MOV,Good night,54. Good night,Greetings,False,train
+inc_greetings_54_good_night_mvi_0059_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_0059.MOV,Good night,54. Good night,Greetings,False,train
+inc_greetings_54_good_night_mvi_005_6_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_005_6.MOV,Good night,54. Good night,Greetings,False,train
+inc_greetings_54_good_night_mvi_0108_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_0108.MOV,Good night,54. Good night,Greetings,False,test
+inc_greetings_54_good_night_mvi_0109_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_0109.MOV,Good night,54. Good night,Greetings,False,train
+inc_greetings_54_good_night_mvi_0110_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_0110.MOV,Good night,54. Good night,Greetings,False,train
+inc_greetings_54_good_night_mvi_9944_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_9944.MOV,Good night,54. Good night,Greetings,False,train
+inc_greetings_54_good_night_mvi_9945_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_9945.MOV,Good night,54. Good night,Greetings,False,train
+inc_greetings_54_good_night_mvi_9946_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_9946.MOV,Good night,54. Good night,Greetings,False,test
+inc_greetings_54_good_night_mvi_9947_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_9947.MOV,Good night,54. Good night,Greetings,False,test
+inc_greetings_54_good_night_mvi_9980_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_9980.MOV,Good night,54. Good night,Greetings,False,train
+inc_greetings_54_good_night_mvi_9981_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_9981.MOV,Good night,54. Good night,Greetings,False,test
+inc_greetings_54_good_night_mvi_9982_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_9982.MOV,Good night,54. Good night,Greetings,False,train
+inc_greetings_54_good_night_mvi_9983_mov,data/raw/include/Greetings_2of2/Greetings/54. Good night/MVI_9983.MOV,Good night,54. Good night,Greetings,False,train
+inc_greetings_55_thank_you_mvi_0006_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_0006.MOV,Thank you,55. Thank you,Greetings,True,test
+inc_greetings_55_thank_you_mvi_0007_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_0007.MOV,Thank you,55. Thank you,Greetings,True,train
+inc_greetings_55_thank_you_mvi_0008_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_0008.MOV,Thank you,55. Thank you,Greetings,True,train
+inc_greetings_55_thank_you_mvi_0058_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_0058.MOV,Thank you,55. Thank you,Greetings,True,train
+inc_greetings_55_thank_you_mvi_0059_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_0059.MOV,Thank you,55. Thank you,Greetings,False,test
+inc_greetings_55_thank_you_mvi_0060_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_0060.MOV,Thank you,55. Thank you,Greetings,False,test
+inc_greetings_55_thank_you_mvi_0061_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_0061.MOV,Thank you,55. Thank you,Greetings,True,train
+inc_greetings_55_thank_you_mvi_0062_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_0062.MOV,Thank you,55. Thank you,Greetings,True,train
+inc_greetings_55_thank_you_mvi_0063_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_0063.MOV,Thank you,55. Thank you,Greetings,True,train
+inc_greetings_55_thank_you_mvi_0111_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_0111.MOV,Thank you,55. Thank you,Greetings,False,test
+inc_greetings_55_thank_you_mvi_0112_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_0112.MOV,Thank you,55. Thank you,Greetings,True,dev
+inc_greetings_55_thank_you_mvi_0113_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_0113.MOV,Thank you,55. Thank you,Greetings,True,test
+inc_greetings_55_thank_you_mvi_9948_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_9948.MOV,Thank you,55. Thank you,Greetings,False,test
+inc_greetings_55_thank_you_mvi_9949_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_9949.MOV,Thank you,55. Thank you,Greetings,True,train
+inc_greetings_55_thank_you_mvi_9950_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_9950.MOV,Thank you,55. Thank you,Greetings,False,dev
+inc_greetings_55_thank_you_mvi_9951_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_9951.MOV,Thank you,55. Thank you,Greetings,True,test
+inc_greetings_55_thank_you_mvi_9984_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_9984.MOV,Thank you,55. Thank you,Greetings,True,test
+inc_greetings_55_thank_you_mvi_9985_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_9985.MOV,Thank you,55. Thank you,Greetings,True,train
+inc_greetings_55_thank_you_mvi_9986_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_9986.MOV,Thank you,55. Thank you,Greetings,True,train
+inc_greetings_55_thank_you_mvi_9987_mov,data/raw/include/Greetings_2of2/Greetings/55. Thank you/MVI_9987.MOV,Thank you,55. Thank you,Greetings,True,test
+inc_greetings_56_pleased_mvi_0009_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_0009.MOV,Pleased,56. Pleased,Greetings,False,test
+inc_greetings_56_pleased_mvi_0010_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_0010.MOV,Pleased,56. Pleased,Greetings,False,train
+inc_greetings_56_pleased_mvi_0011_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_0011.MOV,Pleased,56. Pleased,Greetings,False,train
+inc_greetings_56_pleased_mvi_0061_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_0061.MOV,Pleased,56. Pleased,Greetings,False,test
+inc_greetings_56_pleased_mvi_0062_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_0062.MOV,Pleased,56. Pleased,Greetings,False,train
+inc_greetings_56_pleased_mvi_0063_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_0063.MOV,Pleased,56. Pleased,Greetings,False,train
+inc_greetings_56_pleased_mvi_0065_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_0065.MOV,Pleased,56. Pleased,Greetings,False,train
+inc_greetings_56_pleased_mvi_0066_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_0066.MOV,Pleased,56. Pleased,Greetings,False,train
+inc_greetings_56_pleased_mvi_0067_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_0067.MOV,Pleased,56. Pleased,Greetings,False,train
+inc_greetings_56_pleased_mvi_0068_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_0068.MOV,Pleased,56. Pleased,Greetings,False,dev
+inc_greetings_56_pleased_mvi_0114_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_0114.MOV,Pleased,56. Pleased,Greetings,False,train
+inc_greetings_56_pleased_mvi_0115_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_0115.MOV,Pleased,56. Pleased,Greetings,False,train
+inc_greetings_56_pleased_mvi_9952_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_9952.MOV,Pleased,56. Pleased,Greetings,False,dev
+inc_greetings_56_pleased_mvi_9953_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_9953.MOV,Pleased,56. Pleased,Greetings,False,train
+inc_greetings_56_pleased_mvi_9954_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_9954.MOV,Pleased,56. Pleased,Greetings,False,test
+inc_greetings_56_pleased_mvi_9955_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_9955.MOV,Pleased,56. Pleased,Greetings,False,train
+inc_greetings_56_pleased_mvi_9988_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_9988.MOV,Pleased,56. Pleased,Greetings,False,train
+inc_greetings_56_pleased_mvi_9989_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_9989.MOV,Pleased,56. Pleased,Greetings,False,train
+inc_greetings_56_pleased_mvi_9990_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_9990.MOV,Pleased,56. Pleased,Greetings,False,train
+inc_greetings_56_pleased_mvi_9991_mov,data/raw/include/Greetings_2of2/Greetings/56. Pleased/MVI_9991.MOV,Pleased,56. Pleased,Greetings,False,test
+inc_pronouns_40_i_mvi_0001_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_0001.MOV,I,40. I,Pronouns,False,test
+inc_pronouns_40_i_mvi_0002_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_0002.MOV,I,40. I,Pronouns,False,test
+inc_pronouns_40_i_mvi_0003_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_0003.MOV,I,40. I,Pronouns,True,dev
+inc_pronouns_40_i_mvi_0012_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_0012.MOV,I,40. I,Pronouns,True,train
+inc_pronouns_40_i_mvi_0013_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_0013.MOV,I,40. I,Pronouns,False,dev
+inc_pronouns_40_i_mvi_0014_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_0014.MOV,I,40. I,Pronouns,True,test
+inc_pronouns_40_i_mvi_0064_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_0064.MOV,I,40. I,Pronouns,True,test
+inc_pronouns_40_i_mvi_0065_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_0065.MOV,I,40. I,Pronouns,False,test
+inc_pronouns_40_i_mvi_0066_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_0066.MOV,I,40. I,Pronouns,False,dev
+inc_pronouns_40_i_mvi_9878_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_9878.MOV,I,40. I,Pronouns,True,train
+inc_pronouns_40_i_mvi_9879_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_9879.MOV,I,40. I,Pronouns,True,train
+inc_pronouns_40_i_mvi_9880_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_9880.MOV,I,40. I,Pronouns,True,test
+inc_pronouns_40_i_mvi_9881_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_9881.MOV,I,40. I,Pronouns,True,train
+inc_pronouns_40_i_mvi_9918_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_9918.MOV,I,40. I,Pronouns,True,train
+inc_pronouns_40_i_mvi_9919_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_9919.MOV,I,40. I,Pronouns,True,train
+inc_pronouns_40_i_mvi_9920_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_9920.MOV,I,40. I,Pronouns,False,test
+inc_pronouns_40_i_mvi_9922_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_9922.MOV,I,40. I,Pronouns,True,dev
+inc_pronouns_40_i_mvi_9957_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_9957.MOV,I,40. I,Pronouns,True,train
+inc_pronouns_40_i_mvi_9958_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_9958.MOV,I,40. I,Pronouns,True,train
+inc_pronouns_40_i_mvi_9959_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_9959.MOV,I,40. I,Pronouns,True,train
+inc_pronouns_40_i_mvi_9995_mov,data/raw/include/Pronouns_1of2/Pronouns/40. I/MVI_9995.MOV,I,40. I,Pronouns,True,train
+inc_pronouns_41_you_mvi_0015_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_0015.MOV,you,41. you,Pronouns,False,train
+inc_pronouns_41_you_mvi_0016_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_0016.MOV,you,41. you,Pronouns,False,train
+inc_pronouns_41_you_mvi_0017_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_0017.MOV,you,41. you,Pronouns,False,test
+inc_pronouns_41_you_mvi_0067_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_0067.MOV,you,41. you,Pronouns,False,train
+inc_pronouns_41_you_mvi_0068_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_0068.MOV,you,41. you,Pronouns,False,dev
+inc_pronouns_41_you_mvi_0069_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_0069.MOV,you,41. you,Pronouns,False,train
+inc_pronouns_41_you_mvi_9885_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_9885.MOV,you,41. you,Pronouns,False,train
+inc_pronouns_41_you_mvi_9886_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_9886.MOV,you,41. you,Pronouns,False,test
+inc_pronouns_41_you_mvi_9887_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_9887.MOV,you,41. you,Pronouns,False,train
+inc_pronouns_41_you_mvi_9888_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_9888.MOV,you,41. you,Pronouns,False,train
+inc_pronouns_41_you_mvi_9923_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_9923.MOV,you,41. you,Pronouns,False,test
+inc_pronouns_41_you_mvi_9924_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_9924.MOV,you,41. you,Pronouns,False,test
+inc_pronouns_41_you_mvi_9925_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_9925.MOV,you,41. you,Pronouns,False,dev
+inc_pronouns_41_you_mvi_9926_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_9926.MOV,you,41. you,Pronouns,False,train
+inc_pronouns_41_you_mvi_9960_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_9960.MOV,you,41. you,Pronouns,False,train
+inc_pronouns_41_you_mvi_9961_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_9961.MOV,you,41. you,Pronouns,False,train
+inc_pronouns_41_you_mvi_9962_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_9962.MOV,you,41. you,Pronouns,False,train
+inc_pronouns_41_you_mvi_9996_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_9996.MOV,you,41. you,Pronouns,False,train
+inc_pronouns_41_you_mvi_9997_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_9997.MOV,you,41. you,Pronouns,False,train
+inc_pronouns_41_you_mvi_9998_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_9998.MOV,you,41. you,Pronouns,False,train
+inc_pronouns_41_you_mvi_9999_mov,data/raw/include/Pronouns_1of2/Pronouns/41. you/MVI_9999.MOV,you,41. you,Pronouns,False,train
+inc_pronouns_42_he_mvi_0005_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_0005.MOV,he,42. he,Pronouns,False,test
+inc_pronouns_42_he_mvi_0006_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_0006.MOV,he,42. he,Pronouns,False,train
+inc_pronouns_42_he_mvi_0007_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_0007.MOV,he,42. he,Pronouns,False,train
+inc_pronouns_42_he_mvi_0008_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_0008.MOV,he,42. he,Pronouns,False,train
+inc_pronouns_42_he_mvi_0018_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_0018.MOV,he,42. he,Pronouns,False,test
+inc_pronouns_42_he_mvi_0019_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_0019.MOV,he,42. he,Pronouns,False,train
+inc_pronouns_42_he_mvi_0020_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_0020.MOV,he,42. he,Pronouns,False,test
+inc_pronouns_42_he_mvi_0070_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_0070.MOV,he,42. he,Pronouns,False,train
+inc_pronouns_42_he_mvi_0071_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_0071.MOV,he,42. he,Pronouns,False,dev
+inc_pronouns_42_he_mvi_0072_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_0072.MOV,he,42. he,Pronouns,False,train
+inc_pronouns_42_he_mvi_9889_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_9889.MOV,he,42. he,Pronouns,False,train
+inc_pronouns_42_he_mvi_9890_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_9890.MOV,he,42. he,Pronouns,False,train
+inc_pronouns_42_he_mvi_9891_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_9891.MOV,he,42. he,Pronouns,False,train
+inc_pronouns_42_he_mvi_9892_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_9892.MOV,he,42. he,Pronouns,False,train
+inc_pronouns_42_he_mvi_9927_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_9927.MOV,he,42. he,Pronouns,False,train
+inc_pronouns_42_he_mvi_9928_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_9928.MOV,he,42. he,Pronouns,False,train
+inc_pronouns_42_he_mvi_9930_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_9930.MOV,he,42. he,Pronouns,False,train
+inc_pronouns_42_he_mvi_9931_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_9931.MOV,he,42. he,Pronouns,False,train
+inc_pronouns_42_he_mvi_9963_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_9963.MOV,he,42. he,Pronouns,False,test
+inc_pronouns_42_he_mvi_9964_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_9964.MOV,he,42. he,Pronouns,False,dev
+inc_pronouns_42_he_mvi_9965_mov,data/raw/include/Pronouns_1of2/Pronouns/42. he/MVI_9965.MOV,he,42. he,Pronouns,False,train
+inc_pronouns_43_she_mvi_0009_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_0009.MOV,she,43. she,Pronouns,False,dev
+inc_pronouns_43_she_mvi_0010_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_0010.MOV,she,43. she,Pronouns,False,train
+inc_pronouns_43_she_mvi_0011_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_0011.MOV,she,43. she,Pronouns,False,train
+inc_pronouns_43_she_mvi_0012_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_0012.MOV,she,43. she,Pronouns,False,train
+inc_pronouns_43_she_mvi_0021_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_0021.MOV,she,43. she,Pronouns,False,train
+inc_pronouns_43_she_mvi_0022_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_0022.MOV,she,43. she,Pronouns,False,test
+inc_pronouns_43_she_mvi_0023_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_0023.MOV,she,43. she,Pronouns,False,test
+inc_pronouns_43_she_mvi_0073_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_0073.MOV,she,43. she,Pronouns,False,train
+inc_pronouns_43_she_mvi_0074_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_0074.MOV,she,43. she,Pronouns,False,train
+inc_pronouns_43_she_mvi_0075_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_0075.MOV,she,43. she,Pronouns,False,train
+inc_pronouns_43_she_mvi_9893_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_9893.MOV,she,43. she,Pronouns,False,train
+inc_pronouns_43_she_mvi_9894_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_9894.MOV,she,43. she,Pronouns,False,train
+inc_pronouns_43_she_mvi_9895_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_9895.MOV,she,43. she,Pronouns,False,train
+inc_pronouns_43_she_mvi_9896_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_9896.MOV,she,43. she,Pronouns,False,dev
+inc_pronouns_43_she_mvi_9932_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_9932.MOV,she,43. she,Pronouns,False,train
+inc_pronouns_43_she_mvi_9933_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_9933.MOV,she,43. she,Pronouns,False,test
+inc_pronouns_43_she_mvi_9934_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_9934.MOV,she,43. she,Pronouns,False,train
+inc_pronouns_43_she_mvi_9935_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_9935.MOV,she,43. she,Pronouns,False,train
+inc_pronouns_43_she_mvi_9966_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_9966.MOV,she,43. she,Pronouns,False,train
+inc_pronouns_43_she_mvi_9967_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_9967.MOV,she,43. she,Pronouns,False,train
+inc_pronouns_43_she_mvi_9968_mov,data/raw/include/Pronouns_1of2/Pronouns/43. she/MVI_9968.MOV,she,43. she,Pronouns,False,test
+inc_pronouns_44_it_mvi_0013_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_0013.MOV,it,44. it,Pronouns,True,train
+inc_pronouns_44_it_mvi_0014_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_0014.MOV,it,44. it,Pronouns,False,dev
+inc_pronouns_44_it_mvi_0015_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_0015.MOV,it,44. it,Pronouns,True,test
+inc_pronouns_44_it_mvi_0016_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_0016.MOV,it,44. it,Pronouns,True,train
+inc_pronouns_44_it_mvi_0024_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_0024.MOV,it,44. it,Pronouns,True,test
+inc_pronouns_44_it_mvi_0025_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_0025.MOV,it,44. it,Pronouns,False,test
+inc_pronouns_44_it_mvi_0026_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_0026.MOV,it,44. it,Pronouns,False,test
+inc_pronouns_44_it_mvi_0076_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_0076.MOV,it,44. it,Pronouns,False,test
+inc_pronouns_44_it_mvi_0077_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_0077.MOV,it,44. it,Pronouns,True,test
+inc_pronouns_44_it_mvi_0078_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_0078.MOV,it,44. it,Pronouns,True,train
+inc_pronouns_44_it_mvi_9897_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_9897.MOV,it,44. it,Pronouns,False,dev
+inc_pronouns_44_it_mvi_9898_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_9898.MOV,it,44. it,Pronouns,True,train
+inc_pronouns_44_it_mvi_9899_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_9899.MOV,it,44. it,Pronouns,True,test
+inc_pronouns_44_it_mvi_9900_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_9900.MOV,it,44. it,Pronouns,True,test
+inc_pronouns_44_it_mvi_9936_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_9936.MOV,it,44. it,Pronouns,True,train
+inc_pronouns_44_it_mvi_9937_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_9937.MOV,it,44. it,Pronouns,False,test
+inc_pronouns_44_it_mvi_9938_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_9938.MOV,it,44. it,Pronouns,True,train
+inc_pronouns_44_it_mvi_9939_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_9939.MOV,it,44. it,Pronouns,True,dev
+inc_pronouns_44_it_mvi_9969_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_9969.MOV,it,44. it,Pronouns,True,test
+inc_pronouns_44_it_mvi_9970_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_9970.MOV,it,44. it,Pronouns,True,train
+inc_pronouns_44_it_mvi_9971_mov,data/raw/include/Pronouns_1of2/Pronouns/44. it/MVI_9971.MOV,it,44. it,Pronouns,True,test
+inc_pronouns_45_we_mvi_0017_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_0017.MOV,we,45. we,Pronouns,False,train
+inc_pronouns_45_we_mvi_0018_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_0018.MOV,we,45. we,Pronouns,False,test
+inc_pronouns_45_we_mvi_0019_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_0019.MOV,we,45. we,Pronouns,False,train
+inc_pronouns_45_we_mvi_0020_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_0020.MOV,we,45. we,Pronouns,False,dev
+inc_pronouns_45_we_mvi_0027_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_0027.MOV,we,45. we,Pronouns,False,train
+inc_pronouns_45_we_mvi_0028_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_0028.MOV,we,45. we,Pronouns,False,train
+inc_pronouns_45_we_mvi_0029_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_0029.MOV,we,45. we,Pronouns,False,test
+inc_pronouns_45_we_mvi_0079_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_0079.MOV,we,45. we,Pronouns,False,test
+inc_pronouns_45_we_mvi_0080_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_0080.MOV,we,45. we,Pronouns,False,train
+inc_pronouns_45_we_mvi_0081_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_0081.MOV,we,45. we,Pronouns,False,train
+inc_pronouns_45_we_mvi_9901_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_9901.MOV,we,45. we,Pronouns,False,train
+inc_pronouns_45_we_mvi_9902_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_9902.MOV,we,45. we,Pronouns,False,train
+inc_pronouns_45_we_mvi_9903_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_9903.MOV,we,45. we,Pronouns,False,train
+inc_pronouns_45_we_mvi_9904_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_9904.MOV,we,45. we,Pronouns,False,train
+inc_pronouns_45_we_mvi_9940_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_9940.MOV,we,45. we,Pronouns,False,train
+inc_pronouns_45_we_mvi_9941_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_9941.MOV,we,45. we,Pronouns,False,test
+inc_pronouns_45_we_mvi_9942_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_9942.MOV,we,45. we,Pronouns,False,train
+inc_pronouns_45_we_mvi_9943_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_9943.MOV,we,45. we,Pronouns,False,train
+inc_pronouns_45_we_mvi_9973_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_9973.MOV,we,45. we,Pronouns,False,dev
+inc_pronouns_45_we_mvi_9974_mov,data/raw/include/Pronouns_2of2/Pronouns/45. we/MVI_9974.MOV,we,45. we,Pronouns,False,train
+inc_pronouns_46_you_plural_mvi_0021_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_0021.MOV,you (plural),46. you (plural),Pronouns,False,dev
+inc_pronouns_46_you_plural_mvi_0022_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_0022.MOV,you (plural),46. you (plural),Pronouns,True,train
+inc_pronouns_46_you_plural_mvi_0023_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_0023.MOV,you (plural),46. you (plural),Pronouns,True,train
+inc_pronouns_46_you_plural_mvi_0024_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_0024.MOV,you (plural),46. you (plural),Pronouns,True,train
+inc_pronouns_46_you_plural_mvi_0030_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_0030.MOV,you (plural),46. you (plural),Pronouns,True,train
+inc_pronouns_46_you_plural_mvi_0031_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_0031.MOV,you (plural),46. you (plural),Pronouns,False,dev
+inc_pronouns_46_you_plural_mvi_0032_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_0032.MOV,you (plural),46. you (plural),Pronouns,True,dev
+inc_pronouns_46_you_plural_mvi_0082_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_0082.MOV,you (plural),46. you (plural),Pronouns,True,train
+inc_pronouns_46_you_plural_mvi_0083_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_0083.MOV,you (plural),46. you (plural),Pronouns,False,test
+inc_pronouns_46_you_plural_mvi_0084_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_0084.MOV,you (plural),46. you (plural),Pronouns,True,train
+inc_pronouns_46_you_plural_mvi_9905_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_9905.MOV,you (plural),46. you (plural),Pronouns,True,test
+inc_pronouns_46_you_plural_mvi_9907_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_9907.MOV,you (plural),46. you (plural),Pronouns,False,test
+inc_pronouns_46_you_plural_mvi_9908_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_9908.MOV,you (plural),46. you (plural),Pronouns,True,train
+inc_pronouns_46_you_plural_mvi_9909_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_9909.MOV,you (plural),46. you (plural),Pronouns,True,train
+inc_pronouns_46_you_plural_mvi_9945_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_9945.MOV,you (plural),46. you (plural),Pronouns,True,dev
+inc_pronouns_46_you_plural_mvi_9946_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_9946.MOV,you (plural),46. you (plural),Pronouns,True,train
+inc_pronouns_46_you_plural_mvi_9947_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_9947.MOV,you (plural),46. you (plural),Pronouns,False,test
+inc_pronouns_46_you_plural_mvi_9948_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_9948.MOV,you (plural),46. you (plural),Pronouns,True,test
+inc_pronouns_46_you_plural_mvi_9975_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_9975.MOV,you (plural),46. you (plural),Pronouns,False,test
+inc_pronouns_46_you_plural_mvi_9976_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_9976.MOV,you (plural),46. you (plural),Pronouns,True,train
+inc_pronouns_46_you_plural_mvi_9977_mov,data/raw/include/Pronouns_2of2/Pronouns/46. you (plural)/MVI_9977.MOV,you (plural),46. you (plural),Pronouns,True,train
+inc_pronouns_47_they_mvi_0025_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_0025.MOV,they,47. they,Pronouns,False,test
+inc_pronouns_47_they_mvi_0026_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_0026.MOV,they,47. they,Pronouns,False,train
+inc_pronouns_47_they_mvi_0027_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_0027.MOV,they,47. they,Pronouns,False,train
+inc_pronouns_47_they_mvi_0028_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_0028.MOV,they,47. they,Pronouns,False,train
+inc_pronouns_47_they_mvi_0033_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_0033.MOV,they,47. they,Pronouns,False,train
+inc_pronouns_47_they_mvi_0034_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_0034.MOV,they,47. they,Pronouns,False,train
+inc_pronouns_47_they_mvi_0035_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_0035.MOV,they,47. they,Pronouns,False,train
+inc_pronouns_47_they_mvi_0085_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_0085.MOV,they,47. they,Pronouns,False,train
+inc_pronouns_47_they_mvi_0087_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_0087.MOV,they,47. they,Pronouns,False,train
+inc_pronouns_47_they_mvi_0088_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_0088.MOV,they,47. they,Pronouns,False,test
+inc_pronouns_47_they_mvi_9910_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_9910.MOV,they,47. they,Pronouns,False,train
+inc_pronouns_47_they_mvi_9911_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_9911.MOV,they,47. they,Pronouns,False,dev
+inc_pronouns_47_they_mvi_9912_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_9912.MOV,they,47. they,Pronouns,False,train
+inc_pronouns_47_they_mvi_9913_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_9913.MOV,they,47. they,Pronouns,False,train
+inc_pronouns_47_they_mvi_9950_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_9950.MOV,they,47. they,Pronouns,False,test
+inc_pronouns_47_they_mvi_9951_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_9951.MOV,they,47. they,Pronouns,False,train
+inc_pronouns_47_they_mvi_9952_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_9952.MOV,they,47. they,Pronouns,False,train
+inc_pronouns_47_they_mvi_9953_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_9953.MOV,they,47. they,Pronouns,False,train
+inc_pronouns_47_they_mvi_9979_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_9979.MOV,they,47. they,Pronouns,False,test
+inc_pronouns_47_they_mvi_9980_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_9980.MOV,they,47. they,Pronouns,False,train
+inc_pronouns_47_they_mvi_9981_mov,data/raw/include/Pronouns_2of2/Pronouns/47. they/MVI_9981.MOV,they,47. they,Pronouns,False,dev
+inc_seasons_61_summer_mvi_4565_mov,data/raw/include/Seasons_1of1/Seasons/61. Summer/MVI_4565.MOV,Summer,61. Summer,Seasons,True,train
+inc_seasons_61_summer_mvi_4566_mov,data/raw/include/Seasons_1of1/Seasons/61. Summer/MVI_4566.MOV,Summer,61. Summer,Seasons,True,train
+inc_seasons_61_summer_mvi_4567_mov,data/raw/include/Seasons_1of1/Seasons/61. Summer/MVI_4567.MOV,Summer,61. Summer,Seasons,True,train
+inc_seasons_61_summer_mvi_4568_mov,data/raw/include/Seasons_1of1/Seasons/61. Summer/MVI_4568.MOV,Summer,61. Summer,Seasons,True,test
+inc_seasons_61_summer_mvi_4990_mov,data/raw/include/Seasons_1of1/Seasons/61. Summer/MVI_4990.MOV,Summer,61. Summer,Seasons,True,train
+inc_seasons_61_summer_mvi_4991_mov,data/raw/include/Seasons_1of1/Seasons/61. Summer/MVI_4991.MOV,Summer,61. Summer,Seasons,False,test
+inc_seasons_61_summer_mvi_4992_mov,data/raw/include/Seasons_1of1/Seasons/61. Summer/MVI_4992.MOV,Summer,61. Summer,Seasons,False,test
+inc_seasons_61_summer_mvi_5420_mov,data/raw/include/Seasons_1of1/Seasons/61. Summer/MVI_5420.MOV,Summer,61. Summer,Seasons,True,train
+inc_seasons_61_summer_mvi_5421_mov,data/raw/include/Seasons_1of1/Seasons/61. Summer/MVI_5421.MOV,Summer,61. Summer,Seasons,False,test
+inc_seasons_61_summer_mvi_5422_mov,data/raw/include/Seasons_1of1/Seasons/61. Summer/MVI_5422.MOV,Summer,61. Summer,Seasons,True,dev
+inc_seasons_61_summer_mvi_5424_mov,data/raw/include/Seasons_1of1/Seasons/61. Summer/MVI_5424.MOV,Summer,61. Summer,Seasons,True,train
+inc_seasons_61_summer_mvi_9122_mp4,data/raw/include/Seasons_1of1/Seasons/61. Summer/MVI_9122.MP4,Summer,61. Summer,Seasons,True,test
+inc_seasons_61_summer_mvi_9123_mp4,data/raw/include/Seasons_1of1/Seasons/61. Summer/MVI_9123.MP4,Summer,61. Summer,Seasons,True,train
+inc_seasons_61_summer_mvi_9124_mp4,data/raw/include/Seasons_1of1/Seasons/61. Summer/MVI_9124.MP4,Summer,61. Summer,Seasons,True,train
+inc_seasons_62_spring_mvi_4569_mov,data/raw/include/Seasons_1of1/Seasons/62. Spring/MVI_4569.MOV,Spring,62. Spring,Seasons,False,train
+inc_seasons_62_spring_mvi_4570_mov,data/raw/include/Seasons_1of1/Seasons/62. Spring/MVI_4570.MOV,Spring,62. Spring,Seasons,False,dev
+inc_seasons_62_spring_mvi_4571_mov,data/raw/include/Seasons_1of1/Seasons/62. Spring/MVI_4571.MOV,Spring,62. Spring,Seasons,False,train
+inc_seasons_62_spring_mvi_4572_mov,data/raw/include/Seasons_1of1/Seasons/62. Spring/MVI_4572.MOV,Spring,62. Spring,Seasons,False,train
+inc_seasons_62_spring_mvi_4993_mov,data/raw/include/Seasons_1of1/Seasons/62. Spring/MVI_4993.MOV,Spring,62. Spring,Seasons,False,test
+inc_seasons_62_spring_mvi_4994_mov,data/raw/include/Seasons_1of1/Seasons/62. Spring/MVI_4994.MOV,Spring,62. Spring,Seasons,False,train
+inc_seasons_62_spring_mvi_4995_mov,data/raw/include/Seasons_1of1/Seasons/62. Spring/MVI_4995.MOV,Spring,62. Spring,Seasons,False,test
+inc_seasons_62_spring_mvi_5425_mov,data/raw/include/Seasons_1of1/Seasons/62. Spring/MVI_5425.MOV,Spring,62. Spring,Seasons,False,train
+inc_seasons_62_spring_mvi_5426_mov,data/raw/include/Seasons_1of1/Seasons/62. Spring/MVI_5426.MOV,Spring,62. Spring,Seasons,False,train
+inc_seasons_62_spring_mvi_5427_mov,data/raw/include/Seasons_1of1/Seasons/62. Spring/MVI_5427.MOV,Spring,62. Spring,Seasons,False,train
+inc_seasons_62_spring_mvi_5428_mov,data/raw/include/Seasons_1of1/Seasons/62. Spring/MVI_5428.MOV,Spring,62. Spring,Seasons,False,train
+inc_seasons_62_spring_mvi_9125_mp4,data/raw/include/Seasons_1of1/Seasons/62. Spring/MVI_9125.MP4,Spring,62. Spring,Seasons,False,test
+inc_seasons_62_spring_mvi_9126_mp4,data/raw/include/Seasons_1of1/Seasons/62. Spring/MVI_9126.MP4,Spring,62. Spring,Seasons,False,train
+inc_seasons_62_spring_mvi_9127_mp4,data/raw/include/Seasons_1of1/Seasons/62. Spring/MVI_9127.MP4,Spring,62. Spring,Seasons,False,train
+inc_seasons_63_winter_mvi_4573_mov,data/raw/include/Seasons_1of1/Seasons/63. Winter/MVI_4573.MOV,Winter,63. Winter,Seasons,False,train
+inc_seasons_63_winter_mvi_4574_mov,data/raw/include/Seasons_1of1/Seasons/63. Winter/MVI_4574.MOV,Winter,63. Winter,Seasons,False,train
+inc_seasons_63_winter_mvi_4575_mov,data/raw/include/Seasons_1of1/Seasons/63. Winter/MVI_4575.MOV,Winter,63. Winter,Seasons,False,train
+inc_seasons_63_winter_mvi_4576_mov,data/raw/include/Seasons_1of1/Seasons/63. Winter/MVI_4576.MOV,Winter,63. Winter,Seasons,False,train
+inc_seasons_63_winter_mvi_4996_mov,data/raw/include/Seasons_1of1/Seasons/63. Winter/MVI_4996.MOV,Winter,63. Winter,Seasons,False,train
+inc_seasons_63_winter_mvi_4997_mov,data/raw/include/Seasons_1of1/Seasons/63. Winter/MVI_4997.MOV,Winter,63. Winter,Seasons,False,train
+inc_seasons_63_winter_mvi_4998_mov,data/raw/include/Seasons_1of1/Seasons/63. Winter/MVI_4998.MOV,Winter,63. Winter,Seasons,False,test
+inc_seasons_63_winter_mvi_5429_mov,data/raw/include/Seasons_1of1/Seasons/63. Winter/MVI_5429.MOV,Winter,63. Winter,Seasons,False,train
+inc_seasons_63_winter_mvi_5430_mov,data/raw/include/Seasons_1of1/Seasons/63. Winter/MVI_5430.MOV,Winter,63. Winter,Seasons,False,dev
+inc_seasons_63_winter_mvi_5431_mov,data/raw/include/Seasons_1of1/Seasons/63. Winter/MVI_5431.MOV,Winter,63. Winter,Seasons,False,train
+inc_seasons_63_winter_mvi_5432_mov,data/raw/include/Seasons_1of1/Seasons/63. Winter/MVI_5432.MOV,Winter,63. Winter,Seasons,False,test
+inc_seasons_63_winter_mvi_9129_mp4,data/raw/include/Seasons_1of1/Seasons/63. Winter/MVI_9129.MP4,Winter,63. Winter,Seasons,False,test
+inc_seasons_63_winter_mvi_9130_mp4,data/raw/include/Seasons_1of1/Seasons/63. Winter/MVI_9130.MP4,Winter,63. Winter,Seasons,False,train
+inc_seasons_63_winter_mvi_9131_mp4,data/raw/include/Seasons_1of1/Seasons/63. Winter/MVI_9131.MP4,Winter,63. Winter,Seasons,False,train
+inc_seasons_64_fall_mvi_4577_mov,data/raw/include/Seasons_1of1/Seasons/64. Fall/MVI_4577.MOV,Fall,64. Fall,Seasons,False,test
+inc_seasons_64_fall_mvi_4578_mov,data/raw/include/Seasons_1of1/Seasons/64. Fall/MVI_4578.MOV,Fall,64. Fall,Seasons,False,test
+inc_seasons_64_fall_mvi_4579_mov,data/raw/include/Seasons_1of1/Seasons/64. Fall/MVI_4579.MOV,Fall,64. Fall,Seasons,True,train
+inc_seasons_64_fall_mvi_4580_mov,data/raw/include/Seasons_1of1/Seasons/64. Fall/MVI_4580.MOV,Fall,64. Fall,Seasons,True,train
+inc_seasons_64_fall_mvi_4999_mov,data/raw/include/Seasons_1of1/Seasons/64. Fall/MVI_4999.MOV,Fall,64. Fall,Seasons,True,train
+inc_seasons_64_fall_mvi_5001_mov,data/raw/include/Seasons_1of1/Seasons/64. Fall/MVI_5001.MOV,Fall,64. Fall,Seasons,True,train
+inc_seasons_64_fall_mvi_5433_mov,data/raw/include/Seasons_1of1/Seasons/64. Fall/MVI_5433.MOV,Fall,64. Fall,Seasons,True,dev
+inc_seasons_64_fall_mvi_5434_mov,data/raw/include/Seasons_1of1/Seasons/64. Fall/MVI_5434.MOV,Fall,64. Fall,Seasons,True,train
+inc_seasons_64_fall_mvi_5435_mov,data/raw/include/Seasons_1of1/Seasons/64. Fall/MVI_5435.MOV,Fall,64. Fall,Seasons,True,test
+inc_seasons_64_fall_mvi_5436_mov,data/raw/include/Seasons_1of1/Seasons/64. Fall/MVI_5436.MOV,Fall,64. Fall,Seasons,False,test
+inc_seasons_64_fall_mvi_9132_mp4,data/raw/include/Seasons_1of1/Seasons/64. Fall/MVI_9132.MP4,Fall,64. Fall,Seasons,True,test
+inc_seasons_64_fall_mvi_9133_mp4,data/raw/include/Seasons_1of1/Seasons/64. Fall/MVI_9133.MP4,Fall,64. Fall,Seasons,True,train
+inc_seasons_64_fall_mvi_9134_mp4,data/raw/include/Seasons_1of1/Seasons/64. Fall/MVI_9134.MP4,Fall,64. Fall,Seasons,False,dev
+inc_seasons_64_fall_mvi_9135_mp4,data/raw/include/Seasons_1of1/Seasons/64. Fall/MVI_9135.MP4,Fall,64. Fall,Seasons,True,train
+inc_seasons_65_season_mvi_4581_mov,data/raw/include/Seasons_1of1/Seasons/65. Season/MVI_4581.MOV,Season,65. Season,Seasons,False,train
+inc_seasons_65_season_mvi_4582_mov,data/raw/include/Seasons_1of1/Seasons/65. Season/MVI_4582.MOV,Season,65. Season,Seasons,False,train
+inc_seasons_65_season_mvi_4584_mov,data/raw/include/Seasons_1of1/Seasons/65. Season/MVI_4584.MOV,Season,65. Season,Seasons,False,test
+inc_seasons_65_season_mvi_4585_mov,data/raw/include/Seasons_1of1/Seasons/65. Season/MVI_4585.MOV,Season,65. Season,Seasons,False,dev
+inc_seasons_65_season_mvi_5002_mov,data/raw/include/Seasons_1of1/Seasons/65. Season/MVI_5002.MOV,Season,65. Season,Seasons,False,train
+inc_seasons_65_season_mvi_5003_mov,data/raw/include/Seasons_1of1/Seasons/65. Season/MVI_5003.MOV,Season,65. Season,Seasons,False,train
+inc_seasons_65_season_mvi_5004_mov,data/raw/include/Seasons_1of1/Seasons/65. Season/MVI_5004.MOV,Season,65. Season,Seasons,False,test
+inc_seasons_65_season_mvi_5437_mov,data/raw/include/Seasons_1of1/Seasons/65. Season/MVI_5437.MOV,Season,65. Season,Seasons,False,train
+inc_seasons_65_season_mvi_5438_mov,data/raw/include/Seasons_1of1/Seasons/65. Season/MVI_5438.MOV,Season,65. Season,Seasons,False,train
+inc_seasons_65_season_mvi_5439_mov,data/raw/include/Seasons_1of1/Seasons/65. Season/MVI_5439.MOV,Season,65. Season,Seasons,False,train
+inc_seasons_65_season_mvi_5441_mov,data/raw/include/Seasons_1of1/Seasons/65. Season/MVI_5441.MOV,Season,65. Season,Seasons,False,train
+inc_seasons_65_season_mvi_9136_mp4,data/raw/include/Seasons_1of1/Seasons/65. Season/MVI_9136.MP4,Season,65. Season,Seasons,False,test
+inc_seasons_65_season_mvi_9137_mp4,data/raw/include/Seasons_1of1/Seasons/65. Season/MVI_9137.MP4,Season,65. Season,Seasons,False,train
+inc_seasons_65_season_mvi_9138_mp4,data/raw/include/Seasons_1of1/Seasons/65. Season/MVI_9138.MP4,Season,65. Season,Seasons,False,train
+inc_seasons_ex_monsoon_mvi_4671_mov,data/raw/include/Seasons_1of1/Seasons/Ex. Monsoon/MVI_4671.MOV,Monsoon,Ex. Monsoon,Seasons,False,dev
+inc_seasons_ex_monsoon_mvi_4672_mov,data/raw/include/Seasons_1of1/Seasons/Ex. Monsoon/MVI_4672.MOV,Monsoon,Ex. Monsoon,Seasons,False,train
+inc_seasons_ex_monsoon_mvi_4673_mov,data/raw/include/Seasons_1of1/Seasons/Ex. Monsoon/MVI_4673.MOV,Monsoon,Ex. Monsoon,Seasons,False,test
+inc_seasons_ex_monsoon_mvi_4674_mov,data/raw/include/Seasons_1of1/Seasons/Ex. Monsoon/MVI_4674.MOV,Monsoon,Ex. Monsoon,Seasons,False,train
+inc_seasons_ex_monsoon_mvi_5080_mov,data/raw/include/Seasons_1of1/Seasons/Ex. Monsoon/MVI_5080.MOV,Monsoon,Ex. Monsoon,Seasons,False,test
+inc_seasons_ex_monsoon_mvi_5081_mov,data/raw/include/Seasons_1of1/Seasons/Ex. Monsoon/MVI_5081.MOV,Monsoon,Ex. Monsoon,Seasons,False,train
+inc_seasons_ex_monsoon_mvi_5082_mov,data/raw/include/Seasons_1of1/Seasons/Ex. Monsoon/MVI_5082.MOV,Monsoon,Ex. Monsoon,Seasons,False,train
+inc_seasons_ex_monsoon_mvi_5528_mov,data/raw/include/Seasons_1of1/Seasons/Ex. Monsoon/MVI_5528.MOV,Monsoon,Ex. Monsoon,Seasons,False,train
+inc_seasons_ex_monsoon_mvi_5529_mov,data/raw/include/Seasons_1of1/Seasons/Ex. Monsoon/MVI_5529.MOV,Monsoon,Ex. Monsoon,Seasons,False,test
+inc_seasons_ex_monsoon_mvi_5530_mov,data/raw/include/Seasons_1of1/Seasons/Ex. Monsoon/MVI_5530.MOV,Monsoon,Ex. Monsoon,Seasons,False,train
+inc_seasons_ex_monsoon_mvi_5531_mov,data/raw/include/Seasons_1of1/Seasons/Ex. Monsoon/MVI_5531.MOV,Monsoon,Ex. Monsoon,Seasons,False,train
+inc_seasons_ex_monsoon_mvi_9205_mp4,data/raw/include/Seasons_1of1/Seasons/Ex. Monsoon/MVI_9205.MP4,Monsoon,Ex. Monsoon,Seasons,False,train
+inc_seasons_ex_monsoon_mvi_9206_mp4,data/raw/include/Seasons_1of1/Seasons/Ex. Monsoon/MVI_9206.MP4,Monsoon,Ex. Monsoon,Seasons,False,train
+inc_seasons_ex_monsoon_mvi_9207_mp4,data/raw/include/Seasons_1of1/Seasons/Ex. Monsoon/MVI_9207.MP4,Monsoon,Ex. Monsoon,Seasons,False,train

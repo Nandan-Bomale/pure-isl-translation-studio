@@ -1,0 +1,54 @@
+seed: 42
+data:
+  fps: 12
+  max_frames: 300
+  min_dur_s: 1.0
+  max_dur_s: 30.0
+  max_text_tokens: 64
+features:
+  video:
+    model: MCG-NJU/videomae-base-finetuned-kinetics
+    window: 16
+    stride: 2
+    fp16: true
+  hands:
+    model: facebook/dinov2-small
+    margin: 0.3
+  keypoints:
+    hands: true
+    pose_upper: true
+    face_subset: true
+model:
+  d_model: 512
+  layers: 8
+  heads: 8
+  ff: 2048
+  dropout: 0.1
+  fusion: concat
+  streams: [V, H, K]
+  lm: google/flan-t5-large
+  lora:
+    r: 32
+    alpha: 64
+    dropout: 0.05
+    targets: [q, v, k, o]
+train:
+  precision: bf16
+  batch_size: 16
+  grad_accum: 2
+  lr_new: 2.0e-4
+  lr_lora: 1.5e-4
+  weight_decay: 0.01
+  epochs: 60
+  warmup_ratio: 0.05
+  label_smoothing: 0.1
+  clip_grad: 1.0
+  grad_checkpointing: false
+  early_stop:
+    metric: dev_bleu
+    patience: 8
+decode:
+  num_beams: 5
+  max_new_tokens: 64
+  no_repeat_ngram_size: 3
+  length_penalty: 1.0

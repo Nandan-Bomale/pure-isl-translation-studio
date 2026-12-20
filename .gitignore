@@ -1,0 +1,55 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets & Credentials
+.env
+.env.*
+kaggle.json
+*.pem
+*.key
+
+# Agent / Harness Internal State
+.gravitas/
+
+# Large Model Checkpoints & Pretrained Weights
+/checkpoints/
+/models/
+*.pt
+*.pth
+*.onnx
+*.task
+*.safetensors
+
+# External Nested Git Repos
+/external/
+
+# Kaggle Output Bundles (Reproduce via notebooks/)
+/kaggle_out/
+/kaggle_hd_out/
+/kaggle_hd_v2_out/
+/kaggle_verified_out/
+
+# Raw Datasets & Cached Outputs (Keep data/continuous_eval_clips/ 69-clip HD demo gallery!)
+data/raw/
+data/islvt_raw/
+data/outputs/
+data/unseen_test_demos/
+data/unisign_openasl_samples/
+data/isign_meta/
+data/_meta_*/
+
+# Misc Local Files / Logs / IDE
+*.log
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+strat.bat

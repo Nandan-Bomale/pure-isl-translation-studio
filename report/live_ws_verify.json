@@ -1,0 +1,134 @@
+[
+  {
+    "video": "MVI_0029.MOV",
+    "mode": "fast_signs",
+    "frames": 63,
+    "avg_lat_ms": 76.6,
+    "avg_ws_fps": 18.2,
+    "wall_fps": 11.6,
+    "hand_lock_pct": 100.0,
+    "pose_lock_pct": 100.0,
+    "face_lock_pct": 100.0,
+    "label": "Unrecognized (Hello 24%)",
+    "sentence": "",
+    "glosses": [],
+    "gold": "Hello"
+  },
+  {
+    "video": "MVI_0033.MOV",
+    "mode": "fast_signs",
+    "frames": 81,
+    "avg_lat_ms": 56.0,
+    "avg_ws_fps": 18.3,
+    "wall_fps": 14.5,
+    "hand_lock_pct": 88.9,
+    "pose_lock_pct": 100.0,
+    "face_lock_pct": 98.8,
+    "label": "Confirmed: How are you (70%)",
+    "sentence": "How are you doing today?",
+    "glosses": [
+      "How are you"
+    ],
+    "gold": "How are you"
+  },
+  {
+    "video": "MVI_0006.MOV",
+    "mode": "fast_signs",
+    "frames": 53,
+    "avg_lat_ms": 53.0,
+    "avg_ws_fps": 19.1,
+    "wall_fps": 13.9,
+    "hand_lock_pct": 90.6,
+    "pose_lock_pct": 100.0,
+    "face_lock_pct": 100.0,
+    "label": "Confirmed: Thank you (93%)",
+    "sentence": "Thank you very much!",
+    "glosses": [
+      "Thank you"
+    ],
+    "gold": "Thank you"
+  },
+  {
+    "video": "MVI_0001.MOV",
+    "mode": "fast_signs",
+    "frames": 66,
+    "avg_lat_ms": 52.9,
+    "avg_ws_fps": 19.3,
+    "wall_fps": 14.6,
+    "hand_lock_pct": 100.0,
+    "pose_lock_pct": 100.0,
+    "face_lock_pct": 89.4,
+    "label": "Confirmed: you (50%)",
+    "sentence": "You.",
+    "glosses": [
+      "you"
+    ],
+    "gold": "I"
+  },
+  {
+    "video": "islvt_44_test.mp4",
+    "mode": "continuous",
+    "frames": 168,
+    "avg_lat_ms": 52.1,
+    "avg_ws_fps": 19.4,
+    "wall_fps": 8.9,
+    "hand_lock_pct": 100.0,
+    "pose_lock_pct": 100.0,
+    "face_lock_pct": 100.0,
+    "label": "Confirmed: The boy is angry. (76%)",
+    "sentence": "The boy is angry.",
+    "glosses": [
+      "The boy is angry."
+    ],
+    "gold": "I love black coffee."
+  },
+  {
+    "video": "islvt_62_test.mp4",
+    "mode": "continuous",
+    "frames": 186,
+    "avg_lat_ms": 46.9,
+    "avg_ws_fps": 21.1,
+    "wall_fps": 10.0,
+    "hand_lock_pct": 96.8,
+    "pose_lock_pct": 100.0,
+    "face_lock_pct": 0.0,
+    "label": "Confirmed: The food is hot. (77%)",
+    "sentence": "The food is hot.",
+    "glosses": [
+      "The food is hot."
+    ],
+    "gold": "Wash your hands."
+  },
+  {
+    "video": "csltrhd__pour_some_more_water_into_the_glass__06.mp4",
+    "mode": "continuous",
+    "frames": 100,
+    "avg_lat_ms": 47.2,
+    "avg_ws_fps": 21.1,
+    "wall_fps": 10.3,
+    "hand_lock_pct": 60.0,
+    "pose_lock_pct": 100.0,
+    "face_lock_pct": 98.0,
+    "label": "Confirmed: Pour some more water int (99%)",
+    "sentence": "Pour some more water into the glass",
+    "glosses": [
+      "Pour some more water into the glass"
+    ],
+    "gold": "Pour some more water into the glass"
+  },
+  {
+    "video": "bis__are_you_free_today__046.mp4",
+    "mode": "continuous",
+    "frames": 94,
+    "avg_lat_ms": 49.9,
+    "avg_ws_fps": 19.0,
+    "wall_fps": 8.6,
+    "hand_lock_pct": 96.8,
+    "pose_lock_pct": 100.0,
+    "face_lock_pct": 100.0,
+    "label": "Idle / Ready",
+    "sentence": "Are you Free Today",
+    "glosses": [],
+    "gold": "Are you Free Today"
+  }
+]

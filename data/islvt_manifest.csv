@@ -1,0 +1,148 @@
+clip_id,video_path,text,gloss,split,sent_num
+islvt_01_tr_1 hello you how,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\1 hello you how.mp4,"Hello, how are you?",hello you how?,train,1
+islvt_01_test,data\continuous_eval_clips\islvt_01_test.mp4,"Hello, how are you?",hello you how?,test,1
+islvt_02_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\2 Home welcome- Copy.mp4,Welcome home.,Home welcome,train,2
+islvt_03_tr_3 family big,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\3 family big.mp4,The family is big.,family big,train,3
+islvt_03_dev,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\3 family big(2).mp4,The family is big.,family big,dev,3
+islvt_04_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\4 mother food cook- Copy-CokUY0.mp4,Mother cooks food.,mother food cook,train,4
+islvt_05_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\5 boy short(2).mp4,The boy is short.,boy short,train,5
+islvt_05_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\5 boy short.mp4,The boy is short.,boy short,train,5
+islvt_06_tr_6 girl hungry,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\6 girl hungry.mp4,The girl is hungry.,girl hungry,train,6
+islvt_06_dev,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\6 girl hungry(2).mp4,The girl is hungry.,girl hungry,dev,6
+islvt_07_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\7 marraige today(2).mp4,The marriage is today.,marraige today,train,7
+islvt_07_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\7 marraige today.mp4,The marriage is today.,marraige today,train,7
+islvt_08_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\8 aunty plants water(2)- Copy.mp4,Aunty is watering plants.,aunty plants water,train,8
+islvt_09_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\9 uncle friuts get(2).mp4,Uncle gets fruits.,uncle fruits get,train,9
+islvt_09_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\9 uncle friuts get.mp4,Uncle gets fruits.,uncle fruits get,train,9
+islvt_10_tr_10 granfather sick,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\10 granfather sick.mp4,Grandfather is sick.,grandfather sick,train,10
+islvt_10_test,data\continuous_eval_clips\islvt_10_test.mp4,Grandfather is sick.,grandfather sick,test,10
+islvt_11_tr_11 grand mother market go,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\11 grand mother market go.mp4,Grandmother is going to the market.,grand mother market go,train,11
+islvt_11_test,data\continuous_eval_clips\islvt_11_test.mp4,Grandmother is going to the market.,grand mother market go,test,11
+islvt_12_tr_12 grandmother market go will,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\12 grandmother market go will.mp4,Grandmother will go to the market.,grandmother market go will,train,12
+islvt_12_dev,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\12 grandmother market go will(2).mp4,Grandmother will go to the market.,grandmother market go will,dev,12
+islvt_13_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\13 before grand mother market go finish(2).mp4,Grandmother had gone to the market.,before grand mother market go finish,train,13
+islvt_13_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\13 before grand mother market go finish.mp4,Grandmother had gone to the market.,before grand mother market go finish,train,13
+islvt_14_tr_14 baby cute,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\14 baby cute.mp4,The baby is cute.,baby cute,train,14
+islvt_14_test,data\continuous_eval_clips\islvt_14_test.mp4,The baby is cute.,baby cute,test,14
+islvt_15_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\15 both just seperate(2).mp4,The couple just separated.,both just seperate,train,15
+islvt_15_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\15 both just seperate.mp4,The couple just separated.,both just seperate,train,15
+islvt_16_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\16 they apply divorce(2).mp4,They were granted divorce.,they apply divorce,train,16
+islvt_16_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\16 they apply divorce.mp4,They were granted divorce.,they apply divorce,train,16
+islvt_17_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\17 we place see go which(2).mp4,Which places can we go to see?,we place see go  which,train,17
+islvt_17_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\17 we place see go which.mp4,Which places can we go to see?,we place see go  which,train,17
+islvt_18_tr_18 i home reach very late,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\18 i home reach very late.mp4,I came home very late.,i home reach very late,train,18
+islvt_18_test,data\continuous_eval_clips\islvt_18_test.mp4,I came home very late.,i home reach very late,test,18
+islvt_19_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\19 this work my not(2).mp4,This is not my work.,this work my not,train,19
+islvt_19_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\19 this work my not.mp4,This is not my work.,this work my not,train,19
+islvt_20_tr_20 this day i inform you,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\20 this day i inform you.mp4,I will let you know in a day.,this day i inform you,train,20
+islvt_20_dev,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\20 this day i inform you(2).mp4,I will let you know in a day.,this day i inform you,dev,20
+islvt_21_tr_21 we night go out,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\21 we night go out.mp4,We are going out at night.,we night go out,train,21
+islvt_21_test,data\continuous_eval_clips\islvt_21_test.mp4,We are going out at night.,we night go out,test,21
+islvt_22_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\22 we this week holiday(2).mp4,This week we are having a holiday.,we this week holiday,train,22
+islvt_22_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\22 we this week holiday.mp4,This week we are having a holiday.,we this week holiday,train,22
+islvt_23_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\23 christmas month celebration(2).mp4,Christmas is a month of celebration.,christmas month celebration,train,23
+islvt_23_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\23 christmas month celebration.mp4,Christmas is a month of celebration.,christmas month celebration,train,23
+islvt_24_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\24 this year feb 29 date leap not(2).mp4,This is not a leap year.,this year  feb 29 date leap not,train,24
+islvt_24_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\24 this year feb 29 date leap not.mp4,This is not a leap year.,this year  feb 29 date leap not,train,24
+islvt_25_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\25 raju first come tanu after.mp4,Raju came before Tanu.,raju first come tanu after,train,25
+islvt_26_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\26 first him eat after i eat(2).mp4,I will eat after him.,first him eat after i eat,train,26
+islvt_26_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\26 first him eat after i eat.mp4,I will eat after him.,first him eat after i eat,train,26
+islvt_28_tr_28 you work finish,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\28 you work finish.mp4,Finish your work.,you work finish,train,28
+islvt_28_dev,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\28 you work finish(2).mp4,Finish your work.,you work finish,dev,28
+islvt_29_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\29 furnac machine near teamrature hot(2).mp4,The temperature near the furnace is hot.,furnac machine near temperature hot,train,29
+islvt_29_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\29 furnac machine near teamrature hot.mp4,The temperature near the furnace is hot.,furnac machine near temperature hot,train,29
+islvt_30_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\30 hot very here(2).mp4,It is very hot here.,hot very here,train,30
+islvt_30_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\30 hot very here.mp4,It is very hot here.,hot very here,train,30
+islvt_31_tr_31 food taste good,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\31 food taste good.mp4,Food is tasty.,food taste good,train,31
+islvt_31_test,data\continuous_eval_clips\islvt_31_test.mp4,Food is tasty.,food taste good,test,31
+islvt_32_tr_32 it cold coffee,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\32 it cold coffee.mp4,It is cold coffee.,it cold coffee,train,32
+islvt_32_test,data\continuous_eval_clips\islvt_32_test.mp4,It is cold coffee.,it cold coffee,test,32
+islvt_33_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\33 pune cold(2).mp4,It is cold in Pune.,pune cold,train,33
+islvt_33_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\33 pune cold.mp4,It is cold in Pune.,pune cold,train,33
+islvt_34_tr_34 pizza food healthy not,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\34 pizza food healthy not.mp4,Pizza is not healthy food.,pizza food healthy not,train,34
+islvt_34_dev,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\34 pizza food healthy not(2).mp4,Pizza is not healthy food.,pizza food healthy not,dev,34
+islvt_35_tr_35 milk health good,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\35 milk health good.mp4,Milk is good for health.,milk health good,train,35
+islvt_35_test,data\continuous_eval_clips\islvt_35_test.mp4,Milk is good for health.,milk health good,test,35
+islvt_36_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\36 children milk drink like(2).mp4,Children like to drink milk.,children milk drink like,train,36
+islvt_36_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\36 children milk drink like.mp4,Children like to drink milk.,children milk drink like,train,36
+islvt_37_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\37 coffee hot(2).mp4,Coffee is hot.,coffee hot,train,37
+islvt_37_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\37 coffee hot.mp4,Coffee is hot.,coffee hot,train,37
+islvt_38_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\38 curd sweet(2).mp4,Curd is sweet.,curd sweet,train,38
+islvt_38_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\38 curd sweet.mp4,Curd is sweet.,curd sweet,train,38
+islvt_39_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\39 egg white(2).mp4,Eggs are white.,egg white,train,39
+islvt_39_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\39 egg white.mp4,Eggs are white.,egg white,train,39
+islvt_40_tr_40 my bag color blue,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\40 my bag color blue.mp4,My bag is blue in colour.,my bag color blue,train,40
+islvt_40_dev,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\40 my bag color blue(2).mp4,My bag is blue in colour.,my bag color blue,dev,40
+islvt_41_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\41 dress color green(2).mp4,The dress is green.,dress color green,train,41
+islvt_41_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\41 dress color green.mp4,The dress is green.,dress color green,train,41
+islvt_43_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\43 eyescolor black.mp4,Black eyes.,eyescolor black,train,43
+islvt_44_tr_44 i black coffe like,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\44 i black coffe like.mp4,I love black coffee.,i black coffe like,train,44
+islvt_44_test,data\continuous_eval_clips\islvt_44_test.mp4,I love black coffee.,i black coffe like,test,44
+islvt_45_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\45 she money not(2).mp4,She has no money.,she money not,train,45
+islvt_45_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\45 she money not.mp4,She has no money.,she money not,train,45
+islvt_46_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\46 apple in vitamin-mineral have(2).mp4,Apples are nutritious.,apple in vitamin-mineral have,train,46
+islvt_46_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\46 apple in vitamin-mineral have.mp4,Apples are nutritious.,apple in vitamin-mineral have,train,46
+islvt_47_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\47 cheese topings good(2).mp4,Cheese toppings are good.,cheese topings good,train,47
+islvt_47_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\47 cheese topings good.mp4,Cheese toppings are good.,cheese topings good,train,47
+islvt_48_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\48 he drink more(2).mp4,He drinks too much.,he drink more,train,48
+islvt_48_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\48 he drink more.mp4,He drinks too much.,he drink more,train,48
+islvt_49_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\49 she live life like queen(2).mp4,She lives life like a queen.,she live life like queen,train,49
+islvt_49_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\49 she live life like queen.mp4,She lives life like a queen.,she live life like queen,train,49
+islvt_50_tr_50 i fruit fork eat,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\50 i fruit fork eat.mp4,I eat fruits with a fork.,i fruit fork eat,train,50
+islvt_50_test,data\continuous_eval_clips\islvt_50_test.mp4,I eat fruits with a fork.,i fruit fork eat,test,50
+islvt_51_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\51 Cup color white light(2).mp4,The cup is white in colour.,Cup color white light,train,51
+islvt_51_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\51 Cup color white light.mp4,The cup is white in colour.,Cup color white light,train,51
+islvt_52_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\52 cereals protein have(2).mp4,Cereals have protein.,cereals protein have,train,52
+islvt_52_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\52 cereals protein have.mp4,Cereals have protein.,cereals protein have,train,52
+islvt_53_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\53 water cold- Copy.mp4,Water is cold.,water  cold,train,53
+islvt_54_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\54 cookies stale(2).mp4,Cookies are stale.,cookies stale,train,54
+islvt_54_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\54 cookies stale.mp4,Cookies are stale.,cookies stale,train,54
+islvt_55_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\55 cookies fresh(2).mp4,Cookies are fresh.,cookies fresh,train,55
+islvt_55_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\55 cookies fresh.mp4,Cookies are fresh.,cookies fresh,train,55
+islvt_56_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\56 clothes old.mp4,Clothes are old.,clothes old,train,56
+islvt_56_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\56 clothes old_1.mp4,Clothes are old.,clothes old,train,56
+islvt_57_tr_57 shirt white,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\57 shirt white.mp4,The shirt is white.,shirt white,train,57
+islvt_57_dev,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\57 shirt white(2).mp4,The shirt is white.,shirt white,dev,57
+islvt_58_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\58 pants old.mp4,Pants are old.,pants  old,train,58
+islvt_58_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\58 pants old_1.mp4,Pants are old.,pants  old,train,58
+islvt_59_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\59 socks torn(2).mp4,Socks are torn.,socks torn,train,59
+islvt_59_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\59 socks torn.mp4,Socks are torn.,socks torn,train,59
+islvt_60_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\60 shoes dirty(2).mp4,Shoes are dirty.,shoes dirty,train,60
+islvt_60_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\60 shoes dirty.mp4,Shoes are dirty.,shoes dirty,train,60
+islvt_61_tr_61 Health important,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\61 Health important.mp4,Health is important.,Health important,train,61
+islvt_61_test,data\continuous_eval_clips\islvt_61_test.mp4,Health is important.,Health important,test,61
+islvt_62_tr_62 your hands wash,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\62 your hands wash.mp4,Wash your hands.,your hands wash,train,62
+islvt_62_test,data\continuous_eval_clips\islvt_62_test.mp4,Wash your hands.,your hands wash,test,62
+islvt_63_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\63 i her give ten rupees have(2).mp4,I have to give her ten rupees.,i her give ten rupees have,train,63
+islvt_63_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\63 i her give ten rupees have.mp4,I have to give her ten rupees.,i her give ten rupees have,train,63
+islvt_64_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\64 Money american use dollars-GZoEyI.mp4,Dollars are American currency.,Money american use dollars,train,64
+islvt_65_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\65 coins many too(2).mp4,There are too many coins.,coins many too,train,65
+islvt_65_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\65 coins many too.mp4,There are too many coins.,coins many too,train,65
+islvt_66_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\66 ticket cost what.mp4,What is the cost of tickets?,tickets cost  what,train,66
+islvt_66_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\66 tickets cost what.mp4,What is the cost of tickets?,tickets cost  what,train,66
+islvt_67_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\67 i paisa five have(2).mp4,I have five paisa.,i paisa five have,train,67
+islvt_67_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\67 i paisa five have.mp4,I have five paisa.,i paisa five have,train,67
+islvt_68_tr_68 there zoo in animals many,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\68 there zoo in animals many.mp4,There are many animals in the zoo.,there zoo in animals many,train,68
+islvt_68_dev,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\68 there zoo in animals many(2).mp4,There are many animals in the zoo.,there zoo in animals many,dev,68
+islvt_69_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\69 Cat apet animal(2).mp4,A cat is a pet animal.,Cat  apet animal,train,69
+islvt_69_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\69 Cat apet animal.mp4,A cat is a pet animal.,Cat  apet animal,train,69
+islvt_70_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\70 dog pet animal(2).mp4,A dog is a pet animal.,dog  pet animal,train,70
+islvt_70_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\70 dog pet animal.mp4,A dog is a pet animal.,dog  pet animal,train,70
+islvt_71_tr_71 birds sky fly,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\71 birds sky fly.mp4,Birds fly in the sky.,birds sky fly,train,71
+islvt_71_test,data\continuous_eval_clips\islvt_71_test.mp4,Birds fly in the sky.,birds sky fly,test,71
+islvt_72_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\72 i bathroom go(2).mp4,I go to the bathroom.,i  bathroom go,train,72
+islvt_72_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\72 i bathroom go.mp4,I go to the bathroom.,i  bathroom go,train,72
+islvt_73_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\73 my teeth brush(2).mp4,I brush my teeth.,my teeth brush,train,73
+islvt_73_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\73 my teeth brush.mp4,I brush my teeth.,my teeth brush,train,73
+islvt_74_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\74 her teeth broke.mp4,She broke her teeth.,her  teeth  broke,train,74
+islvt_75_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\75 sleep well(2).mp4,Sleep well.,sleep well,train,75
+islvt_75_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\75 sleep well.mp4,Sleep well.,sleep well,train,75
+islvt_76_tr_76 his hair comb will,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\76 his hair comb will.mp4,He will comb his hair.,his hair  comb will,train,76
+islvt_76_test,data\continuous_eval_clips\islvt_76_test.mp4,He will comb his hair.,his hair  comb will,test,76
+islvt_77_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\77 room in sun light 2.mp4,There is sunlight in the room.,room in sun  light,train,77
+islvt_77_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\77 room in sun light.mp4,There is sunlight in the room.,room in sun  light,train,77
+islvt_79_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\79 your Teeth clean 2.mp4,Clean your teeth.,your Teeth clean,train,79
+islvt_80_tr_80 floor clean,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\80 floor clean.mp4,Clean the floor.,floor clean,train,80
+islvt_80_dev,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\80 floor clean(2).mp4,Clean the floor.,floor clean,dev,80
+islvt_81_0,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\81 this comb wooden(2).mp4,This is a wooden comb.,this comb  wooden,train,81
+islvt_81_1,data\islvt_raw\Indian Sign Language Video and Text dataset for sentences (ISLVT)\81 this comb wooden.mp4,This is a wooden comb.,this comb  wooden,train,81

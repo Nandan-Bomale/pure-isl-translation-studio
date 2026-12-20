@@ -1,0 +1,31 @@
+{
+  "most_frequent": {
+    "count": 2,
+    "bleu_1": 16.67,
+    "bleu_2": 3.12,
+    "bleu_3": 1.79,
+    "bleu_4": 2.97,
+    "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "chrf": 14.1,
+    "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+    "rouge_1": 5.88,
+    "rouge_2": 0.0,
+    "rouge_l": 5.88,
+    "predicted_sentence": "Birbal started smiling and drew a longer line.",
+    "train_frequency": 1
+  },
+  "pose_knn": {
+    "count": 2,
+    "bleu_1": 16.67,
+    "bleu_2": 3.12,
+    "bleu_3": 1.79,
+    "bleu_4": 2.97,
+    "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "chrf": 14.1,
+    "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+    "rouge_1": 5.88,
+    "rouge_2": 0.0,
+    "rouge_l": 5.88,
+    "num_evaluated": 2
+  }
+}

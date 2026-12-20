@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ISL Neural Conversation Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Sans+Kannada:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F4F5F7;
+      --surface: #FFFFFF;
+      --surface-alt: #F8F9FA;
+      --stage: #111317;
+      --border: #E3E5EA;
+      --border-strong: #CBD0DA;
+      --ink: #14161A;
+      --muted: #6B7180;
+      --subtle: #9CA3AF;
+      --indigo: #4B4FE0;
+      --indigo-hover: #3F43CC;
+      --indigo-soft: #EEF0FF;
+      --indigo-border: #C7CAFA;
+      --green: #1F9D6B;
+      --green-soft: #ECFDF5;
+      --green-border: #A7F3D0;
+      --amber: #B45309;
+      --amber-soft: #FFFBEB;
+      --amber-border: #FDE68A;
+      --red: #DC2626;
+      --red-soft: #FEF2F2;
+      --red-border: #FECACA;
+      --radius-card: 12px;
+      --radius-sm: 8px;
+      --shadow-xs: 0 1px 2px rgba(20, 22, 26, 0.04);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+    .hi-font { font-family: "Noto Sans Devanagari", "Inter", sans-serif; }
+    .kn-font { font-family: "Noto Sans Kannada", "Inter", sans-serif; }
+
+    .topbar {
+      height: 58px; background: var(--surface); border-bottom: 1px solid var(--border);
+      padding: 0 20px; display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; position: sticky; top: 0; z-index: 40;
+    }
+    .brand-group { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand-mark {
+      width: 28px; height: 28px; border-radius: 8px; background: var(--indigo); color: #FFFFFF;
+      display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; letter-spacing: -0.02em; flex-shrink: 0;
+    }
+    .brand-title { font-size: 14px; font-weight: 600; color: var(--ink); white-space: nowrap; }
+    .brand-sub { font-size: 12px; color: var(--muted); padding-left: 10px; border-left: 1px solid var(--border); white-space: nowrap; }
+
+    .seg-tabs { display: flex; align-items: center; gap: 3px; background: var(--bg); border: 1px solid var(--border); padding: 3px; border-radius: 10px; }
+    .seg-btn {
+      border: 1px solid transparent; background: transparent; color: var(--muted); font-size: 13px; font-weight: 500;
+      padding: 6px 14px; border-radius: 7px; cursor: pointer; transition: all 0.15s ease; white-space: nowrap;
+    }
+    .seg-btn:hover { color: var(--ink); }
+    .seg-btn.active { background: var(--surface); color: var(--ink); font-weight: 600; border-color: var(--border); box-shadow: var(--shadow-xs); }
+
+    .status-group { display: flex; align-items: center; gap: 8px; }
+    .status-pill {
+      display: inline-flex; align-items: center; gap: 8px; background: var(--surface-alt); border: 1px solid var(--border);
+      padding: 5px 12px; border-radius: 999px; font-size: 12px; color: var(--muted); font-weight: 500; white-space: nowrap;
+    }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); flex-shrink: 0; }
+
+    .shell { flex: 1; display: flex; min-height: 0; }
+    .left-rail {
+      width: 54px; background: var(--surface); border-right: 1px solid var(--border);
+      display: flex; flex-direction: column; align-items: center; padding: 14px 0; gap: 8px; flex-shrink: 0;
+    }
+    .rail-btn {
+      width: 36px; height: 36px; border-radius: 9px; border: 1px solid transparent; background: transparent;
+      color: var(--muted); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.15s ease;
+    }
+    .rail-btn:hover { background: var(--surface-alt); color: var(--ink); }
+    .rail-btn.active { background: var(--indigo-soft); color: var(--indigo); border-color: var(--indigo-border); }
+    .rail-spacer { flex: 1; }
+    .rail-kbd { font-size: 10px; color: var(--subtle); text-align: center; line-height: 1.4; padding: 6px 4px; }
+
+    .workspace { flex: 1; padding: 18px 20px; max-width: 1580px; width: 100%; margin: 0 auto; }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    .studio-grid { display: grid; grid-template-columns: minmax(0, 1fr) 416px; gap: 18px; align-items: start; }
+    @media (max-width: 1120px) { .studio-grid { grid-template-columns: 1fr; } .brand-sub { display: none; } }
+    @media (max-width: 720px) { .left-rail { display: none; } .topbar { padding: 8px 12px; height: auto; flex-wrap: wrap; } .workspace { padding: 12px; } }
+    .col-stack { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-card); padding: 16px; box-shadow: var(--shadow-xs); }
+    .card-sm { padding: 12px 14px; }
+    .card-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+    .card-label { font-size: 12px; font-weight: 600; color: var(--muted); letter-spacing: 0.01em; }
+
+    .badge {
+      display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border-radius: 999px;
+      font-size: 11.5px; font-weight: 600; white-space: nowrap; border: 1px solid var(--border); background: var(--surface-alt); color: var(--muted);
+    }
+    .badge.green { background: var(--green-soft); border-color: var(--green-border); color: var(--green); }
+    .badge.indigo { background: var(--indigo-soft); border-color: var(--indigo-border); color: var(--indigo); }
+    .badge.amber { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 8px 14px; border-radius: var(--radius-sm);
+      font-size: 13px; font-weight: 600; cursor: pointer; border: 1px solid var(--border); background: var(--surface); color: var(--ink);
+      transition: all 0.14s ease; white-space: nowrap;
+    }
+    .btn:hover:not(:disabled) { background: var(--surface-alt); border-color: var(--border-strong); }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+    .btn-primary { background: var(--indigo); border-color: var(--indigo); color: #FFFFFF; }
+    .btn-primary:hover:not(:disabled) { background: var(--indigo-hover); border-color: var(--indigo-hover); }
+    .btn-ghost { background: transparent; border-color: transparent; color: var(--muted); padding: 6px 10px; }
+    .btn-ghost:hover:not(:disabled) { background: var(--surface-alt); color: var(--ink); }
+    .btn-danger-ghost { color: var(--red); background: var(--red-soft); border-color: var(--red-border); }
+    .btn-icon { width: 34px; height: 34px; padding: 0; border-radius: 8px; flex-shrink: 0; }
+    .btn-icon.primary { background: var(--indigo); border-color: var(--indigo); color: #FFFFFF; }
+    .btn-icon.primary:hover { background: var(--indigo-hover); }
+
+    .stage {
+      position: relative; width: 100%; aspect-ratio: 16 / 9; min-height: 360px; max-height: 560px;
+      background: var(--stage); border-radius: var(--radius-card); overflow: hidden;
+      border: 1px solid #222631; display: flex; align-items: center; justify-content: center;
+    }
+    .stage video, .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+    .stage video.mirrored, .stage canvas.mirrored { transform: scaleX(-1); }
+
+    .stage-overlay-top {
+      position: absolute; top: 12px; left: 12px; right: 12px; display: flex; justify-content: space-between;
+      align-items: center; gap: 8px; pointer-events: none; z-index: 6;
+    }
+    .stage-pill {
+      background: rgba(17, 19, 23, 0.78); backdrop-filter: blur(8px); border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #F3F4F6; padding: 5px 11px; border-radius: 8px; font-size: 12px; font-weight: 500;
+    }
+    .stage-pill.live { border-color: rgba(31, 157, 107, 0.45); color: #6EE7B7; }
+
+    .stage-empty { position: relative; z-index: 3; text-align: center; color: #9CA3AF; padding: 28px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+    .stage-empty-icon {
+      width: 52px; height: 52px; border-radius: 14px; background: rgba(75, 79, 224, 0.14);
+      border: 1px solid rgba(75, 79, 224, 0.35); color: #818CF8; display: flex; align-items: center; justify-content: center;
+    }
+    .stage-progress { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(255, 255, 255, 0.08); z-index: 7; overflow: hidden; }
+    .stage-progress-fill { height: 100%; width: 0%; background: var(--indigo); transition: width 0.25s ease; }
+    .stage-progress-fill.indeterminate { width: 45%; animation: slideLoop 1.15s infinite ease-in-out; }
+    @keyframes slideLoop { 0% { transform: translateX(-100%); } 100% { transform: translateX(250%); } }
+
+    .gloss-bar {
+      display: flex; align-items: center; gap: 8px; flex-wrap: wrap; min-height: 44px; padding: 8px 12px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-card); box-shadow: var(--shadow-xs);
+    }
+    .gloss-chip {
+      display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 6px;
+      font-size: 12px; font-weight: 600; background: var(--surface-alt); border: 1px solid var(--border); color: var(--ink);
+    }
+    .gloss-chip.active { background: var(--indigo); border-color: var(--indigo); color: #FFFFFF; }
+    .gloss-chip.pending { background: var(--indigo-soft); border-color: var(--indigo-border); color: var(--indigo); border-style: dashed; }
+    .gloss-x { cursor: pointer; opacity: 0.65; font-size: 13px; }
+    .gloss-x:hover { opacity: 1; color: var(--red); }
+
+    .control-strip {
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-card); padding: 10px 14px; box-shadow: var(--shadow-xs);
+    }
+    .control-group { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .toggle-pill {
+      display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 7px;
+      border: 1px solid var(--border); background: var(--surface-alt); font-size: 12px; font-weight: 500; color: var(--ink); cursor: pointer; user-select: none;
+    }
+    .toggle-pill input { accent-color: var(--indigo); cursor: pointer; }
+
+    .hero-translation { font-size: 21px; font-weight: 600; line-height: 1.38; color: var(--ink); min-height: 54px; word-break: break-word; }
+    .hero-muted { color: var(--subtle); font-weight: 400; font-size: 16px; }
+    .indic-text { font-size: 15.5px; line-height: 1.5; color: var(--ink); min-height: 24px; }
+    .tts-line { height: 2px; border-radius: 2px; background: var(--bg); margin-top: 10px; overflow: hidden; }
+    .tts-line > div { width: 0%; height: 100%; background: var(--indigo); transition: width 0.25s linear; }
+    .tts-line.speaking > div { width: 100%; transition: width 2.2s linear; }
+
+    .cand-row { display: grid; grid-template-columns: minmax(0, 1fr) 76px 38px; align-items: center; gap: 8px; font-size: 12px; margin-bottom: 5px; }
+    .cand-bar { height: 6px; background: var(--bg); border-radius: 99px; overflow: hidden; }
+    .cand-bar > div { height: 100%; background: var(--indigo); border-radius: 99px; }
+
+    .history-list { max-height: 210px; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; }
+    .history-item { padding: 8px 10px; border-radius: 8px; background: var(--surface-alt); border: 1px solid var(--border); font-size: 12.5px; }
+    .history-head { display: flex; justify-content: space-between; align-items: center; font-weight: 500; color: var(--ink); gap: 8px; }
+    .history-sub { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+
+    .dropzone-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+      background: var(--surface); border: 1.5px dashed var(--border-strong); border-radius: var(--radius-card); padding: 12px 14px; transition: all 0.15s ease;
+    }
+    .dropzone-bar.dragover { border-color: var(--indigo); background: var(--indigo-soft); }
+    .dropzone-meta { display: flex; align-items: center; gap: 11px; min-width: 0; flex: 1; }
+    .dropzone-icon {
+      width: 36px; height: 36px; border-radius: 9px; background: var(--surface-alt); border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center; color: var(--indigo); flex-shrink: 0; cursor: pointer;
+    }
+
+    .filter-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .filter-pill {
+      padding: 4px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 600;
+      background: var(--surface-alt); border: 1px solid var(--border); color: var(--muted); cursor: pointer; transition: all 0.12s ease;
+    }
+    .filter-pill:hover { color: var(--ink); border-color: var(--border-strong); }
+    .filter-pill.active { background: var(--indigo); border-color: var(--indigo); color: #FFFFFF; }
+
+    .clips-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 7px; max-height: 220px; overflow-y: auto; padding-right: 2px; }
+    .clip-btn {
+      text-align: left; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--surface-alt); cursor: pointer; transition: all 0.12s ease; display: flex; flex-direction: column; gap: 3px;
+    }
+    .clip-btn:hover { border-color: var(--indigo-border); background: #FFFFFF; }
+    .clip-btn.selected { border-color: var(--indigo); background: var(--indigo-soft); box-shadow: 0 0 0 1px var(--indigo); }
+    .clip-btn-title { font-size: 12.5px; font-weight: 600; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .clip-btn-sub { font-size: 11px; color: var(--muted); display: flex; justify-content: space-between; gap: 6px; }
+
+    .ref-box { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; margin-bottom: 10px; }
+    .pred-box { background: #FFFFFF; border: 1.5px solid var(--indigo); border-radius: 9px; padding: 11px 13px; }
+    .box-eyebrow { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 5px; display: flex; justify-content: space-between; align-items: center; }
+    .box-sentence { font-size: 16.5px; font-weight: 600; line-height: 1.4; color: var(--ink); word-break: break-word; }
+    .tok-hit { background: var(--green-soft); color: #065F46; padding: 0 3px; border-radius: 4px; }
+    .tok-miss { background: var(--amber-soft); color: #92400E; padding: 0 3px; border-radius: 4px; }
+
+    .kpi-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .kpi-tile { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+    .kpi-label { font-size: 11px; color: var(--muted); font-weight: 500; margin-bottom: 3px; }
+    .kpi-val { font-size: 15px; font-weight: 600; color: var(--ink); }
+
+    .kpi-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+    @media (max-width: 900px) { .kpi-4 { grid-template-columns: repeat(2, 1fr); } }
+    .eval-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+    @media (max-width: 1020px) { .eval-grid { grid-template-columns: 1fr; } }
+
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+    th { text-align: left; padding: 9px 10px; color: var(--muted); font-weight: 600; border-bottom: 1px solid var(--border); background: var(--surface-alt); font-size: 11.5px; }
+    td { padding: 9px 10px; border-bottom: 1px solid var(--border); color: var(--ink); }
+    tr:last-child td { border-bottom: none; }
+
+    .vocab-pill { display: inline-block; padding: 4px 10px; margin: 3px; border-radius: 999px; font-size: 12px; font-weight: 500; background: var(--surface-alt); border: 1px solid var(--border); color: var(--ink); }
+    .search-input { width: 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-alt); color: var(--ink); font-size: 13px; margin-bottom: 10px; outline: none; }
+    .search-input:focus { border-color: var(--indigo); background: #FFFFFF; }
+    select.clean-select { padding: 7px 11px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-alt); color: var(--ink); font-size: 12.5px; font-weight: 500; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-group">
+      <div class="brand-mark">ISL</div>
+      <div class="brand-title">ISL Neural Conversation Studio</div>
+      <div class="brand-sub" id="topSubTitle">Live Camera</div>
+    </div>
+
+    <nav class="seg-tabs" aria-label="Studio workspace views">
+      <button class="seg-btn active" id="nav-live" onclick="switchTab('live', this)">Live Camera</button>
+      <button class="seg-btn" id="nav-video" onclick="switchTab('video', this)">Continuous Video Lab</button>
+      <button class="seg-btn" id="nav-metrics" onclick="switchTab('metrics', this)">Evaluation &amp; Vocabulary</button>
+    </nav>
+
+    <div class="status-group">
+      <div class="status-pill" id="modelStatusPill">
+        <span class="dot" id="modelStatusDot"></span>
+        <span id="modelBadge">Loading model...</span>
+      </div>
+      <div class="status-pill mono" id="accBadge">Benchmarking...</div>
+    </div>
+  </header>
+
+  <div class="shell">
+    <aside class="left-rail" aria-label="Quick view switcher">
+      <button class="rail-btn active" id="rail-live" title="Live Camera" onclick="switchTab('live', document.getElementById('nav-live'))">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+      </button>
+      <button class="rail-btn" id="rail-video" title="Continuous Video Lab" onclick="switchTab('video', document.getElementById('nav-video'))">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="m10 8 6 4-6 4Z"/></svg>
+      </button>
+      <button class="rail-btn" id="rail-metrics" title="Evaluation & Vocabulary" onclick="switchTab('metrics', document.getElementById('nav-metrics'))">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+      </button>
+      <div class="rail-spacer"></div>
+      <div class="rail-kbd mono" title="Keyboard shortcuts">SPACE<br/>Commit<br/><br/>C<br/>Clear</div>
+    </aside>
+
+    <main class="workspace">
+      <section id="tab-live" class="tab-panel active">
+        <div class="studio-grid">
+          <div class="col-stack">
+            <div class="stage">
+              <video id="camVideo" class="mirrored" autoplay playsinline muted></video>
+              <canvas id="hudCanvas" class="mirrored"></canvas>
+
+              <div class="stage-overlay-top">
+                <div class="stage-pill" id="framingStatus">Hands 0/2 &middot; Camera idle</div>
+                <div style="display:flex;gap:6px;align-items:center;">
+                  <div class="stage-pill mono" id="fpsBadge">0 FPS</div>
+                  <div class="stage-pill mono" id="latBadge">-- ms</div>
+                  <div class="stage-pill" id="wsState">Standby</div>
+                </div>
+              </div>
+
+              <div class="stage-empty" id="camPlaceholder">
+                <div class="stage-empty-icon">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+                </div>
+                <div style="color:#E5E7EB;font-weight:600;font-size:14px;">Real-Time Skeleton HUD Ready</div>
+                <div style="font-size:12.5px;max-width:340px;">Start webcam to run smooth 25+ FPS Pure-ISL skeleton tracking with real-time English, Hindi &amp; Kannada output.</div>
+                <button class="btn btn-primary" onclick="startCamera()">Start Live Camera</button>
+              </div>
+
+              <div class="stage-progress"><div class="stage-progress-fill" id="liveActivityBar"></div></div>
+            </div>
+
+            <div class="gloss-bar" id="glossStrip">
+              <span style="color:var(--muted);font-size:12.5px;">Perform signs clearly (0.7&ndash;2.5s). Live detected glosses &amp; confirmed phrases appear here...</span>
+            </div>
+
+            <div class="control-strip">
+              <div class="control-group">
+                <button class="btn btn-primary" id="btnStartCam" onclick="startCamera()">Start Camera</button>
+                <button class="btn btn-danger-ghost" id="btnStopCam" onclick="stopCamera()" style="display:none;">Stop Camera</button>
+                <button class="btn" id="btnPauseCam" onclick="togglePauseCamera()" style="display:none;">Pause</button>
+                <button class="btn" onclick="commitTurn()">Commit (Space)</button>
+                <button class="btn btn-ghost" onclick="undoGloss()">Undo</button>
+                <button class="btn btn-ghost" onclick="clearCurrent()">Clear (C)</button>
+              </div>
+              <div class="control-group">
+                <select id="liveSignMode" class="clean-select" onchange="changeLiveMode(this.value)">
+                  <option value="fast_signs">Fast ISL Signs (INCLUDE-44, 25+ FPS)</option>
+                  <option value="continuous">Continuous ISL Sentence (Uni-Sign)</option>
+                </select>
+                <label class="toggle-pill"><input type="checkbox" id="chkPreMirror" checked />Mirror</label>
+                <label class="toggle-pill"><input type="checkbox" id="chkAutoCommit" checked />Auto-Commit</label>
+                <label class="toggle-pill"><input type="checkbox" id="chkSpeak" />Voice TTS</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-stack">
+            <div class="card">
+              <div class="card-head">
+                <span class="card-label">English Translation</span>
+                <span class="badge green" id="statLiveWord">Ready</span>
+              </div>
+              <div class="hero-translation" id="liveEnBox">
+                <span class="hero-muted">Perform signs to start a conversation...</span>
+              </div>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:12px;">
+                <span class="mono" style="font-size:11.5px;color:var(--muted);" id="liveSubMeta">Hands <span id="statHands">0/2</span> &middot; Motion <span id="statEnergy">0.00</span></span>
+                <button class="btn btn-icon primary" title="Speak English" onclick="speakText(document.getElementById('liveEnBox').innerText, 'en-IN', null)">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="card card-sm">
+              <div class="card-head" style="margin-bottom:6px;">
+                <span class="card-label">Hindi (&#2361;&#2367;&#2344;&#2381;&#2342;&#2368;)</span>
+                <button class="btn btn-icon" title="Speak Hindi" onclick="speakText(document.getElementById('liveHiBox').innerText, 'hi-IN', 'liveHiLine')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </button>
+              </div>
+              <div class="indic-text hi-font" id="liveHiBox">--</div>
+              <div class="tts-line" id="liveHiLine"><div></div></div>
+            </div>
+
+            <div class="card card-sm">
+              <div class="card-head" style="margin-bottom:6px;">
+                <span class="card-label">Kannada (&#3221;&#3240;&#3277;&#3240;&#3233;)</span>
+                <button class="btn btn-icon" title="Speak Kannada" onclick="speakText(document.getElementById('liveKnBox').innerText, 'kn-IN', 'liveKnLine')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </button>
+              </div>
+              <div class="indic-text kn-font" id="liveKnBox">--</div>
+              <div class="tts-line" id="liveKnLine"><div></div></div>
+            </div>
+
+        <div class="card card-sm" id="liveCandidatesCard" style="display:none;">
+          <div class="card-head" style="margin-bottom:8px;">
+            <span class="card-label">Live Top-3 Candidates</span>
+          </div>
+          <div id="top3List"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-label">Conversation History</span>
+            <div style="display:flex;gap:8px;">
+              <button class="btn btn-ghost" style="font-size:12px;color:var(--indigo);" onclick="copyParagraph()">Copy paragraph</button>
+              <button class="btn btn-ghost" style="font-size:12px;" onclick="newParagraph()">Reset</button>
+            </div>
+          </div>
+          <div class="history-list" id="transcriptBox">
+            <div style="color:var(--subtle);font-size:12px;">No committed turns yet. Press Space or Auto-Commit.</div>
+          </div>
+          <div style="margin-top:10px;padding-top:10px;border-top:1px solid var(--border);font-size:12.5px;color:var(--ink);" id="fullParagraphBox"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-video" class="tab-panel">
+    <div class="studio-grid">
+      <div class="col-stack">
+        <div class="stage">
+          <video id="trackedResultVideo" controls playsinline style="display:none;"></video>
+          <div class="stage-overlay-top">
+            <div class="stage-pill" id="vidStageTitle">No clip loaded</div>
+            <div style="display:flex;gap:6px;align-items:center;">
+              <div class="stage-pill mono live" id="vidStageTelemetry">Ready</div>
+            </div>
+          </div>
+          <div class="stage-empty" id="vidPlaceholder">
+            <div class="stage-empty-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+            </div>
+            <div style="color:#E5E7EB;font-weight:600;font-size:14px;">Continuous Video Translation &amp; Skeleton Verification</div>
+            <div style="font-size:12.5px;max-width:390px;">Select any verified continuous ISL benchmark below or drop an MP4/MOV video to inspect tracked skeletal overlay and Gold vs Model accuracy.</div>
+          </div>
+          <div class="stage-progress"><div class="stage-progress-fill" id="vidProgressBar"></div></div>
+        </div>
+
+        <div class="dropzone-bar" id="dropzoneBar">
+          <div class="dropzone-meta" onclick="document.getElementById('videoFileInput').click()" style="cursor:pointer;">
+            <div class="dropzone-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            </div>
+            <div style="min-width:0;">
+              <div style="font-size:13px;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" id="dropFileName">Drop ISL video clip (.mp4, .mov) or click to browse</div>
+              <div style="font-size:11.5px;color:var(--muted);" id="videoStatusMsg">Pure-ISL COCO-133 LoRA continuous sentence translation</div>
+            </div>
+            <input type="file" id="videoFileInput" accept="video/*" style="display:none;" onchange="onFilePicked(this)" />
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <span class="badge indigo">Pure ISL</span>
+            <input type="hidden" id="signModeSelect" value="isl" />
+            <button class="btn btn-primary" id="btnTranslateVid" onclick="uploadAndTranslate()">Translate Clip</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head" style="margin-bottom:8px;">
+            <span class="card-label">Verified Continuous Test Dataset (<span id="clipGalleryCount">0</span> Clips &middot; Click to Run Blind Inference)</span>
+            <input type="text" id="clipSearchInput" placeholder="Search label or filename..." oninput="renderClipGallery()" class="search-input" style="width:210px;margin-bottom:0;padding:5px 10px;font-size:12px;" />
+          </div>
+          <div class="filter-pills" id="datasetFilterPills"></div>
+          <div class="clips-grid" id="sampleClipsGrid"></div>
+        </div>
+      </div>
+
+      <div class="col-stack">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-label">Gold Reference vs Model Prediction</span>
+            <span class="badge" id="vidMatchBadge">Awaiting clip</span>
+          </div>
+
+          <div class="ref-box" id="goldRefBox">
+            <div class="box-eyebrow" style="color:var(--muted);">
+              <span>GOLD REFERENCE</span>
+              <span id="vidDatasetTag" class="mono">--</span>
+            </div>
+            <div class="box-sentence" id="vidGoldOut" style="font-weight:500;color:var(--ink);">Select a verified benchmark clip to view ground truth.</div>
+            <div id="vidGlossHint" style="font-size:11.5px;color:var(--muted);margin-top:4px;display:none;"></div>
+          </div>
+
+          <div class="pred-box">
+            <div class="box-eyebrow" style="color:var(--indigo);">
+              <span id="vidEngineLabel">MODEL PREDICTION</span>
+              <button class="btn btn-ghost" style="padding:2px 6px;font-size:11.5px;color:var(--indigo);" onclick="speakText(lastVidPredictionText, 'en-IN', null)">Speak EN</button>
+            </div>
+            <div class="box-sentence" id="vidSeqOut">--</div>
+          </div>
+
+          <div style="margin-top:10px;font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between;gap:8px;">
+            <span id="vidClsOut" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">--</span>
+          </div>
+        </div>
+
+        <div class="card card-sm">
+          <div class="card-head" style="margin-bottom:6px;">
+            <span class="card-label">Hindi (&#2361;&#2367;&#2344;&#2381;&#2342;&#2368;)</span>
+            <button class="btn btn-icon" title="Speak Hindi" onclick="speakText(document.getElementById('vidHiOut').innerText, 'hi-IN', 'vidHiLine')">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </button>
+          </div>
+          <div class="indic-text hi-font" id="vidHiOut">--</div>
+          <div class="tts-line" id="vidHiLine"><div></div></div>
+        </div>
+
+        <div class="card card-sm">
+          <div class="card-head" style="margin-bottom:6px;">
+            <span class="card-label">Kannada (&#3221;&#3240;&#3277;&#3240;&#3233;)</span>
+            <button class="btn btn-icon" title="Speak Kannada" onclick="speakText(document.getElementById('vidKnOut').innerText, 'kn-IN', 'vidKnLine')">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </button>
+          </div>
+          <div class="indic-text kn-font" id="vidKnOut">--</div>
+          <div class="tts-line" id="vidKnLine"><div></div></div>
+        </div>
+        <div class="kpi-3">
+          <div class="kpi-tile">
+            <div class="kpi-label">Latency</div>
+            <div class="kpi-val mono" id="vidLat">--</div>
+          </div>
+          <div class="kpi-tile">
+            <div class="kpi-label">Throughput</div>
+            <div class="kpi-val mono" id="vidFps">--</div>
+          </div>
+          <div class="kpi-tile">
+            <div class="kpi-label">Confidence</div>
+            <div class="kpi-val mono" id="vidConf" style="color:var(--green);">--</div>
+          </div>
+        </div>
+
+        <div class="card card-sm">
+          <div class="card-head" style="margin-bottom:5px;">
+            <span class="card-label">Turn / Beam Trace</span>
+          </div>
+          <div id="vidTop3" class="mono" style="font-size:11.5px;color:var(--muted);line-height:1.45;">--</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-metrics" class="tab-panel">
+    <div class="kpi-4">
+      <div class="kpi-tile">
+        <div class="kpi-label">Active Engine</div>
+        <div class="kpi-val" id="kpiEngine" style="font-size:14px;">--</div>
+      </div>
+      <div class="kpi-tile">
+        <div class="kpi-label">Spotter Test Top-1</div>
+        <div class="kpi-val mono" id="kpiSpotterAcc">94.16%</div>
+      </div>
+      <div class="kpi-tile">
+        <div class="kpi-label">Active Concept Vocab</div>
+        <div class="kpi-val mono" id="vocabCount">--</div>
+      </div>
+      <div class="kpi-tile">
+        <div class="kpi-label">Verified Benchmark Clips</div>
+        <div class="kpi-val mono" id="kpiBenchCount">--</div>
+      </div>
+    </div>
+
+    <div class="eval-grid">
+      <div class="col-stack">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-label">Held-Out Continuous Translation Evaluation (Zero Leakage)</span>
+            <span class="badge indigo mono" id="evalSourceBadge">--</span>
+          </div>
+          <table id="metricsTable">
+            <thead>
+              <tr>
+                <th>Split</th>
+                <th>Clips</th>
+                <th>Exact %</th>
+                <th>BLEU-1</th>
+                <th>BLEU-4</th>
+                <th>ROUGE-L</th>
+                <th>chrF</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+          <div id="seqMetricsBox" style="margin-top:12px;padding:10px 12px;border-radius:8px;background:var(--surface-alt);border:1px solid var(--border);font-size:12.5px;color:var(--muted);">Loading evaluation details...</div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-label">Multi-Stream Spotter Benchmarks (INCLUDE-50 Isolated + Transition)</span>
+          </div>
+          <table id="spotterTable">
+            <thead>
+              <tr>
+                <th>Model Architecture</th>
+                <th>Top-1 Acc</th>
+                <th>Top-3 Acc</th>
+                <th>Precision</th>
+                <th>Recall</th>
+                <th>Macro-F1</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <span class="card-label">Active Gloss &amp; Sign Concept Dictionary</span>
+          <span class="badge" id="vocabFilteredCount">0 shown</span>
+        </div>
+        <input type="text" id="vocabFilterInput" class="search-input" placeholder="Filter signs (e.g. hospital, tomorrow, thank you)..." oninput="filterVocabPills(this.value)" />
+        <div id="vocabContainer" style="max-height:460px;overflow-y:auto;"></div>
+      </div>
+    </div>
+  </section>
+</main>
+</div>
+
+<script>
+const HAND_CONNS = [[0,1],[1,2],[2,3],[3,4],[0,5],[5,6],[6,7],[7,8],[5,9],[9,10],[10,11],[11,12],[9,13],[13,14],[14,15],[15,16],[13,17],[17,18],[18,19],[19,20],[0,17]];
+const POSE_CONNS = [[0,1],[0,2],[2,4],[1,3],[3,5],[0,6],[1,7],[6,7]];
+const TIPS = new Set([4,8,12,16,20]);
+
+let stream = null, ws = null, captureCanvas = document.createElement('canvas'), captureCtx = captureCanvas.getContext('2d');
+let inFlight = false, inFlightTs = 0, animId = null, latestHud = null, cameraPaused = false;
+let smoothHud = { plm: null, lhm: null, rhm: null, flm: null };
+let fpsTimes = [];
+let allSamples = [], activeDatasetFilter = 'All', selectedSamplePath = '', lastVidPredictionText = '';
+let allVocabClasses = [];
+
+function escapeHtml(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function switchTab(name, btn) {
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.seg-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.rail-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + name).classList.add('active');
+  if (btn) btn.classList.add('active');
+  const railBtn = document.getElementById('rail-' + name);
+  if (railBtn) railBtn.classList.add('active');
+  const titles = { live: 'Live Camera', video: 'Continuous Video Lab', metrics: 'Evaluation & Vocabulary' };
+  document.getElementById('topSubTitle').innerText = titles[name] || 'Studio';
+}
+
+function speakText(text, lang, lineId) {
+  if (!text || text === '--' || text.startsWith('[Low confidence') || text.startsWith('Perform signs') || !('speechSynthesis' in window)) return;
+  window.speechSynthesis.cancel();
+  const utt = new SpeechSynthesisUtterance(text);
+  utt.lang = lang || 'en-IN';
+  const lineEl = lineId ? document.getElementById(lineId) : null;
+  if (lineEl) {
+    lineEl.classList.remove('speaking');
+    void lineEl.offsetWidth;
+    lineEl.classList.add('speaking');
+    utt.onend = () => lineEl.classList.remove('speaking');
+    utt.onerror = () => lineEl.classList.remove('speaking');
+  }
+  window.speechSynthesis.speak(utt);
+}
+
+function updateMirror() {
+  const m = document.getElementById('chkPreMirror').checked;
+  document.getElementById('camVideo').classList.toggle('mirrored', m);
+  document.getElementById('hudCanvas').classList.toggle('mirrored', m);
+}
+document.getElementById('chkPreMirror').addEventListener('change', updateMirror);
+
+async function startCamera() {
+  try {
+    stream = await navigator.mediaDevices.getUserMedia({ video: { width: { ideal: 640 }, height: { ideal: 480 }, frameRate: { ideal: 30 } }, audio: false });
+    const video = document.getElementById('camVideo');
+    video.srcObject = stream;
+    await video.play();
+    cameraPaused = false;
+    document.getElementById('camPlaceholder').style.display = 'none';
+    document.getElementById('btnStartCam').style.display = 'none';
+    document.getElementById('btnStopCam').style.display = 'inline-flex';
+    document.getElementById('btnPauseCam').style.display = 'inline-flex';
+    document.getElementById('btnPauseCam').innerText = 'Pause';
+    connectWS();
+  } catch (e) {
+    document.getElementById('framingStatus').innerText = 'Camera blocked / unavailable: ' + e.message;
+  }
+}
+
+function togglePauseCamera() {
+  cameraPaused = !cameraPaused;
+  document.getElementById('btnPauseCam').innerText = cameraPaused ? 'Resume' : 'Pause';
+  document.getElementById('wsState').innerText = cameraPaused ? 'Paused' : 'Live HUD Active';
+}
+
+function stopCamera() {
+  if (animId) cancelAnimationFrame(animId);
+  if (ws) { ws.close(); ws = null; }
+  if (stream) { stream.getTracks().forEach(t => t.stop()); stream = null; }
+  cameraPaused = false;
+  document.getElementById('camPlaceholder').style.display = 'flex';
+  document.getElementById('btnStartCam').style.display = 'inline-flex';
+  document.getElementById('btnStopCam').style.display = 'none';
+  document.getElementById('btnPauseCam').style.display = 'none';
+  document.getElementById('fpsBadge').innerText = '0 FPS';
+  document.getElementById('wsState').innerText = 'Standby';
+  document.getElementById('wsState').className = 'stage-pill';
+  const c = document.getElementById('hudCanvas');
+  c.getContext('2d').clearRect(0, 0, c.width, c.height);
+}
+
+function connectWS() {
+  const proto = location.protocol === 'https:' ? 'wss' : 'ws';
+  ws = new WebSocket(`${proto}://${location.host}/ws/live`);
+  ws.onopen = () => {
+    const wsEl = document.getElementById('wsState');
+    wsEl.innerText = 'Live HUD Active';
+    wsEl.className = 'stage-pill live';
+    inFlight = false;
+    changeLiveMode(document.getElementById('liveSignMode').value);
+    loopFrame();
+  };
+  ws.onclose = () => {
+    const wsEl = document.getElementById('wsState');
+    wsEl.innerText = 'Disconnected';
+    wsEl.className = 'stage-pill';
+  };
+  ws.onmessage = (ev) => {
+    inFlight = false;
+    const data = JSON.parse(ev.data);
+    latestHud = data;
+    applyLiveUpdate(data);
+  };
+}
+
+function smoothPointList(prev, next, alpha) {
+  if (!next || !next.length) return null;
+  if (!prev || prev.length !== next.length) return next.map(p => [p[0], p[1]]);
+  return next.map((p, i) => [prev[i][0] + alpha * (p[0] - prev[i][0]), prev[i][1] + alpha * (p[1] - prev[i][1])]);
+}
+
+function getContainRect(stageW, stageH, vidW, vidH) {
+  if (!vidW || !vidH) return { x: 0, y: 0, w: stageW, h: stageH };
+  const sAsp = stageW / stageH, vAsp = vidW / vidH;
+  if (vAsp > sAsp) {
+    const rw = stageW, rh = stageW / vAsp;
+    return { x: 0, y: (stageH - rh) / 2, w: rw, h: rh };
+  }
+  const rh = stageH, rw = stageH * vAsp;
+  return { x: (stageW - rw) / 2, y: 0, w: rw, h: rh };
+}
+
+function loopFrame() {
+  const video = document.getElementById('camVideo');
+  const hud = document.getElementById('hudCanvas');
+  if (!stream || !video.videoWidth) { animId = requestAnimationFrame(loopFrame); return; }
+
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  const cw = Math.max(1, hud.clientWidth), ch = Math.max(1, hud.clientHeight);
+  const tw = Math.round(cw * dpr), th = Math.round(ch * dpr);
+  if (hud.width !== tw || hud.height !== th) { hud.width = tw; hud.height = th; }
+  drawHudOverlay(hud, latestHud, video.videoWidth, video.videoHeight);
+
+  const nowMs = performance.now();
+  if (inFlight && (nowMs - inFlightTs) > 650) { inFlight = false; }
+
+  if (!cameraPaused && ws && ws.readyState === WebSocket.OPEN && !inFlight) {
+    inFlight = true;
+    inFlightTs = nowMs;
+    const w = 448, h = Math.max(2, Math.round(448 * video.videoHeight / video.videoWidth));
+    if (captureCanvas.width !== w || captureCanvas.height !== h) {
+      captureCanvas.width = w; captureCanvas.height = h;
+    }
+    // Always send UN-mirrored frames so L/R handedness matches training videos!
+    // CSS scaleX(-1) mirrors BOTH #camVideo and #hudCanvas symmetrically for selfie view.
+    captureCtx.drawImage(video, 0, 0, w, h);
+    const autoCommit = document.getElementById('chkAutoCommit').checked ? 1 : 0;
+    captureCanvas.toBlob((blob) => {
+      if (blob && ws && ws.readyState === WebSocket.OPEN) {
+        blob.arrayBuffer().then(buf => {
+          if (!ws || ws.readyState !== WebSocket.OPEN) { inFlight = false; return; }
+          const out = new Uint8Array(1 + buf.byteLength);
+          out[0] = autoCommit; out.set(new Uint8Array(buf), 1);
+          ws.send(out.buffer);
+        }).catch(() => { inFlight = false; });
+      } else { inFlight = false; }
+    }, 'image/jpeg', 0.86);
+  }
+  animId = requestAnimationFrame(loopFrame);
+}
+
+function drawHudOverlay(canvas, d, vidW, vidH) {
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width, H = canvas.height;
+  ctx.clearRect(0, 0, W, H);
+  if (!d) return;
+
+  const box = getContainRect(W, H, vidW, vidH);
+  const px = (p) => box.x + p[0] * box.w;
+  const py = (p) => box.y + p[1] * box.h;
+  const scale = Math.max(0.75, box.w / 720);
+
+  if (smoothHud.flm && smoothHud.flm.length) {
+    ctx.fillStyle = 'rgba(147, 197, 253, 0.55)';
+    for (let i = 0; i < smoothHud.flm.length; i++) {
+      const p = smoothHud.flm[i];
+      ctx.beginPath(); ctx.arc(px(p), py(p), 1.7 * scale, 0, Math.PI * 2); ctx.fill();
+    }
+  }
+
+  if (smoothHud.plm && smoothHud.plm.length >= 8) {
+    ctx.strokeStyle = 'rgba(99, 102, 241, 0.90)';
+    ctx.lineWidth = 2.6 * scale;
+    ctx.lineCap = 'round';
+    POSE_CONNS.forEach(([a, b]) => {
+      const p1 = smoothHud.plm[a], p2 = smoothHud.plm[b];
+      if (!p1 || !p2) return;
+      ctx.beginPath(); ctx.moveTo(px(p1), py(p1)); ctx.lineTo(px(p2), py(p2)); ctx.stroke();
+    });
+    smoothHud.plm.forEach(p => {
+      if (!p) return;
+      ctx.fillStyle = '#A5B4FC'; ctx.beginPath(); ctx.arc(px(p), py(p), 4.0 * scale, 0, Math.PI * 2); ctx.fill();
+    });
+  }
+
+  const drawHand = (pts, strokeCol, glowCol) => {
+    if (!pts || pts.length < 21) return;
+    ctx.save();
+    ctx.shadowColor = glowCol;
+    ctx.shadowBlur = 8 * scale;
+    ctx.strokeStyle = strokeCol; ctx.lineWidth = 2.4 * scale; ctx.lineCap = 'round';
+    HAND_CONNS.forEach(([a, b]) => {
+      ctx.beginPath(); ctx.moveTo(px(pts[a]), py(pts[a])); ctx.lineTo(px(pts[b]), py(pts[b])); ctx.stroke();
+    });
+    ctx.restore();
+    pts.forEach((p, idx) => {
+      ctx.fillStyle = TIPS.has(idx) ? '#FFFFFF' : strokeCol;
+      ctx.beginPath(); ctx.arc(px(p), py(p), (TIPS.has(idx) ? 4.2 : 2.6) * scale, 0, Math.PI * 2); ctx.fill();
+    });
+  };
+  drawHand(smoothHud.lhm, '#6366F1', 'rgba(99, 102, 241, 0.6)');
+  drawHand(smoothHud.rhm, '#10B981', 'rgba(16, 185, 129, 0.6)');
+
+  if (!d.hands_count) {
+    ctx.strokeStyle = 'rgba(255, 255, 255, 0.20)';
+    ctx.setLineDash([7 * scale, 7 * scale]); ctx.lineWidth = 1.6 * scale;
+    ctx.strokeRect(box.x + box.w * 0.16, box.y + box.h * 0.20, box.w * 0.68, box.h * 0.72);
+    ctx.setLineDash([]);
+  }
+}
+
+function applyLiveUpdate(d) {
+  smoothHud.plm = smoothPointList(smoothHud.plm, d.plm, 0.62);
+  smoothHud.lhm = smoothPointList(smoothHud.lhm, d.lhm, 0.72);
+  smoothHud.rhm = smoothPointList(smoothHud.rhm, d.rhm, 0.72);
+  smoothHud.flm = smoothPointList(smoothHud.flm, d.flm, 0.55);
+
+  const nowT = performance.now();
+  if (d.latency_ms > 0) {
+    fpsTimes.push(nowT);
+    while (fpsTimes.length && (nowT - fpsTimes[0]) > 1000) fpsTimes.shift();
+  }
+  const clientFps = fpsTimes.length > 1 ? Math.max(d.fps || 0, fpsTimes.length) : (d.fps || 0);
+  document.getElementById('fpsBadge').innerText = `${clientFps.toFixed(0)} FPS`;
+  document.getElementById('latBadge').innerText = `${(d.latency_ms || 0).toFixed(0)} ms`;
+  document.getElementById('statHands').innerText = `${d.hands_count || 0}/2`;
+  document.getElementById('statEnergy').innerText = (d.energy || 0).toFixed(2);
+  const trackText = d.translating ? 'Translating in background...' : (d.hands_count > 0 ? 'Tracking locked' : 'Raise hands inside box');
+  document.getElementById('framingStatus').innerText = `Hands ${d.hands_count || 0}/2 - ${trackText}`;
+
+  const lw = document.getElementById('statLiveWord');
+  const lbl = d.live_label || 'Ready';
+  lw.innerText = lbl;
+  lw.className = 'badge ' + (lbl.startsWith('Confirmed') || lbl.startsWith('Translated') ? 'green'
+    : (lbl.includes('Unrecognized') || lbl.includes('Low') ? 'amber' : 'indigo'));
+
+  document.getElementById('liveActivityBar').style.width = d.active_burst ? '100%' : `${Math.min(100, (d.energy || 0) * 65)}%`;
+
+  const candCard = document.getElementById('liveCandidatesCard');
+  if (d.top3 && d.top3.length) {
+    candCard.style.display = 'block';
+    document.getElementById('top3List').innerHTML = d.top3.map(c =>
+      `<div class="cand-row"><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(c.label)}</span><div class="cand-bar"><div style="width:${(c.conf * 100).toFixed(1)}%"></div></div><span class="mono" style="text-align:right;">${(c.conf * 100).toFixed(0)}%</span></div>`
+    ).join('');
+  } else {
+    candCard.style.display = 'none';
+  }
+
+  const gs = document.getElementById('glossStrip');
+  if (d.gloss_timeline && d.gloss_timeline.length) {
+    gs.innerHTML = d.gloss_timeline.map((g, idx) =>
+      `<span class="gloss-chip${idx === d.gloss_timeline.length - 1 ? ' active' : ''}">${escapeHtml(g)} <span class="gloss-x" onclick="removeGloss(${idx})">&times;</span></span>`
+    ).join('') + (d.active_burst ? `<span class="gloss-chip pending">Listening...</span>` : '');
+  } else if (d.active_burst) {
+    gs.innerHTML = `<span class="gloss-chip pending">Recording signing burst...</span>`;
+  } else {
+    gs.innerHTML = `<span style="color:var(--muted);font-size:12.5px;">Perform signs clearly (0.7-2.5s). Live detected glosses and confirmed phrases appear here...</span>`;
+  }
+
+  const enBox = document.getElementById('liveEnBox');
+  if (d.current_sentence) enBox.innerText = d.current_sentence;
+  else enBox.innerHTML = `<span class="hero-muted">Perform signs to start a conversation...</span>`;
+  document.getElementById('liveHiBox').innerText = d.hi_text || '--';
+  document.getElementById('liveKnBox').innerText = d.kn_text || '--';
+
+  if (d.paragraph !== undefined) {
+    document.getElementById('fullParagraphBox').innerText = d.paragraph ? `Paragraph: ${d.paragraph}` : '';
+    if (d.just_committed && d.committed_en && document.getElementById('chkSpeak').checked) {
+      speakText(d.committed_en, 'en-IN', null);
+    }
+  }
+  if (d.transcript) {
+    const tb = document.getElementById('transcriptBox');
+    tb.innerHTML = d.transcript.length
+      ? d.transcript.slice().reverse().map(t =>
+          `<div class="history-item"><div class="history-head"><span>${escapeHtml(t.en)}</span><span class="mono" style="font-size:11px;color:var(--muted);">${escapeHtml(t.time)}</span></div><div class="history-sub">${escapeHtml(t.hi)} | ${escapeHtml(t.kn)}</div></div>`
+        ).join('')
+      : `<div style="color:var(--subtle);font-size:12px;">No committed turns yet. Press Space or Auto-Commit.</div>`;
+  }
+}
+
+function sendAction(act, extra) {
+  if (ws && ws.readyState === WebSocket.OPEN) ws.send(JSON.stringify({ action: act, ...(extra || {}) }));
+}
+function changeLiveMode(mode) { sendAction('set_mode', { sign_mode: mode }); }
+function commitTurn() { sendAction('commit'); }
+function undoGloss() { sendAction('undo'); }
+function removeGloss(idx) { sendAction('remove_gloss', { index: idx }); }
+function clearCurrent() { sendAction('clear'); }
+function newParagraph() { sendAction('new_paragraph'); }
+function copyParagraph() {
+  const txt = document.getElementById('fullParagraphBox').innerText.replace(/^Paragraph:\s*/, '').trim();
+  if (txt) navigator.clipboard.writeText(txt);
+}
+
+document.addEventListener('keydown', (e) => {
+  if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+  if (e.code === 'Space' && document.getElementById('tab-live').classList.contains('active')) {
+    e.preventDefault(); commitTurn();
+  }
+  if (e.key.toLowerCase() === 'c' && document.getElementById('tab-live').classList.contains('active')) {
+    clearCurrent();
+  }
+});
+
+function onFilePicked(inp) {
+  if (inp.files && inp.files[0]) {
+    document.getElementById('dropFileName').innerText = inp.files[0].name;
+    document.getElementById('videoStatusMsg').innerText = 'Ready to run blind neural translation - click Translate Clip';
+    selectedSamplePath = '';
+    renderClipGallery();
+  }
+}
+
+const dz = document.getElementById('dropzoneBar');
+dz.addEventListener('dragover', (e) => { e.preventDefault(); dz.classList.add('dragover'); });
+dz.addEventListener('dragleave', () => dz.classList.remove('dragover'));
+dz.addEventListener('drop', (e) => {
+  e.preventDefault(); dz.classList.remove('dragover');
+  if (e.dataTransfer.files && e.dataTransfer.files[0]) {
+    document.getElementById('videoFileInput').files = e.dataTransfer.files;
+    onFilePicked(document.getElementById('videoFileInput'));
+  }
+});
+
+function setDatasetFilter(ds) {
+  activeDatasetFilter = ds;
+  renderDatasetFilterPills();
+  renderClipGallery();
+}
+
+function renderDatasetFilterPills() {
+  const counts = { All: allSamples.length };
+  allSamples.forEach(s => { const k = s.dataset || 'Other'; counts[k] = (counts[k] || 0) + 1; });
+  const keys = Object.keys(counts);
+  document.getElementById('datasetFilterPills').innerHTML = keys.map(k =>
+    `<button class="filter-pill${activeDatasetFilter === k ? ' active' : ''}" onclick="setDatasetFilter('${escapeHtml(k).replace(/'/g, "\\'")}')">${escapeHtml(k)} (${counts[k]})</button>`
+  ).join('');
+}
+
+function renderClipGallery() {
+  const q = (document.getElementById('clipSearchInput').value || '').trim().toLowerCase();
+  const list = allSamples.filter(s => {
+    const dsOk = activeDatasetFilter === 'All' || (s.dataset || 'Other') === activeDatasetFilter;
+    if (!dsOk) return false;
+    if (!q) return true;
+    return (s.label || '').toLowerCase().includes(q)
+      || (s.name || '').toLowerCase().includes(q)
+      || (s.gold_text || '').toLowerCase().includes(q)
+      || (s.dataset || '').toLowerCase().includes(q);
+  });
+  document.getElementById('clipGalleryCount').innerText = list.length;
+  document.getElementById('sampleClipsGrid').innerHTML = list.map(s => {
+    const sel = selectedSamplePath === s.path ? ' selected' : '';
+    const spEsc = s.path.replace(/\\/g, '/').replace(/'/g, "\\'");
+    const modeEsc = (s.sign_mode || 'isl').replace(/'/g, "\\'");
+    const goldMark = s.gold_text ? '<span style="color:var(--green);">Gold Label</span>' : '<span>Demo</span>';
+    return `<button class="clip-btn${sel}" onclick="runClipPath('${spEsc}', '${modeEsc}')">
+      <div class="clip-btn-title">${escapeHtml(s.label)}</div>
+      <div class="clip-btn-sub"><span>${escapeHtml(s.dataset || 'Clip')}</span>${goldMark}</div>
+    </button>`;
+  }).join('');
+}
+
+function renderTokenHighlightedPrediction(pred, gold) {
+  if (!pred) return '--';
+  if (!gold || pred.startsWith('[Low confidence')) return escapeHtml(pred);
+  const gSet = new Set((gold.toLowerCase().match(/[a-z0-9]+/g) || []));
+  const parts = pred.split(/(\s+)/);
+  return parts.map(tok => {
+    if (/^\s+$/.test(tok)) return tok;
+    const norm = tok.toLowerCase().replace(/[^a-z0-9]/g, '');
+    if (!norm) return escapeHtml(tok);
+    return gSet.has(norm)
+      ? `<span class="tok-hit">${escapeHtml(tok)}</span>`
+      : `<span class="tok-miss">${escapeHtml(tok)}</span>`;
+  }).join('');
+}
+
+async function runClipPath(path, signMode) {
+  selectedSamplePath = path;
+  renderClipGallery();
+  const mode = signMode || 'isl';
+  document.getElementById('signModeSelect').value = mode;
+  const clipMeta = allSamples.find(s => s.path === path);
+
+  const v = document.getElementById('trackedResultVideo');
+  v.src = '/api/sample_video?path=' + encodeURIComponent(path);
+  v.style.display = 'block';
+  document.getElementById('vidPlaceholder').style.display = 'none';
+  document.getElementById('vidStageTitle').innerText = clipMeta ? `${clipMeta.dataset} - ${clipMeta.name}` : path.split('/').pop();
+
+  if (clipMeta) {
+    document.getElementById('vidGoldOut').innerText = clipMeta.gold_text || 'No reference transcript provided.';
+    document.getElementById('vidDatasetTag').innerText = clipMeta.dataset || '--';
+    const gh = document.getElementById('vidGlossHint');
+    if (clipMeta.gloss) { gh.innerText = `Gloss sequence: ${clipMeta.gloss}`; gh.style.display = 'block'; }
+    else { gh.style.display = 'none'; }
+  }
+
+  const fd = new FormData();
+  fd.append('sample_path', path);
+  fd.append('sign_mode', mode);
+  await callTranslateApi(fd, clipMeta ? clipMeta.name : path.split('/').pop());
+}
+
+async function uploadAndTranslate() {
+  const inp = document.getElementById('videoFileInput');
+  if (inp.files && inp.files[0]) {
+    const fd = new FormData();
+    fd.append('file', inp.files[0]);
+    fd.append('sign_mode', document.getElementById('signModeSelect').value || 'isl');
+    await callTranslateApi(fd, inp.files[0].name);
+    return;
+  }
+  if (selectedSamplePath) {
+    await runClipPath(selectedSamplePath, document.getElementById('signModeSelect').value);
+    return;
+  }
+  alert('Drop/select a video file or click one of the benchmark clips below.');
+}
+
+async function callTranslateApi(formData, name) {
+  const bar = document.getElementById('vidProgressBar');
+  const btn = document.getElementById('btnTranslateVid');
+  bar.classList.add('indeterminate');
+  btn.disabled = true;
+  document.getElementById('videoStatusMsg').innerText = `Running neural inference on ${name}...`;
+  document.getElementById('vidStageTelemetry').innerText = 'Inferring...';
+  document.getElementById('vidMatchBadge').innerText = 'Evaluating...';
+  document.getElementById('vidMatchBadge').className = 'badge indigo';
+
+  try {
+    const r = await fetch('/api/translate_video', { method: 'POST', body: formData });
+    const d = await r.json();
+    if (d.error) { document.getElementById('videoStatusMsg').innerText = 'Error: ' + d.error; return; }
+
+    lastVidPredictionText = d.seq2seq_en || '';
+    document.getElementById('videoStatusMsg').innerText = `Completed ${name} in ${d.latency_s}s (${d.fps} FPS)`;
+    document.getElementById('vidStageTelemetry').innerText = `${d.model_mode || 'Uni-Sign'} - ${d.latency_s}s`;
+    document.getElementById('vidEngineLabel').innerText = `MODEL PREDICTION (${d.model_mode || 'Uni-Sign'})`;
+    document.getElementById('vidClsOut').innerText = d.ensemble_pred || '--';
+    document.getElementById('vidLat').innerText = `${d.latency_s} s`;
+    document.getElementById('vidFps').innerText = `${d.fps} FPS`;
+
+    const confPct = typeof d.confidence === 'number' ? `${(d.confidence * 100).toFixed(1)}%` : '--';
+    const confEl = document.getElementById('vidConf');
+    confEl.innerText = confPct;
+    confEl.style.color = (d.confidence || 0) >= 0.45 ? 'var(--green)' : 'var(--amber)';
+
+    document.getElementById('vidHiOut').innerText = d.hi_text || '--';
+    document.getElementById('vidKnOut').innerText = d.kn_text || '--';
+    document.getElementById('vidTop3').innerText = d.top3_str || '--';
+
+    if (d.gold_text) {
+      document.getElementById('vidGoldOut').innerText = d.gold_text;
+      document.getElementById('vidDatasetTag').innerText = d.benchmark_dataset || '--';
+      document.getElementById('vidSeqOut').innerHTML = renderTokenHighlightedPrediction(lastVidPredictionText, d.gold_text);
+      const mb = document.getElementById('vidMatchBadge');
+      if (d.exact_match) {
+        mb.innerText = 'Exact Match 100%';
+        mb.className = 'badge green';
+      } else if (typeof d.match_pct === 'number' && d.match_pct >= 70) {
+        mb.innerText = `High Match ${d.match_pct}%`;
+        mb.className = 'badge green';
+      } else if (lastVidPredictionText.startsWith('[Low confidence')) {
+        mb.innerText = 'Gated / Uncertain';
+        mb.className = 'badge amber';
+      } else {
+        mb.innerText = `Word F1 ${d.match_pct ?? 0}%`;
+        mb.className = 'badge amber';
+      }
+    } else {
+      document.getElementById('vidGoldOut').innerText = 'No ground-truth reference attached (custom upload / unlabelled demo).';
+      document.getElementById('vidDatasetTag').innerText = 'Inference Only';
+      document.getElementById('vidSeqOut').innerText = lastVidPredictionText || '--';
+      const mb = document.getElementById('vidMatchBadge');
+      mb.innerText = lastVidPredictionText.startsWith('[Low confidence') ? 'Low Confidence' : 'Translated';
+      mb.className = lastVidPredictionText.startsWith('[Low confidence') ? 'badge amber' : 'badge indigo';
+    }
+
+    if (d.tracked_url) {
+      const v = document.getElementById('trackedResultVideo');
+      v.src = d.tracked_url + '?t=' + Date.now();
+      v.style.display = 'block';
+      document.getElementById('vidPlaceholder').style.display = 'none';
+    }
+  } finally {
+    bar.classList.remove('indeterminate');
+    btn.disabled = false;
+  }
+}
+
+function filterVocabPills(q) {
+  const s = (q || '').trim().toLowerCase();
+  const list = s ? allVocabClasses.filter(c => c.toLowerCase().includes(s)) : allVocabClasses.slice(0, 180);
+  document.getElementById('vocabContainer').innerHTML = list.map(c => `<span class="vocab-pill">${escapeHtml(c)}</span>`).join('');
+  document.getElementById('vocabFilteredCount').innerText = `${list.length} / ${allVocabClasses.length}`;
+}
+
+async function loadStats() {
+  try {
+    const r = await fetch('/api/stats');
+    const d = await r.json();
+    allVocabClasses = d.classes || [];
+    allSamples = d.samples || [];
+
+    const engineLabel = d.coco133_active ? 'Uni-Sign COCO-133 LoRA' : (d.mode || 'Studio Engine');
+    document.getElementById('modelBadge').innerText = `${engineLabel} (${allSamples.length} Clips)`;
+    document.getElementById('kpiEngine').innerText = engineLabel;
+    document.getElementById('kpiSpotterAcc').innerText = `${d.ensemble_top1}%`;
+    document.getElementById('vocabCount').innerText = d.num_classes;
+    document.getElementById('kpiBenchCount').innerText = allSamples.length;
+    document.getElementById('evalSourceBadge').innerText = d.eval_source || 'report';
+    document.getElementById('seqMetricsBox').innerText = d.seq_summary || '';
+
+    const u = d.unified_eval || {};
+    const uTest = u.test_csltr || u.test_islvt || u.test_continuous || u.test_unseen_sentences || u.dev;
+    if (uTest) {
+      document.getElementById('accBadge').innerText = `BLEU-4 ${uTest.bleu_4} | ROUGE-L ${uTest.rouge_l}`;
+    } else {
+      document.getElementById('accBadge').innerText = `Spotter ${d.ensemble_top1}% Top-1`;
+    }
+
+    const tb = document.querySelector('#metricsTable tbody');
+    if (Object.keys(u).length > 0) {
+      tb.innerHTML = Object.entries(u).map(([k, v]) =>
+        `<tr><td><b>${escapeHtml(k)}</b></td><td class="mono">${v.count ?? '--'}</td><td class="mono">${v.exact_match ?? '--'}%</td><td class="mono">${v.bleu_1 ?? '--'}</td><td class="mono"><b>${v.bleu_4 ?? '--'}</b></td><td class="mono">${v.rouge_l ?? '--'}</td><td class="mono">${v.chrf ?? '--'}</td></tr>`
+      ).join('');
+    } else {
+      tb.innerHTML = `<tr><td colspan="7" style="color:var(--muted);">No Uni-Sign split report loaded yet.</td></tr>`;
+    }
+
+    const spTb = document.querySelector('#spotterTable tbody');
+    spTb.innerHTML = Object.entries(d.models || {}).map(([k, v]) =>
+      `<tr><td><b>${escapeHtml(k)}</b></td><td class="mono">${v.top1}%</td><td class="mono">${v.top3}%</td><td class="mono">${v.macro_precision ?? '--'}%</td><td class="mono">${v.macro_recall ?? '--'}%</td><td class="mono"><b>${v.macro_f1 ?? '--'}%</b></td></tr>`
+    ).join('');
+
+    renderDatasetFilterPills();
+    renderClipGallery();
+    filterVocabPills('');
+  } catch (e) {
+    console.error(e);
+  }
+}
+
+loadStats();
+</script>
+</body>
+</html>

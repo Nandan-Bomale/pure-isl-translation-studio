@@ -1,0 +1,96 @@
+{
+  "val_history": [
+    {
+      "bleu_4": 0.14,
+      "rouge_l": 6.49,
+      "chrf": 12.25,
+      "epoch": 1,
+      "train_loss": 7.3779,
+      "epoch_mins": 22.5
+    },
+    {
+      "bleu_4": 0.27,
+      "rouge_l": 5.73,
+      "chrf": 11.51,
+      "epoch": 2,
+      "train_loss": 5.3796,
+      "epoch_mins": 22.5
+    },
+    {
+      "bleu_4": 0.12,
+      "rouge_l": 5.61,
+      "chrf": 12.95,
+      "epoch": 3,
+      "train_loss": 5.2483,
+      "epoch_mins": 22.4
+    },
+    {
+      "bleu_4": 0.19,
+      "rouge_l": 6.5,
+      "chrf": 12.49,
+      "epoch": 4,
+      "train_loss": 5.1543,
+      "epoch_mins": 22.6
+    },
+    {
+      "bleu_4": 0.16,
+      "rouge_l": 5.54,
+      "chrf": 11.32,
+      "epoch": 5,
+      "train_loss": 5.0823,
+      "epoch_mins": 22.4
+    },
+    {
+      "bleu_4": 0.3,
+      "rouge_l": 6.12,
+      "chrf": 14.19,
+      "epoch": 6,
+      "train_loss": 5.0184,
+      "epoch_mins": 22.7
+    },
+    {
+      "bleu_4": 0.2,
+      "rouge_l": 6.0,
+      "chrf": 13.2,
+      "epoch": 7,
+      "train_loss": 4.9693,
+      "epoch_mins": 22.5
+    }
+  ],
+  "test_full": {
+    "bleu_4": 0.18,
+    "rouge_l": 6.13,
+    "chrf": 12.17,
+    "samples": [
+      [
+        "Friends and family say she was filled with positivity, she was hardworker and was a delight to be around.",
+        "They were very shocked to see a huge crowd of people."
+      ],
+      [
+        "the act of studying or examining something in detail, in order to discover more about it",
+        "When they reached the temple, they were very shocked."
+      ],
+      [
+        "but she wanted to make her career in designing.",
+        "What is the difference between the two?"
+      ],
+      [
+        "Read and act out this story.",
+        "What is the amount of water in the water?"
+      ],
+      [
+        "about the probe",
+        "This is a very interesting story."
+      ],
+      [
+        "Then you can come and watch the movie in the auditorium.",
+        "This is why they have a huge amount of money."
+      ]
+    ]
+  },
+  "splits": {
+    "train": 20249,
+    "val": 421,
+    "test": 429
+  }
+}

@@ -1,0 +1,659 @@
+{
+  "history": [
+    {
+      "epoch": 4,
+      "loss": 3.394,
+      "dev_csltr": {
+        "split": "dev_csltr",
+        "count": 97,
+        "bleu_1": 20.45,
+        "bleu_4": 11.59,
+        "rouge_l": 25.56,
+        "chrf": 21.79,
+        "exact_match": 12.37
+      },
+      "dev_islvt": {
+        "split": "dev_islvt",
+        "count": 10,
+        "bleu_1": 57.41,
+        "bleu_4": 16.48,
+        "rouge_l": 43.9,
+        "chrf": 35.2,
+        "exact_match": 0.0
+      }
+    },
+    {
+      "epoch": 8,
+      "loss": 3.0307,
+      "dev_csltr": {
+        "split": "dev_csltr",
+        "count": 97,
+        "bleu_1": 20.2,
+        "bleu_4": 12.63,
+        "rouge_l": 25.88,
+        "chrf": 24.54,
+        "exact_match": 15.46
+      },
+      "dev_islvt": {
+        "split": "dev_islvt",
+        "count": 10,
+        "bleu_1": 64.62,
+        "bleu_4": 36.01,
+        "rouge_l": 62.61,
+        "chrf": 55.07,
+        "exact_match": 20.0
+      }
+    },
+    {
+      "epoch": 12,
+      "loss": 2.8714,
+      "dev_csltr": {
+        "split": "dev_csltr",
+        "count": 97,
+        "bleu_1": 34.58,
+        "bleu_4": 25.88,
+        "rouge_l": 39.62,
+        "chrf": 35.84,
+        "exact_match": 26.8
+      },
+      "dev_islvt": {
+        "split": "dev_islvt",
+        "count": 10,
+        "bleu_1": 60.32,
+        "bleu_4": 32.78,
+        "rouge_l": 52.83,
+        "chrf": 48.23,
+        "exact_match": 10.0
+      }
+    },
+    {
+      "epoch": 16,
+      "loss": 2.8316,
+      "dev_csltr": {
+        "split": "dev_csltr",
+        "count": 97,
+        "bleu_1": 28.95,
+        "bleu_4": 20.7,
+        "rouge_l": 33.53,
+        "chrf": 30.48,
+        "exact_match": 22.68
+      },
+      "dev_islvt": {
+        "split": "dev_islvt",
+        "count": 10,
+        "bleu_1": 52.46,
+        "bleu_4": 29.69,
+        "rouge_l": 42.5,
+        "chrf": 41.66,
+        "exact_match": 10.0
+      }
+    }
+  ],
+  "splits": {
+    "test_csltr": {
+      "metrics": {
+        "split": "test_csltr",
+        "count": 97,
+        "bleu_1": 28.36,
+        "bleu_4": 15.97,
+        "rouge_l": 31.4,
+        "chrf": 26.87,
+        "exact_match": 14.43
+      },
+      "examples": [
+        {
+          "clip_id": "csltr__He_is_going_into_the_room__2",
+          "ref": "He is going into the room",
+          "hyp": "I am tired"
+        },
+        {
+          "clip_id": "csltr__This_place_is_beautiful__2",
+          "ref": "This place is beautiful",
+          "hyp": "This place is beautiful."
+        },
+        {
+          "clip_id": "csltr__are_you_free_today__2",
+          "ref": "Are you free today",
+          "hyp": "Congratulations."
+        },
+        {
+          "clip_id": "csltr__are_you_hiding_something__2",
+          "ref": "Are you hiding something",
+          "hyp": "Curd is sweet."
+        },
+        {
+          "clip_id": "csltr__bring_water_for_me__2",
+          "ref": "Bring water for me",
+          "hyp": "Speak softly"
+        },
+        {
+          "clip_id": "csltr__can_i_help_you__2",
+          "ref": "Can i help you",
+          "hyp": "How can i trust you"
+        },
+        {
+          "clip_id": "csltr__can_you_repeat_that_please__2",
+          "ref": "Can you repeat that please",
+          "hyp": "What do you think?"
+        },
+        {
+          "clip_id": "csltr__comb_your_hair__2",
+          "ref": "Comb your hair",
+          "hyp": "Comb your hair"
+        },
+        {
+          "clip_id": "csltr__congratulations__2",
+          "ref": "Congratulations",
+          "hyp": "Congratulations."
+        },
+        {
+          "clip_id": "csltr__could_you_please_talk_slower__2",
+          "ref": "Could you please talk slower",
+          "hyp": "What do you want to become"
+        },
+        {
+          "clip_id": "csltr__do_me_a_favour__2",
+          "ref": "Do me a favour",
+          "hyp": "Congratulations."
+        },
+        {
+          "clip_id": "csltr__do_not_abuse_him__2",
+          "ref": "Do not abuse him",
+          "hyp": "I am not really sure"
+        },
+        {
+          "clip_id": "csltr__do_not_be_stubborn__2",
+          "ref": "Do not be stubborn",
+          "hyp": "Do not abuse him."
+        },
+        {
+          "clip_id": "csltr__do_not_hurt_me__2",
+          "ref": "Do not hurt me",
+          "hyp": "I was hungry"
+        },
+        {
+          "clip_id": "csltr__do_not_make_me_angry__2",
+          "ref": "Do not make me angry",
+          "hyp": "Do not abuse him"
+        },
+        {
+          "clip_id": "csltr__do_not_take_it_to_the_heart__2",
+          "ref": "Do not take it to the heart",
+          "hyp": "Do not worry"
+        },
+        {
+          "clip_id": "csltr__do_not_worry__2",
+          "ref": "Do not worry",
+          "hyp": "It does not make any difference."
+        },
+        {
+          "clip_id": "csltr__do_you_need_something__2",
+          "ref": "Do you need something",
+          "hyp": "How can i trust you"
+        },
+        {
+          "clip_id": "csltr__go_and_sleep__2",
+          "ref": "Go and sleep",
+          "hyp": "He is going into the room"
+        },
+        {
+          "clip_id": "csltr__had_your_food__2",
+          "ref": "Had your food",
+          "hyp": "Thank you."
+        },
+        {
+          "clip_id": "csltr__he_came_by_train__2",
+          "ref": "He came by train",
+          "hyp": "He came by train"
+        },
+        {
+          "clip_id": "csltr__he_is_on_the_way__2",
+          "ref": "He is on the way",
+          "hyp": "You are good."
+        },
+        {
+          "clip_id": "csltr__he_she_is_my_friend__2",
+          "ref": "He she is my friend",
+          "hyp": "I really appreciate it"
+        },
+        {
+          "clip_id": "csltr__help_me__2",
+          "ref": "Help me",
+          "hyp": "How can i help you"
+        },
+        {
+          "clip_id": "csltr__hi_how_are_you__2",
+          "ref": "Hi how are you",
+          "hyp": "Hi how are you"
+        }
+      ]
+    },
+    "test_islvt": {
+      "metrics": {
+        "split": "test_islvt",
+        "count": 15,
+        "bleu_1": 68.67,
+        "bleu_4": 56.43,
+        "rouge_l": 64.93,
+        "chrf": 63.36,
+        "exact_match": 40.0
+      },
+      "examples": [
+        {
+          "clip_id": "islvt_01_test",
+          "ref": "Hello, how are you?",
+          "hyp": "Hello, how are you?"
+        },
+        {
+          "clip_id": "islvt_10_test",
+          "ref": "Grandfather is sick.",
+          "hyp": "Grandfather is sick."
+        },
+        {
+          "clip_id": "islvt_11_test",
+          "ref": "Grandmother is going to the market.",
+          "hyp": "Grandmother is going to the market."
+        },
+        {
+          "clip_id": "islvt_14_test",
+          "ref": "The baby is cute.",
+          "hyp": "A baby is cute."
+        },
+        {
+          "clip_id": "islvt_18_test",
+          "ref": "I came home very late.",
+          "hyp": "I came home very late."
+        },
+        {
+          "clip_id": "islvt_21_test",
+          "ref": "We are going out at night.",
+          "hyp": "Which places can we go to sleep."
+        },
+        {
+          "clip_id": "islvt_31_test",
+          "ref": "Food is tasty.",
+          "hyp": "Food is tasty."
+        },
+        {
+          "clip_id": "islvt_32_test",
+          "ref": "It is cold coffee.",
+          "hyp": "This is cold coffee."
+        },
+        {
+          "clip_id": "islvt_35_test",
+          "ref": "Milk is good for health.",
+          "hyp": "Eggs are healthier."
+        },
+        {
+          "clip_id": "islvt_44_test",
+          "ref": "I love black coffee.",
+          "hyp": "I have a cup."
+        },
+        {
+          "clip_id": "islvt_50_test",
+          "ref": "I eat fruits with a fork.",
+          "hyp": "I eat fruits with a glass."
+        },
+        {
+          "clip_id": "islvt_61_test",
+          "ref": "Health is important.",
+          "hyp": "Health is good."
+        },
+        {
+          "clip_id": "islvt_62_test",
+          "ref": "Wash your hands.",
+          "hyp": "The boy is hot."
+        },
+        {
+          "clip_id": "islvt_71_test",
+          "ref": "Birds fly in the sky.",
+          "hyp": "He is going into the forest."
+        },
+        {
+          "clip_id": "islvt_76_test",
+          "ref": "He will comb his hair.",
+          "hyp": "He will comb his hair."
+        }
+      ]
+    },
+    "test_isign": {
+      "metrics": {
+        "split": "test_isign",
+        "count": 100,
+        "bleu_1": 15.64,
+        "bleu_4": 0.37,
+        "rouge_l": 9.73,
+        "chrf": 13.68,
+        "exact_match": 0.0
+      },
+      "examples": [
+        {
+          "clip_id": "isign_Wiv6_OIMdJI--7",
+          "ref": "Last year Deep Sidhu died in an accident.",
+          "hyp": "The Supreme Court has ruled against a murder case."
+        },
+        {
+          "clip_id": "isign_xNOJYbzwxYc--10",
+          "ref": "then four Tests and followed by three ODIs in December and January.",
+          "hyp": "These are the latest cases of COVID-19 in India."
+        },
+        {
+          "clip_id": "isign_OqnV764ChEI--5",
+          "ref": "It then became violent. The police have to come and intervene.",
+          "hyp": "The officers were taken into custody."
+        },
+        {
+          "clip_id": "isign_d0cKwTPoCAY--9",
+          "ref": "While opening a bank account, you scan your biometrics.",
+          "hyp": "When they went to the hospital, they were given a medical appointment."
+        },
+        {
+          "clip_id": "isign_uukiGvQ8CgQ--118",
+          "ref": "where the image of the deity is installed.",
+          "hyp": "This is a house of flowers."
+        },
+        {
+          "clip_id": "isign_7SuwVT6TH4Q--22",
+          "ref": "'Corona Warriors' are doctors who work hard contain the spread of coronavirus.",
+          "hyp": "These are examples of a train being bound for a coronavirus pandemic."
+        },
+        {
+          "clip_id": "isign_UaGlweA0NFA--25",
+          "ref": "The actress said, \"With God\u2019s grace, we both are absolutely fine.\u201d",
+          "hyp": "When the husband was killed, he was very happy."
+        },
+        {
+          "clip_id": "isign_779bb3acf518-30",
+          "ref": "Five fingers on my left.",
+          "hyp": "When they are ready to leave, they will have to wait."
+        },
+        {
+          "clip_id": "isign_re06WKU5T28--4",
+          "ref": "The Security Council has 15 members.",
+          "hyp": "The National Statistics Association has a total of 55 representatives."
+        },
+        {
+          "clip_id": "isign_p7kM5-ROSrM--9",
+          "ref": "Motivated by this, ISRO produced the spacecraft in India",
+          "hyp": "This is a very strong signal."
+        },
+        {
+          "clip_id": "isign_dOeHyyKd1KU--8",
+          "ref": "Washington D.C has become a fortress, with military barricades,",
+          "hyp": "There was a huge crowd of people in the crowd."
+        },
+        {
+          "clip_id": "isign_819eHYUDTTo--47",
+          "ref": "Now roast them on a low flame for at least 5 mins",
+          "hyp": "Bring water for your food."
+        },
+        {
+          "clip_id": "isign_43a0131cb836-62",
+          "ref": "Trace the dots to form the word M-O",
+          "hyp": "This is a very simple process."
+        },
+        {
+          "clip_id": "isign_mrelvnz5n2I--16",
+          "ref": "More trains could be run depending on requests from the State governments.",
+          "hyp": "The government is responsible for its operations."
+        },
+        {
+          "clip_id": "isign_brmHA_VJtkA--16",
+          "ref": "but she wanted to make her career in designing.",
+          "hyp": "This is a very sad incident."
+        },
+        {
+          "clip_id": "isign_vbuEvtq_3Fg--4",
+          "ref": "This is so that the child grows up healthy.",
+          "hyp": "That is not a leap year."
+        },
+        {
+          "clip_id": "isign_kg1ffZaQCLY--13",
+          "ref": "She has her own production house named Clean Slate Filmz.",
+          "hyp": "He is known as a British citizen and a Japanese citizen."
+        },
+        {
+          "clip_id": "isign_HalVvKYgBpM--0",
+          "ref": "Pakistan\u2019s Tehreek-e-Insaf (PTI) is former Prime Minister Imran Khan\u2019s political party.",
+          "hyp": "The Pakistani Ministry of Health and Human Services announced that"
+        },
+        {
+          "clip_id": "isign_43a0131cb836-3",
+          "ref": "Read and act out this story.",
+          "hyp": "There is a river in the river."
+        },
+        {
+          "clip_id": "isign_z3lY3mz5nkY--31",
+          "ref": "A similar incident occured in Mumbai as well.",
+          "hyp": "This is not a leap year."
+        },
+        {
+          "clip_id": "isign_qGFwpI6VRbE--41",
+          "ref": "He wanted to multiply 195 by 31.",
+          "hyp": "Please read the written letters."
+        },
+        {
+          "clip_id": "isign_mb920DFo394_e2",
+          "ref": "Water is essential for/to living things.",
+          "hyp": "He is going to life in a life of unknown."
+        },
+        {
+          "clip_id": "isign_ZfW_9iUhX4w--158",
+          "ref": "about the probe",
+          "hyp": "This is not a leap year."
+        },
+        {
+          "clip_id": "isign_NLoloXSa7mc--12",
+          "ref": "Then you can come and watch the movie in the auditorium.",
+          "hyp": "This is a very dangerous situation."
+        },
+        {
+          "clip_id": "isign_T-5au9lZhYI--12",
+          "ref": "Even the slightest show of skin is unacceptable.",
+          "hyp": "However they were given the opportunity to become a citizen."
+        }
+      ]
+    },
+    "dev_csltr": {
+      "metrics": {
+        "split": "dev_csltr",
+        "count": 97,
+        "bleu_1": 37.78,
+        "bleu_4": 29.28,
+        "rouge_l": 41.91,
+        "chrf": 38.74,
+        "exact_match": 29.9
+      },
+      "examples": [
+        {
+          "clip_id": "csltr__He_is_going_into_the_room__1",
+          "ref": "He is going into the room",
+          "hyp": "He is going into the room"
+        },
+        {
+          "clip_id": "csltr__This_place_is_beautiful__1",
+          "ref": "This place is beautiful",
+          "hyp": "The building is beautiful."
+        },
+        {
+          "clip_id": "csltr__are_you_free_today__1",
+          "ref": "Are you free today",
+          "hyp": "I am not really sure."
+        },
+        {
+          "clip_id": "csltr__are_you_hiding_something__1",
+          "ref": "Are you hiding something",
+          "hyp": "The marriage is very short."
+        },
+        {
+          "clip_id": "csltr__bring_water_for_me__1",
+          "ref": "Bring water for me",
+          "hyp": "Pour some more water into the glass"
+        },
+        {
+          "clip_id": "csltr__can_i_help_you__1",
+          "ref": "Can i help you",
+          "hyp": "I can not help you there"
+        },
+        {
+          "clip_id": "csltr__can_you_repeat_that_please__1",
+          "ref": "Can you repeat that please",
+          "hyp": "Can you repeat that please"
+        },
+        {
+          "clip_id": "csltr__comb_your_hair__1",
+          "ref": "Comb your hair",
+          "hyp": "Comb your hair"
+        },
+        {
+          "clip_id": "csltr__congratulations__1",
+          "ref": "Congratulations",
+          "hyp": "Congratulations."
+        },
+        {
+          "clip_id": "csltr__could_you_please_talk_slower__1",
+          "ref": "Could you please talk slower",
+          "hyp": "Are you hiding something"
+        },
+        {
+          "clip_id": "csltr__do_me_a_favour__1",
+          "ref": "Do me a favour",
+          "hyp": "He she is my friend"
+        },
+        {
+          "clip_id": "csltr__do_not_abuse_him__1",
+          "ref": "Do not abuse him",
+          "hyp": "When will the train leave"
+        },
+        {
+          "clip_id": "csltr__do_not_be_stubborn__1",
+          "ref": "Do not be stubborn",
+          "hyp": "He is on the way"
+        },
+        {
+          "clip_id": "csltr__do_not_hurt_me__1",
+          "ref": "Do not hurt me",
+          "hyp": "Do not abuse him"
+        },
+        {
+          "clip_id": "csltr__do_not_make_me_angry__1",
+          "ref": "Do not make me angry",
+          "hyp": "This is not a leap year."
+        },
+        {
+          "clip_id": "csltr__do_not_take_it_to_the_heart__1",
+          "ref": "Do not take it to the heart",
+          "hyp": "Do not take it to the heart"
+        },
+        {
+          "clip_id": "csltr__do_not_worry__1",
+          "ref": "Do not worry",
+          "hyp": "He came by train"
+        },
+        {
+          "clip_id": "csltr__do_you_need_something__1",
+          "ref": "Do you need something",
+          "hyp": "Where are you from"
+        },
+        {
+          "clip_id": "csltr__go_and_sleep__1",
+          "ref": "Go and sleep",
+          "hyp": "Go and sleep."
+        },
+        {
+          "clip_id": "csltr__had_your_food__1",
+          "ref": "Had your food",
+          "hyp": "Thank you for watching."
+        },
+        {
+          "clip_id": "csltr__he_came_by_train__1",
+          "ref": "He came by train",
+          "hyp": "He came by train"
+        },
+        {
+          "clip_id": "csltr__he_is_on_the_way__1",
+          "ref": "He is on the way",
+          "hyp": "Check this out."
+        },
+        {
+          "clip_id": "csltr__he_she_is_my_friend__1",
+          "ref": "He she is my friend",
+          "hyp": "This place is beautiful."
+        },
+        {
+          "clip_id": "csltr__help_me__1",
+          "ref": "Help me",
+          "hyp": "Help me"
+        },
+        {
+          "clip_id": "csltr__hi_how_are_you__1",
+          "ref": "Hi how are you",
+          "hyp": "Hi how are you"
+        }
+      ]
+    },
+    "dev_islvt": {
+      "metrics": {
+        "split": "dev_islvt",
+        "count": 10,
+        "bleu_1": 69.35,
+        "bleu_4": 48.59,
+        "rouge_l": 60.33,
+        "chrf": 58.8,
+        "exact_match": 20.0
+      },
+      "examples": [
+        {
+          "clip_id": "islvt_03_dev",
+          "ref": "The family is big.",
+          "hyp": "It is very hot."
+        },
+        {
+          "clip_id": "islvt_06_dev",
+          "ref": "The girl is hungry.",
+          "hyp": "The boy is hungry."
+        },
+        {
+          "clip_id": "islvt_12_dev",
+          "ref": "Grandmother will go to the market.",
+          "hyp": "Grandmother is going to the market."
+        },
+        {
+          "clip_id": "islvt_20_dev",
+          "ref": "I will let you know in a day.",
+          "hyp": "One day I will talk with you."
+        },
+        {
+          "clip_id": "islvt_28_dev",
+          "ref": "Finish your work.",
+          "hyp": "This is not a work."
+        },
+        {
+          "clip_id": "islvt_34_dev",
+          "ref": "Pizza is not healthy food.",
+          "hyp": "Coffee is not healthy food."
+        },
+        {
+          "clip_id": "islvt_40_dev",
+          "ref": "My bag is blue in colour.",
+          "hyp": "My bag is blue in colour."
+        },
+        {
+          "clip_id": "islvt_57_dev",
+          "ref": "The shirt is white.",
+          "hyp": "The dress is white."
+        },
+        {
+          "clip_id": "islvt_68_dev",
+          "ref": "There are many animals in the zoo.",
+          "hyp": "There are many animals in the zoo."
+        },
+        {
+          "clip_id": "islvt_80_dev",
+          "ref": "Clean the floor.",
+          "hyp": "Cheese toppings are torn."
+        }
+      ]
+    }
+  }
+}

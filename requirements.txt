@@ -1,0 +1,36 @@
+# Core Deep Learning & PyTorch (CUDA build from https://download.pytorch.org/whl/cu124)
+torch>=2.4.0
+torchvision>=0.19.0
+torchaudio>=2.4.0
+
+# Transformer & Modeling
+transformers>=4.40.0
+peft>=0.10.0
+accelerate>=0.29.0
+datasets>=2.19.0
+sentencepiece>=0.2.0
+
+# NLP Evaluation Metrics
+sacrebleu>=2.4.0
+rouge-score>=0.1.2
+bert-score>=0.3.13
+sentence-transformers>=3.0.0
+
+# Vision & Keypoints
+mediapipe>=0.10.14
+opencv-python>=4.9.0
+decord>=0.6.0; sys_platform != 'win32'
+eva-decord>=0.6.1; sys_platform == 'win32'
+imageio>=2.34.0
+imageio-ffmpeg>=0.5.1
+
+# Data & Utilities
+numpy>=1.24.0,<2.0.0
+pandas>=2.2.0
+pyyaml>=6.0.1
+tqdm>=4.66.0
+tensorboard>=2.16.0
+gradio>=4.26.0
+yt-dlp>=2024.4.9
+h5py>=3.11.0
+pytest>=8.1.0

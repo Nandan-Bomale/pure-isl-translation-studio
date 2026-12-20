@@ -1,0 +1,125 @@
+{
+  "total_elapsed_s": 143.48,
+  "coco133": false,
+  "coco_min_conf": 0.36,
+  "dual_min_conf": 0.42,
+  "summary": {
+    "ISLVT (Unseen Take)": {
+      "count": 1,
+      "avg_confidence": 0.429,
+      "avg_latency_s": 8.89,
+      "exact_match_pct": 0.0,
+      "word_f1_pct": 25.0,
+      "rouge_l": 25.0,
+      "bleu_4": 8.75
+    },
+    "iSign Stage-2 (Test)": {
+      "count": 1,
+      "avg_confidence": 0.9212,
+      "avg_latency_s": 4.49,
+      "exact_match_pct": 0.0,
+      "word_f1_pct": 0.0,
+      "rouge_l": 0.0,
+      "bleu_4": 0.0
+    },
+    "Unseen Multi-Sign": {
+      "count": 1,
+      "avg_confidence": 0.75,
+      "avg_latency_s": 19.83,
+      "exact_match_pct": 0.0,
+      "word_f1_pct": 27.0,
+      "rouge_l": 27.03,
+      "bleu_4": 6.37
+    },
+    "OpenASL (ASL)": {
+      "count": 1,
+      "avg_confidence": 0.5534,
+      "avg_latency_s": 58.0,
+      "exact_match_pct": 0.0,
+      "word_f1_pct": 54.8,
+      "rouge_l": 42.86,
+      "bleu_4": 16.36
+    },
+    "INCLUDE-50 (Isolated)": {
+      "count": 1,
+      "avg_confidence": 0.913,
+      "avg_latency_s": 4.02,
+      "exact_match_pct": 100.0,
+      "word_f1_pct": 100.0,
+      "rouge_l": 100.0,
+      "bleu_4": 0.0
+    }
+  },
+  "results": [
+    {
+      "id": "islvt_01",
+      "dataset": "ISLVT (Unseen Take)",
+      "name": "islvt_01_test.mp4",
+      "sign_mode": "isl",
+      "model_mode": "Uni-Sign MediaPipe LoRA",
+      "confidence": 0.429,
+      "latency_s": 8.89,
+      "gold_text": "Hello, how are you?",
+      "pred_text": "We are very happy.",
+      "match_pct": 25.0,
+      "exact_match": false,
+      "rouge_l": 25.0
+    },
+    {
+      "id": "isign_779bb3acf518-30",
+      "dataset": "iSign Stage-2 (Test)",
+      "name": "isign_779bb3acf518-30.mp4",
+      "sign_mode": "isl",
+      "model_mode": "Uni-Sign MediaPipe LoRA",
+      "confidence": 0.9212,
+      "latency_s": 4.49,
+      "gold_text": "Five fingers on my left.",
+      "pred_text": "This month.",
+      "match_pct": 0.0,
+      "exact_match": false,
+      "rouge_l": 0.0
+    },
+    {
+      "id": "real_convo_FUE2HWmUIS8",
+      "dataset": "Unseen Multi-Sign",
+      "name": "real_convo_FUE2HWmUIS8.mp4",
+      "sign_mode": "isl",
+      "model_mode": "Dual-Signer ISL",
+      "confidence": 0.75,
+      "latency_s": 19.83,
+      "gold_text": "Good Morning, doctor. May I come in? Good Morning, Come in please. What is your name and age? I am Premavati. I am 56 years old.",
+      "pred_text": "Doctor: What is your name?\nPatient: Glosses: Time | Spring | Wednesday | Tuesday.",
+      "match_pct": 27.0,
+      "exact_match": false,
+      "rouge_l": 27.03
+    },
+    {
+      "id": "00ADU7t7IWI_continuous_3sent",
+      "dataset": "OpenASL (ASL)",
+      "name": "00ADU7t7IWI_continuous_3sent.mp4",
+      "sign_mode": "asl",
+      "model_mode": "Uni-Sign OpenASL Base",
+      "confidence": 0.5534,
+      "latency_s": 58.0,
+      "gold_text": "My name is Annabelle Scroggins, I'm the Jr. NAD Ambassador for 2019-2021. I've been staying home in self-quarantine and practicing social distancing. Fret not, I've got ideas, tips, and advice for deaf teens on what to do during this time!",
+      "pred_text": "Hello, I'm Annabelle Scroggins. For the 2018-2020 term, we have been stuck at home. Social distancing and being socially distanced, I have ideas and I can share tips with you on what to do during this time.",
+      "match_pct": 54.8,
+      "exact_match": false,
+      "rouge_l": 42.86
+    },
+    {
+      "id": "include_today",
+      "dataset": "INCLUDE-50 (Isolated)",
+      "name": "MVI_4615.MOV",
+      "sign_mode": "isl",
+      "model_mode": "Uni-Sign MediaPipe LoRA",
+      "confidence": 0.913,
+      "latency_s": 4.02,
+      "gold_text": "Today",
+      "pred_text": "Today",
+      "match_pct": 100.0,
+      "exact_match": true,
+      "rouge_l": 100.0
+    }
+  ]
+}

@@ -1,0 +1,637 @@
+{
+  "dev": {
+    "split": "dev",
+    "count": 200,
+    "wer": 88.45,
+    "concept_f1": 25.69,
+    "bleu_1": 25.24,
+    "bleu_4": 11.66,
+    "rouge_l": 30.59,
+    "chrf": 21.25,
+    "examples": [
+      {
+        "clip_id": "v3_csltr_0008",
+        "ref": "Are you hiding something",
+        "hyp": "I am feeling bored",
+        "ctc_concepts": [
+          "i",
+          "feel"
+        ],
+        "conf": 0.414
+      },
+      {
+        "clip_id": "v3_csltr_0026",
+        "ref": "Can i help you",
+        "hyp": "I promise",
+        "ctc_concepts": [
+          "i",
+          "promise"
+        ],
+        "conf": 0.477
+      },
+      {
+        "clip_id": "v3_csltr_0037",
+        "ref": "Comb your hair",
+        "hyp": "Comb your hair",
+        "ctc_concepts": [
+          "comb",
+          "somehow"
+        ],
+        "conf": 0.235
+      },
+      {
+        "clip_id": "v3_csltr_0044",
+        "ref": "Congratulations",
+        "hyp": "You are good",
+        "ctc_concepts": [
+          "you"
+        ],
+        "conf": 0.389
+      },
+      {
+        "clip_id": "v3_csltr_0058",
+        "ref": "Do me a favour",
+        "hyp": "I am feeling cold",
+        "ctc_concepts": [
+          "i",
+          "welcome"
+        ],
+        "conf": 0.506
+      },
+      {
+        "clip_id": "v3_csltr_0065",
+        "ref": "Do not abuse him",
+        "hyp": "How are things",
+        "ctc_concepts": [
+          "how",
+          "thing"
+        ],
+        "conf": 0.357
+      },
+      {
+        "clip_id": "v3_csltr_0071",
+        "ref": "Do not be stubborn",
+        "hyp": "I am afraid of that",
+        "ctc_concepts": [
+          "i",
+          "afraid"
+        ],
+        "conf": 0.716
+      },
+      {
+        "clip_id": "v3_csltr_0077",
+        "ref": "Do not hurt me",
+        "hyp": "I am so sorry to hear that",
+        "ctc_concepts": [
+          "i",
+          "do"
+        ],
+        "conf": 0.471
+      },
+      {
+        "clip_id": "v3_csltr_0084",
+        "ref": "Do not make me angry",
+        "hyp": "What do you want to become",
+        "ctc_concepts": [
+          "what",
+          "do"
+        ],
+        "conf": 0.243
+      },
+      {
+        "clip_id": "v3_csltr_0091",
+        "ref": "Do not take it to the heart",
+        "hyp": "Serve the food",
+        "ctc_concepts": [
+          "serve",
+          "bed"
+        ],
+        "conf": 0.236
+      },
+      {
+        "clip_id": "v3_csltr_0098",
+        "ref": "Do not worry",
+        "hyp": "I am not really sure",
+        "ctc_concepts": [
+          "i",
+          "not"
+        ],
+        "conf": 0.317
+      },
+      {
+        "clip_id": "v3_csltr_0105",
+        "ref": "Do you need something",
+        "hyp": "You can do it",
+        "ctc_concepts": [
+          "you"
+        ],
+        "conf": 0.224
+      }
+    ]
+  },
+  "test_unseen_signer": {
+    "split": "test_unseen_signer",
+    "count": 86,
+    "wer": 98.38,
+    "concept_f1": 20.77,
+    "bleu_1": 17.66,
+    "bleu_4": 7.0,
+    "rouge_l": 20.02,
+    "chrf": 16.12,
+    "examples": [
+      {
+        "clip_id": "v3_csltr_0007",
+        "ref": "Are you hiding something",
+        "hyp": "October, sleep",
+        "ctc_concepts": [
+          "october",
+          "sleep"
+        ],
+        "conf": 0.212
+      },
+      {
+        "clip_id": "v3_csltr_0022",
+        "ref": "Can i help you",
+        "hyp": "I am feeling cold",
+        "ctc_concepts": [
+          "i",
+          "you"
+        ],
+        "conf": 0.359
+      },
+      {
+        "clip_id": "v3_csltr_0036",
+        "ref": "Comb your hair",
+        "hyp": "Comb your hair",
+        "ctc_concepts": [
+          "comb",
+          "somehow"
+        ],
+        "conf": 0.381
+      },
+      {
+        "clip_id": "v3_csltr_0043",
+        "ref": "Congratulations",
+        "hyp": "You are good",
+        "ctc_concepts": [
+          "you",
+          "good"
+        ],
+        "conf": 0.299
+      },
+      {
+        "clip_id": "v3_csltr_0057",
+        "ref": "Do me a favour",
+        "hyp": "I am feeling cold",
+        "ctc_concepts": [
+          "i",
+          "you"
+        ],
+        "conf": 0.353
+      },
+      {
+        "clip_id": "v3_csltr_0064",
+        "ref": "Do not abuse him",
+        "hyp": "Do not take it to the heart",
+        "ctc_concepts": [
+          "do",
+          "understand"
+        ],
+        "conf": 0.242
+      },
+      {
+        "clip_id": "v3_csltr_0070",
+        "ref": "Do not be stubborn",
+        "hyp": "I am not really sure",
+        "ctc_concepts": [
+          "i",
+          "not"
+        ],
+        "conf": 0.22
+      },
+      {
+        "clip_id": "v3_csltr_0076",
+        "ref": "Do not hurt me",
+        "hyp": "I am feeling cold",
+        "ctc_concepts": [
+          "i",
+          "feel"
+        ],
+        "conf": 0.4
+      },
+      {
+        "clip_id": "v3_csltr_0083",
+        "ref": "Do not make me angry",
+        "hyp": "Comb your hair",
+        "ctc_concepts": [
+          "comb",
+          "softly"
+        ],
+        "conf": 0.229
+      },
+      {
+        "clip_id": "v3_csltr_0090",
+        "ref": "Do not take it to the heart",
+        "hyp": "Do not abuse him",
+        "ctc_concepts": [
+          "do",
+          "him"
+        ],
+        "conf": 0.149
+      },
+      {
+        "clip_id": "v3_csltr_0097",
+        "ref": "Do not worry",
+        "hyp": "I am really grateful",
+        "ctc_concepts": [
+          "i",
+          "bed"
+        ],
+        "conf": 0.314
+      },
+      {
+        "clip_id": "v3_csltr_0104",
+        "ref": "Do you need something",
+        "hyp": "I am fine thank you sir",
+        "ctc_concepts": [
+          "i",
+          "fine"
+        ],
+        "conf": 0.395
+      }
+    ]
+  },
+  "test_unseen_sentences": {
+    "split": "test_unseen_sentences",
+    "count": 83,
+    "wer": 104.72,
+    "concept_f1": 13.04,
+    "bleu_1": 7.95,
+    "bleu_4": 0.93,
+    "rouge_l": 8.84,
+    "chrf": 9.75,
+    "examples": [
+      {
+        "clip_id": "v3_csltr_0000",
+        "ref": "Are you free today",
+        "hyp": "Congratulations",
+        "ctc_concepts": [
+          "congratulation"
+        ],
+        "conf": 0.393
+      },
+      {
+        "clip_id": "v3_csltr_0001",
+        "ref": "Are you free today",
+        "hyp": "I am feeling bored",
+        "ctc_concepts": [
+          "i",
+          "all"
+        ],
+        "conf": 0.404
+      },
+      {
+        "clip_id": "v3_csltr_0002",
+        "ref": "Are you free today",
+        "hyp": "I am fine thank you sir",
+        "ctc_concepts": [
+          "i",
+          "not"
+        ],
+        "conf": 0.337
+      },
+      {
+        "clip_id": "v3_csltr_0003",
+        "ref": "Are you free today",
+        "hyp": "Serve the food",
+        "ctc_concepts": [
+          "i",
+          "food"
+        ],
+        "conf": 0.25
+      },
+      {
+        "clip_id": "v3_csltr_0004",
+        "ref": "Are you free today",
+        "hyp": "I am really grateful",
+        "ctc_concepts": [
+          "i",
+          "me"
+        ],
+        "conf": 0.36
+      },
+      {
+        "clip_id": "v3_csltr_0005",
+        "ref": "Are you free today",
+        "hyp": "I am really grateful",
+        "ctc_concepts": [
+          "i",
+          "him"
+        ],
+        "conf": 0.346
+      },
+      {
+        "clip_id": "v3_csltr_0006",
+        "ref": "Are you free today",
+        "hyp": "Serve the food",
+        "ctc_concepts": [
+          "i",
+          "food"
+        ],
+        "conf": 0.331
+      },
+      {
+        "clip_id": "v3_csltr_0014",
+        "ref": "Bring water for me",
+        "hyp": "I am so sorry to hear that",
+        "ctc_concepts": [
+          "i",
+          "appreciate"
+        ],
+        "conf": 0.52
+      },
+      {
+        "clip_id": "v3_csltr_0015",
+        "ref": "Bring water for me",
+        "hyp": "I am feeling cold",
+        "ctc_concepts": [
+          "i",
+          "you"
+        ],
+        "conf": 0.251
+      },
+      {
+        "clip_id": "v3_csltr_0016",
+        "ref": "Bring water for me",
+        "hyp": "He is my friend",
+        "ctc_concepts": [
+          "he",
+          "you"
+        ],
+        "conf": 0.304
+      },
+      {
+        "clip_id": "v3_csltr_0017",
+        "ref": "Bring water for me",
+        "hyp": "You are good",
+        "ctc_concepts": [
+          "you"
+        ],
+        "conf": 0.365
+      },
+      {
+        "clip_id": "v3_csltr_0018",
+        "ref": "Bring water for me",
+        "hyp": "What do you think",
+        "ctc_concepts": [
+          "what",
+          "you"
+        ],
+        "conf": 0.537
+      }
+    ]
+  },
+  "test_unseen_videos": {
+    "split": "test_unseen_videos",
+    "count": 26,
+    "wer": 100.0,
+    "concept_f1": 3.7,
+    "bleu_1": 14.81,
+    "bleu_4": 0.19,
+    "rouge_l": 3.46,
+    "chrf": 3.88,
+    "examples": [
+      {
+        "clip_id": "islrtc_FUE2HWmUIS8_000",
+        "ref": "Good Morning, doctor. May I come in?",
+        "hyp": "Good",
+        "ctc_concepts": [
+          "good"
+        ],
+        "conf": 0.192
+      },
+      {
+        "clip_id": "islrtc_FUE2HWmUIS8_001",
+        "ref": "Good Morning, Come in please. What is your name and age?",
+        "hyp": "Stress",
+        "ctc_concepts": [
+          "stress"
+        ],
+        "conf": 0.206
+      },
+      {
+        "clip_id": "islrtc_FUE2HWmUIS8_002",
+        "ref": "I am Premavati. I am 56 years old.",
+        "hyp": "Truck",
+        "ctc_concepts": [
+          "truck"
+        ],
+        "conf": 0.125
+      },
+      {
+        "clip_id": "islrtc_FUE2HWmUIS8_003",
+        "ref": "I am not feeling well for the past few days.",
+        "hyp": "We are very good.",
+        "ctc_concepts": [
+          "we",
+          "much"
+        ],
+        "conf": 0.143
+      },
+      {
+        "clip_id": "islrtc_FUE2HWmUIS8_004",
+        "ref": "What's the problem?.",
+        "hyp": "Learn",
+        "ctc_concepts": [
+          "learn"
+        ],
+        "conf": 0.248
+      },
+      {
+        "clip_id": "islrtc_FUE2HWmUIS8_005",
+        "ref": "I have got stomach pain, fever and also cough",
+        "hyp": "Chilli",
+        "ctc_concepts": [
+          "chilli",
+          "south"
+        ],
+        "conf": 0.123
+      },
+      {
+        "clip_id": "islrtc_FUE2HWmUIS8_006",
+        "ref": "Okay, let me check, Does it hurt here?",
+        "hyp": "My mother is a teacher.",
+        "ctc_concepts": [
+          "my"
+        ],
+        "conf": 0.17
+      },
+      {
+        "clip_id": "islrtc_FUE2HWmUIS8_007",
+        "ref": "Well, you are suffering from a stomach infection.",
+        "hyp": "I am tired.",
+        "ctc_concepts": [
+          "i",
+          "my"
+        ],
+        "conf": 0.308
+      },
+      {
+        "clip_id": "islrtc_FUE2HWmUIS8_008",
+        "ref": "I am also getting dizzy and coughing",
+        "hyp": "I am tired.",
+        "ctc_concepts": [
+          "weak"
+        ],
+        "conf": 0.109
+      },
+      {
+        "clip_id": "islrtc_FUE2HWmUIS8_009",
+        "ref": "Didyou changeyourdietrecentlyorhavesomethingunhealthy?",
+        "hyp": "Back",
+        "ctc_concepts": [
+          "back"
+        ],
+        "conf": 0.175
+      },
+      {
+        "clip_id": "islrtc_FUE2HWmUIS8_010",
+        "ref": "Actually, I v wenttoamelalastweekandate food from the stalls there. I had cold water.",
+        "hyp": "Barber",
+        "ctc_concepts": [
+          "barber"
+        ],
+        "conf": 0.068
+      },
+      {
+        "clip_id": "islrtc_FUE2HWmUIS8_011",
+        "ref": "Okay, so you are probably suffering from food poisoning.",
+        "hyp": "My friend is a friend.",
+        "ctc_concepts": [
+          "friend"
+        ],
+        "conf": 0.216
+      }
+    ]
+  },
+  "test_vocab": {
+    "split": "test_vocab",
+    "count": 193,
+    "wer": 52.63,
+    "concept_f1": 48.95,
+    "bleu_1": 52.17,
+    "bleu_4": 55.11,
+    "rouge_l": 47.93,
+    "chrf": 53.18,
+    "examples": [
+      {
+        "clip_id": "v3_inc_days_and_time_66_sunday_mvi_5008_mov",
+        "ref": "Sunday",
+        "hyp": "Friday",
+        "ctc_concepts": [
+          "friday"
+        ],
+        "conf": 0.278
+      },
+      {
+        "clip_id": "v3_inc_days_and_time_67_monday_mvi_4593_mov",
+        "ref": "Monday",
+        "hyp": "Tuesday",
+        "ctc_concepts": [
+          "tuesday"
+        ],
+        "conf": 0.443
+      },
+      {
+        "clip_id": "v3_inc_days_and_time_67_monday_mvi_4594_mov",
+        "ref": "Monday",
+        "hyp": "Tuesday",
+        "ctc_concepts": [
+          "tuesday"
+        ],
+        "conf": 0.506
+      },
+      {
+        "clip_id": "v3_inc_days_and_time_67_monday_mvi_5447_mov",
+        "ref": "Monday",
+        "hyp": "Monday",
+        "ctc_concepts": [
+          "monday"
+        ],
+        "conf": 0.432
+      },
+      {
+        "clip_id": "v3_inc_days_and_time_68_tuesday_mvi_4596_mov",
+        "ref": "Tuesday",
+        "hyp": "Tuesday",
+        "ctc_concepts": [
+          "tuesday"
+        ],
+        "conf": 0.655
+      },
+      {
+        "clip_id": "v3_inc_days_and_time_69_wednesday_mvi_4600_mov",
+        "ref": "Wednesday",
+        "hyp": "Thank you",
+        "ctc_concepts": [
+          "thank"
+        ],
+        "conf": 0.499
+      },
+      {
+        "clip_id": "v3_inc_days_and_time_70_thursday_mvi_5021_mov",
+        "ref": "Thursday",
+        "hyp": "Thursday",
+        "ctc_concepts": [
+          "thursday"
+        ],
+        "conf": 0.304
+      },
+      {
+        "clip_id": "v3_inc_days_and_time_71_friday_mvi_4609_mov",
+        "ref": "Friday",
+        "hyp": "Friday",
+        "ctc_concepts": [
+          "friday"
+        ],
+        "conf": 0.468
+      },
+      {
+        "clip_id": "v3_inc_days_and_time_72_saturday_mvi_9158_mp4",
+        "ref": "Saturday",
+        "hyp": "Saturday",
+        "ctc_concepts": [
+          "saturday"
+        ],
+        "conf": 0.263
+      },
+      {
+        "clip_id": "v3_inc_days_and_time_73_today_mvi_4616_mov",
+        "ref": "Today",
+        "hyp": "Today",
+        "ctc_concepts": [
+          "today"
+        ],
+        "conf": 0.591
+      },
+      {
+        "clip_id": "v3_inc_days_and_time_74_tomorrow_mvi_5477_mov",
+        "ref": "Tomorrow",
+        "hyp": "Night",
+        "ctc_concepts": [
+          "night"
+        ],
+        "conf": 0.586
+      },
+      {
+        "clip_id": "v3_inc_days_and_time_75_yesterday_mvi_4624_mov",
+        "ref": "Yesterday",
+        "hyp": "Yesterday",
+        "ctc_concepts": [
+          "yesterday"
+        ],
+        "conf": 0.409
+      }
+    ]
+  }
+}

@@ -1,0 +1,683 @@
+clip_id,original_file,text,frames,split
+csltr_0000,ARE_YOU_FREE_TODAY_are you free today (2).npy,Are you free today,25,test
+csltr_0001,ARE_YOU_FREE_TODAY_are you free today.npy,Are you free today,50,dev
+csltr_0002,ARE_YOU_FREE_TODAY_free (2).npy,Are you free today,78,train
+csltr_0003,ARE_YOU_FREE_TODAY_free (3).npy,Are you free today,98,train
+csltr_0004,ARE_YOU_FREE_TODAY_free (4).npy,Are you free today,82,train
+csltr_0005,ARE_YOU_FREE_TODAY_free (5).npy,Are you free today,117,train
+csltr_0006,ARE_YOU_FREE_TODAY_free.npy,Are you free today,101,train
+csltr_0007,ARE_YOU_HIDING_SOMETHING_are you hiding something (2).npy,Are you hiding something,50,test
+csltr_0008,ARE_YOU_HIDING_SOMETHING_are you hiding something.npy,Are you hiding something,50,dev
+csltr_0009,ARE_YOU_HIDING_SOMETHING_MVI_6209.npy,Are you hiding something,95,train
+csltr_0010,ARE_YOU_HIDING_SOMETHING_MVI_6507.npy,Are you hiding something,83,train
+csltr_0011,ARE_YOU_HIDING_SOMETHING_MVI_6685.npy,Are you hiding something,87,train
+csltr_0012,ARE_YOU_HIDING_SOMETHING_MVI_6817.npy,Are you hiding something,101,train
+csltr_0013,ARE_YOU_HIDING_SOMETHING_MVI_6958.npy,Are you hiding something,106,train
+csltr_0014,BRING_WATER_FOR_ME_bring water for me (1).npy,Bring water for me,116,test
+csltr_0015,BRING_WATER_FOR_ME_bring water for me (3).npy,Bring water for me,91,dev
+csltr_0016,BRING_WATER_FOR_ME_bring water for me (4).npy,Bring water for me,90,train
+csltr_0017,BRING_WATER_FOR_ME_bring water for me (5).npy,Bring water for me,98,train
+csltr_0018,BRING_WATER_FOR_ME_bring water for me (6).npy,Bring water for me,50,train
+csltr_0019,BRING_WATER_FOR_ME_bring water for me (7).npy,Bring water for me,50,train
+csltr_0020,BRING_WATER_FOR_ME_bring water for me (8).npy,Bring water for me,97,train
+csltr_0021,CAN_I_HELP_YOU_can i help you (2).npy,Can i help you,50,train
+csltr_0022,CAN_I_HELP_YOU_can i help you.npy,Can i help you,75,test
+csltr_0023,CAN_I_HELP_YOU_cannot help.npy,Can i help you,95,train
+csltr_0024,CAN_I_HELP_YOU_help (2).npy,Can i help you,76,train
+csltr_0025,CAN_I_HELP_YOU_help (3).npy,Can i help you,105,train
+csltr_0026,CAN_I_HELP_YOU_help (4).npy,Can i help you,92,dev
+csltr_0027,CAN_I_HELP_YOU_help (5).npy,Can i help you,99,train
+csltr_0028,CAN_I_HELP_YOU_help.npy,Can i help you,110,train
+csltr_0029,CAN_YOU_REPEAT_THAT_PLEASE_can you repeat that please (1).npy,Can you repeat that please,110,test
+csltr_0030,CAN_YOU_REPEAT_THAT_PLEASE_can you repeat that please (3).npy,Can you repeat that please,109,dev
+csltr_0031,CAN_YOU_REPEAT_THAT_PLEASE_can you repeat that please (4).npy,Can you repeat that please,92,train
+csltr_0032,CAN_YOU_REPEAT_THAT_PLEASE_can you repeat that please (5).npy,Can you repeat that please,100,train
+csltr_0033,CAN_YOU_REPEAT_THAT_PLEASE_can you repeat that please (6).npy,Can you repeat that please,101,train
+csltr_0034,CAN_YOU_REPEAT_THAT_PLEASE_can you repeat that please (7).npy,Can you repeat that please,25,train
+csltr_0035,CAN_YOU_REPEAT_THAT_PLEASE_can you repeat that please (8).npy,Can you repeat that please,99,train
+csltr_0036,COMB_YOUR_HAIR_comb (2).npy,Comb your hair,91,test
+csltr_0037,COMB_YOUR_HAIR_comb (3).npy,Comb your hair,140,dev
+csltr_0038,COMB_YOUR_HAIR_comb (4).npy,Comb your hair,98,train
+csltr_0039,COMB_YOUR_HAIR_comb (5).npy,Comb your hair,98,train
+csltr_0040,COMB_YOUR_HAIR_comb your hair (2).npy,Comb your hair,50,train
+csltr_0041,COMB_YOUR_HAIR_comb your hair.npy,Comb your hair,75,train
+csltr_0042,COMB_YOUR_HAIR_comb.npy,Comb your hair,128,train
+csltr_0043,CONGRATULATIONS_congratulations (2).npy,Congratulations,50,test
+csltr_0044,CONGRATULATIONS_congratulations (3).npy,Congratulations,81,dev
+csltr_0045,CONGRATULATIONS_congratulations (4).npy,Congratulations,62,train
+csltr_0046,CONGRATULATIONS_congratulations (5).npy,Congratulations,90,train
+csltr_0047,CONGRATULATIONS_congratulations (6).npy,Congratulations,63,train
+csltr_0048,CONGRATULATIONS_congratulations (7).npy,Congratulations,54,train
+csltr_0049,CONGRATULATIONS_congratulations.npy,Congratulations,50,train
+csltr_0050,COULD_YOU_PLEASE_TALK_SLOWER_could you please talk slower (1).npy,Could you please talk slower,50,test
+csltr_0051,COULD_YOU_PLEASE_TALK_SLOWER_could you please talk slower (2).npy,Could you please talk slower,75,dev
+csltr_0052,COULD_YOU_PLEASE_TALK_SLOWER_could you please talk slower (3).npy,Could you please talk slower,141,train
+csltr_0053,COULD_YOU_PLEASE_TALK_SLOWER_could you please talk slower (4).npy,Could you please talk slower,119,train
+csltr_0054,COULD_YOU_PLEASE_TALK_SLOWER_could you please talk slower (5).npy,Could you please talk slower,105,train
+csltr_0055,COULD_YOU_PLEASE_TALK_SLOWER_could you please talk slower (6).npy,Could you please talk slower,120,train
+csltr_0056,COULD_YOU_PLEASE_TALK_SLOWER_could you please talk slower (7).npy,Could you please talk slower,115,train
+csltr_0057,DO_ME_A_FAVOUR_do me a favour (2).npy,Do me a favour,75,test
+csltr_0058,DO_ME_A_FAVOUR_do me a favour.npy,Do me a favour,50,dev
+csltr_0059,DO_ME_A_FAVOUR_favour (2).npy,Do me a favour,79,train
+csltr_0060,DO_ME_A_FAVOUR_favour (3).npy,Do me a favour,110,train
+csltr_0061,DO_ME_A_FAVOUR_favour (4).npy,Do me a favour,87,train
+csltr_0062,DO_ME_A_FAVOUR_favour (5).npy,Do me a favour,98,train
+csltr_0063,DO_ME_A_FAVOUR_favour.npy,Do me a favour,95,train
+csltr_0064,DO_NOT_ABUSE_HIM_abuse (2).npy,Do not abuse him,182,test
+csltr_0065,DO_NOT_ABUSE_HIM_abuse (3).npy,Do not abuse him,128,dev
+csltr_0066,DO_NOT_ABUSE_HIM_abuse (4).npy,Do not abuse him,146,train
+csltr_0067,DO_NOT_ABUSE_HIM_abuse.npy,Do not abuse him,140,train
+csltr_0068,DO_NOT_ABUSE_HIM_do not abuse him (2).npy,Do not abuse him,50,train
+csltr_0069,DO_NOT_ABUSE_HIM_do not abuse him.npy,Do not abuse him,150,train
+csltr_0070,DO_NOT_BE_STUBBORN_do not be stubborn (2).npy,Do not be stubborn,75,test
+csltr_0071,DO_NOT_BE_STUBBORN_do not be stubborn.npy,Do not be stubborn,100,dev
+csltr_0072,DO_NOT_BE_STUBBORN_stubborn (2).npy,Do not be stubborn,130,train
+csltr_0073,DO_NOT_BE_STUBBORN_stubborn (3).npy,Do not be stubborn,158,train
+csltr_0074,DO_NOT_BE_STUBBORN_stubborn (4).npy,Do not be stubborn,122,train
+csltr_0075,DO_NOT_BE_STUBBORN_stubborn.npy,Do not be stubborn,115,train
+csltr_0076,DO_NOT_HURT_ME_do not hurt me (2).npy,Do not hurt me,50,test
+csltr_0077,DO_NOT_HURT_ME_do not hurt me.npy,Do not hurt me,75,dev
+csltr_0078,DO_NOT_HURT_ME_hurt me (2).npy,Do not hurt me,107,train
+csltr_0079,DO_NOT_HURT_ME_hurt me (3).npy,Do not hurt me,84,train
+csltr_0080,DO_NOT_HURT_ME_hurt me (4).npy,Do not hurt me,127,train
+csltr_0081,DO_NOT_HURT_ME_hurt me.npy,Do not hurt me,109,train
+csltr_0082,DO_NOT_HURT_ME_hurt.npy,Do not hurt me,89,train
+csltr_0083,DO_NOT_MAKE_ME_ANGRY_do not make me angry (2).npy,Do not make me angry,50,test
+csltr_0084,DO_NOT_MAKE_ME_ANGRY_do not make me angry.npy,Do not make me angry,75,dev
+csltr_0085,DO_NOT_MAKE_ME_ANGRY_me angry (2).npy,Do not make me angry,97,train
+csltr_0086,DO_NOT_MAKE_ME_ANGRY_me angry (3).npy,Do not make me angry,108,train
+csltr_0087,DO_NOT_MAKE_ME_ANGRY_me angry (4).npy,Do not make me angry,95,train
+csltr_0088,DO_NOT_MAKE_ME_ANGRY_me angry (5).npy,Do not make me angry,91,train
+csltr_0089,DO_NOT_MAKE_ME_ANGRY_me angry.npy,Do not make me angry,100,train
+csltr_0090,DO_NOT_TAKE_IT_TO_THE_HEART_do not take it to the heart (2).npy,Do not take it to the heart,50,test
+csltr_0091,DO_NOT_TAKE_IT_TO_THE_HEART_do not take it to the heart.npy,Do not take it to the heart,75,dev
+csltr_0092,DO_NOT_TAKE_IT_TO_THE_HEART_heart (2).npy,Do not take it to the heart,120,train
+csltr_0093,DO_NOT_TAKE_IT_TO_THE_HEART_heart (3).npy,Do not take it to the heart,122,train
+csltr_0094,DO_NOT_TAKE_IT_TO_THE_HEART_heart (4).npy,Do not take it to the heart,113,train
+csltr_0095,DO_NOT_TAKE_IT_TO_THE_HEART_heart (5).npy,Do not take it to the heart,109,train
+csltr_0096,DO_NOT_TAKE_IT_TO_THE_HEART_heart.npy,Do not take it to the heart,119,train
+csltr_0097,DO_NOT_WORRY_do not worry (2).npy,Do not worry,75,test
+csltr_0098,DO_NOT_WORRY_do not worry.npy,Do not worry,75,dev
+csltr_0099,DO_NOT_WORRY_MVI_6633.npy,Do not worry,105,train
+csltr_0100,DO_NOT_WORRY_worry (2).npy,Do not worry,98,train
+csltr_0101,DO_NOT_WORRY_worry (3).npy,Do not worry,88,train
+csltr_0102,DO_NOT_WORRY_worry (4).npy,Do not worry,104,train
+csltr_0103,DO_NOT_WORRY_worry.npy,Do not worry,97,train
+csltr_0104,DO_YOU_NEED_SOMETHING_do you need something (2).npy,Do you need something,50,test
+csltr_0105,DO_YOU_NEED_SOMETHING_do you need something.npy,Do you need something,50,dev
+csltr_0106,DO_YOU_NEED_SOMETHING_need something (2).npy,Do you need something,144,train
+csltr_0107,DO_YOU_NEED_SOMETHING_need something.npy,Do you need something,157,train
+csltr_0108,DO_YOU_NEED_SOMETHING_something (2).npy,Do you need something,101,train
+csltr_0109,DO_YOU_NEED_SOMETHING_something (3).npy,Do you need something,140,train
+csltr_0110,DO_YOU_NEED_SOMETHING_something.npy,Do you need something,113,train
+csltr_0111,GO_AND_SLEEP_go and sleep (2).npy,Go and sleep,50,train
+csltr_0112,GO_AND_SLEEP_go and sleep.npy,Go and sleep,50,test
+csltr_0113,GO_AND_SLEEP_sleep (2).npy,Go and sleep,143,train
+csltr_0114,GO_AND_SLEEP_sleep (3).npy,Go and sleep,67,train
+csltr_0115,GO_AND_SLEEP_sleep (4).npy,Go and sleep,89,train
+csltr_0116,GO_AND_SLEEP_sleep (5).npy,Go and sleep,99,dev
+csltr_0117,GO_AND_SLEEP_sleep (6).npy,Go and sleep,89,train
+csltr_0118,GO_AND_SLEEP_sleep.npy,Go and sleep,102,train
+csltr_0119,HAD_YOUR_FOOD_food (2).npy,Had your food,89,test
+csltr_0120,HAD_YOUR_FOOD_food (3).npy,Had your food,87,dev
+csltr_0121,HAD_YOUR_FOOD_food (4).npy,Had your food,101,train
+csltr_0122,HAD_YOUR_FOOD_food (5).npy,Had your food,93,train
+csltr_0123,HAD_YOUR_FOOD_food.npy,Had your food,91,train
+csltr_0124,HAD_YOUR_FOOD_had your food (2).npy,Had your food,50,train
+csltr_0125,HAD_YOUR_FOOD_had your food.npy,Had your food,50,train
+csltr_0126,HE_CAME_BY_TRAIN_he came by train (2).npy,He came by train,100,test
+csltr_0127,HE_CAME_BY_TRAIN_he came by train.npy,He came by train,50,dev
+csltr_0128,HE_CAME_BY_TRAIN_train (2).npy,He came by train,99,train
+csltr_0129,HE_CAME_BY_TRAIN_train (3).npy,He came by train,116,train
+csltr_0130,HE_CAME_BY_TRAIN_train (4).npy,He came by train,106,train
+csltr_0131,HE_CAME_BY_TRAIN_train (5).npy,He came by train,127,train
+csltr_0132,HE_CAME_BY_TRAIN_train.npy,He came by train,112,train
+csltr_0133,HE_IS_GOING_INTO_THE_ROOM_he is going into the room (2).npy,He is going into the room,100,test
+csltr_0134,HE_IS_GOING_INTO_THE_ROOM_he is going into the room.npy,He is going into the room,75,dev
+csltr_0135,HE_IS_GOING_INTO_THE_ROOM_MVI_6503.npy,He is going into the room,130,train
+csltr_0136,HE_IS_GOING_INTO_THE_ROOM_room (2).npy,He is going into the room,146,train
+csltr_0137,HE_IS_GOING_INTO_THE_ROOM_room (3).npy,He is going into the room,114,train
+csltr_0138,HE_IS_GOING_INTO_THE_ROOM_room (4).npy,He is going into the room,128,train
+csltr_0139,HE_IS_GOING_INTO_THE_ROOM_room.npy,He is going into the room,113,train
+csltr_0140,HE_IS_ON_THE_WAY_he is on the way (2).npy,He is on the way,25,test
+csltr_0141,HE_IS_ON_THE_WAY_he is on the way.npy,He is on the way,25,dev
+csltr_0142,HE_IS_ON_THE_WAY_way (2).npy,He is on the way,114,train
+csltr_0143,HE_IS_ON_THE_WAY_way (3).npy,He is on the way,118,train
+csltr_0144,HE_IS_ON_THE_WAY_way (4).npy,He is on the way,91,train
+csltr_0145,HE_IS_ON_THE_WAY_way.npy,He is on the way,86,train
+csltr_0146,HE_SHE_IS_MY_FRIEND_friend (2).npy,He she is my friend,83,test
+csltr_0147,HE_SHE_IS_MY_FRIEND_friend (3).npy,He she is my friend,76,dev
+csltr_0148,HE_SHE_IS_MY_FRIEND_friend (4).npy,He she is my friend,94,train
+csltr_0149,HE_SHE_IS_MY_FRIEND_friend.npy,He she is my friend,78,train
+csltr_0150,HE_SHE_IS_MY_FRIEND_heshe is my friend.npy,He she is my friend,50,train
+csltr_0151,HE_SHE_IS_MY_FRIEND_MVI_6500.npy,He she is my friend,90,train
+csltr_0152,HE_SHE_IS_MY_FRIEND_she is my friend.npy,He she is my friend,75,train
+csltr_0153,HE_WOULD_BE_COMING_TODAY_he would be coming today (2).npy,He would be coming today,75,test
+csltr_0154,HE_WOULD_BE_COMING_TODAY_he would be coming today.npy,He would be coming today,75,dev
+csltr_0155,HE_WOULD_BE_COMING_TODAY_today (2).npy,He would be coming today,108,train
+csltr_0156,HE_WOULD_BE_COMING_TODAY_today (3).npy,He would be coming today,138,train
+csltr_0157,HE_WOULD_BE_COMING_TODAY_today (4).npy,He would be coming today,157,train
+csltr_0158,HE_WOULD_BE_COMING_TODAY_today (5).npy,He would be coming today,132,train
+csltr_0159,HE_WOULD_BE_COMING_TODAY_today.npy,He would be coming today,110,train
+csltr_0160,HELP_ME_help me (1).npy,Help me,104,test
+csltr_0161,HELP_ME_help me (3).npy,Help me,84,dev
+csltr_0162,HELP_ME_help me (4).npy,Help me,76,train
+csltr_0163,HELP_ME_help me (5).npy,Help me,71,train
+csltr_0164,HELP_ME_help me (6).npy,Help me,25,train
+csltr_0165,HELP_ME_help me (7).npy,Help me,25,train
+csltr_0166,HELP_ME_help me (8).npy,Help me,98,train
+csltr_0167,HI_HOW_ARE_YOU_hi how are you (1).npy,Hi how are you,75,test
+csltr_0168,HI_HOW_ARE_YOU_hi how are you (2).npy,Hi how are you,100,dev
+csltr_0169,HI_HOW_ARE_YOU_hi how are you (3).npy,Hi how are you,112,train
+csltr_0170,HI_HOW_ARE_YOU_hi how are you (4).npy,Hi how are you,156,train
+csltr_0171,HI_HOW_ARE_YOU_hi how are you (5).npy,Hi how are you,104,train
+csltr_0172,HI_HOW_ARE_YOU_hi how are you (6).npy,Hi how are you,108,train
+csltr_0173,HI_HOW_ARE_YOU_hi how are you (7).npy,Hi how are you,92,train
+csltr_0174,HOW_ARE_THINGS_how are things (2).npy,How are things,25,test
+csltr_0175,HOW_ARE_THINGS_how are things.npy,How are things,100,dev
+csltr_0176,HOW_ARE_THINGS_things (2).npy,How are things,150,train
+csltr_0177,HOW_ARE_THINGS_things (3).npy,How are things,165,train
+csltr_0178,HOW_ARE_THINGS_things (4).npy,How are things,186,train
+csltr_0179,HOW_ARE_THINGS_things.npy,How are things,190,train
+csltr_0180,HOW_CAN_I_HELP_YOU_how can i help you (1).npy,How can i help you,25,test
+csltr_0181,HOW_CAN_I_HELP_YOU_how can i help you (2).npy,How can i help you,50,dev
+csltr_0182,HOW_CAN_I_HELP_YOU_how can i help you (3).npy,How can i help you,135,train
+csltr_0183,HOW_CAN_I_HELP_YOU_how can i help you (4).npy,How can i help you,91,train
+csltr_0184,HOW_CAN_I_HELP_YOU_how can i help you (5).npy,How can i help you,86,train
+csltr_0185,HOW_CAN_I_HELP_YOU_how can i help you (6).npy,How can i help you,97,train
+csltr_0186,HOW_CAN_I_HELP_YOU_how can i help you (7).npy,How can i help you,91,train
+csltr_0187,HOW_CAN_I_TRUST_YOU_how can i trust you (2).npy,How can i trust you,50,test
+csltr_0188,HOW_CAN_I_TRUST_YOU_how can i trust you.npy,How can i trust you,75,dev
+csltr_0189,HOW_CAN_I_TRUST_YOU_trust (2).npy,How can i trust you,96,train
+csltr_0190,HOW_CAN_I_TRUST_YOU_trust (3).npy,How can i trust you,156,train
+csltr_0191,HOW_CAN_I_TRUST_YOU_trust (4).npy,How can i trust you,124,train
+csltr_0192,HOW_CAN_I_TRUST_YOU_trust (5).npy,How can i trust you,114,train
+csltr_0193,HOW_CAN_I_TRUST_YOU_trust.npy,How can i trust you,117,train
+csltr_0194,HOW_DARE_YOU_dare (2).npy,How dare you,77,test
+csltr_0195,HOW_DARE_YOU_dare (3).npy,How dare you,95,dev
+csltr_0196,HOW_DARE_YOU_dare (4).npy,How dare you,79,train
+csltr_0197,HOW_DARE_YOU_dare (5).npy,How dare you,90,train
+csltr_0198,HOW_DARE_YOU_dare.npy,How dare you,93,train
+csltr_0199,HOW_DARE_YOU_how dare you (2).npy,How dare you,100,train
+csltr_0200,HOW_DARE_YOU_how dare you.npy,How dare you,50,train
+csltr_0201,HOW_OLD_ARE_YOU_how old are you (1).npy,How old are you,50,test
+csltr_0202,HOW_OLD_ARE_YOU_how old are you (2).npy,How old are you,50,dev
+csltr_0203,HOW_OLD_ARE_YOU_how old are you (3).npy,How old are you,111,train
+csltr_0204,HOW_OLD_ARE_YOU_how old are you (4).npy,How old are you,109,train
+csltr_0205,HOW_OLD_ARE_YOU_how old are you (5).npy,How old are you,97,train
+csltr_0206,HOW_OLD_ARE_YOU_how old are you (6).npy,How old are you,81,train
+csltr_0207,HOW_OLD_ARE_YOU_how old are you (7).npy,How old are you,87,train
+csltr_0208,I_AM_AFRAID_OF_THAT_afraid (2).npy,I am afraid of that,122,test
+csltr_0209,I_AM_AFRAID_OF_THAT_afraid (3).npy,I am afraid of that,151,dev
+csltr_0210,I_AM_AFRAID_OF_THAT_afraid (4).npy,I am afraid of that,110,train
+csltr_0211,I_AM_AFRAID_OF_THAT_afraid (5).npy,I am afraid of that,118,train
+csltr_0212,I_AM_AFRAID_OF_THAT_afraid.npy,I am afraid of that,124,train
+csltr_0213,I_AM_AFRAID_OF_THAT_i am afraid of that (2).npy,I am afraid of that,75,train
+csltr_0214,I_AM_AFRAID_OF_THAT_i am afraid of that.npy,I am afraid of that,75,train
+csltr_0215,I_AM_AGE_i am (age) (1).npy,I am age,86,test
+csltr_0216,I_AM_AGE_i am (age) (2).npy,I am age,74,dev
+csltr_0217,I_AM_AGE_i am (age) (3).npy,I am age,63,train
+csltr_0218,I_AM_AGE_i am (age) (4).npy,I am age,72,train
+csltr_0219,I_AM_AGE_i am (age) (5).npy,I am age,66,train
+csltr_0220,I_AM_AGE_i am (age) (6).npy,I am age,50,train
+csltr_0221,I_AM_CRYING_i am crying (2).npy,I am crying,75,test
+csltr_0222,I_AM_CRYING_i am crying (3).npy,I am crying,96,dev
+csltr_0223,I_AM_CRYING_i am crying (4).npy,I am crying,77,train
+csltr_0224,I_AM_CRYING_i am crying (5).npy,I am crying,98,train
+csltr_0225,I_AM_CRYING_i am crying (6).npy,I am crying,111,train
+csltr_0226,I_AM_CRYING_i am crying (7).npy,I am crying,82,train
+csltr_0227,I_AM_CRYING_i am crying.npy,I am crying,75,train
+csltr_0228,I_AM_FEELING_BORED_bored (2).npy,I am feeling bored,74,test
+csltr_0229,I_AM_FEELING_BORED_bored (3).npy,I am feeling bored,122,dev
+csltr_0230,I_AM_FEELING_BORED_bored (4).npy,I am feeling bored,119,train
+csltr_0231,I_AM_FEELING_BORED_bored (5).npy,I am feeling bored,101,train
+csltr_0232,I_AM_FEELING_BORED_bored.npy,I am feeling bored,96,train
+csltr_0233,I_AM_FEELING_BORED_i am feeling bored (2).npy,I am feeling bored,99,train
+csltr_0234,I_AM_FEELING_BORED_i am feeling bored.npy,I am feeling bored,75,train
+csltr_0235,I_AM_FEELING_COLD_cold (2).npy,I am feeling cold,77,test
+csltr_0236,I_AM_FEELING_COLD_cold (3).npy,I am feeling cold,83,dev
+csltr_0237,I_AM_FEELING_COLD_cold (4).npy,I am feeling cold,81,train
+csltr_0238,I_AM_FEELING_COLD_cold (5).npy,I am feeling cold,82,train
+csltr_0239,I_AM_FEELING_COLD_cold.npy,I am feeling cold,76,train
+csltr_0240,I_AM_FEELING_COLD_i am feeling cold (2).npy,I am feeling cold,50,train
+csltr_0241,I_AM_FEELING_COLD_i am feeling cold.npy,I am feeling cold,50,train
+csltr_0242,I_AM_FINE_THANK_YOU_SIR_fine thank (2).npy,I am fine thank you sir,109,test
+csltr_0243,I_AM_FINE_THANK_YOU_SIR_fine thank (3).npy,I am fine thank you sir,138,dev
+csltr_0244,I_AM_FINE_THANK_YOU_SIR_fine thank (4).npy,I am fine thank you sir,102,train
+csltr_0245,I_AM_FINE_THANK_YOU_SIR_fine thank (5).npy,I am fine thank you sir,129,train
+csltr_0246,I_AM_FINE_THANK_YOU_SIR_fine thank.npy,I am fine thank you sir,132,train
+csltr_0247,I_AM_FINE_THANK_YOU_SIR_i am fine. thank you sir (2).npy,I am fine thank you sir,75,train
+csltr_0248,I_AM_FINE_THANK_YOU_SIR_i am fine. thank you sir.npy,I am fine thank you sir,50,train
+csltr_0249,I_AM_HUNGRY_i am hungry   (1).npy,I am hungry,50,test
+csltr_0250,I_AM_HUNGRY_i am hungry   (2).npy,I am hungry,50,dev
+csltr_0251,I_AM_HUNGRY_i am hungry   (3).npy,I am hungry,103,train
+csltr_0252,I_AM_HUNGRY_i am hungry   (4).npy,I am hungry,127,train
+csltr_0253,I_AM_HUNGRY_i am hungry   (5).npy,I am hungry,106,train
+csltr_0254,I_AM_HUNGRY_i am hungry   (6).npy,I am hungry,100,train
+csltr_0255,I_AM_HUNGRY_i am hungry   (7).npy,I am hungry,104,train
+csltr_0256,I_AM_IN_DILEMMA_WHAT_TO_DO_dilemma (2).npy,I am in dilemma what to do,153,test
+csltr_0257,I_AM_IN_DILEMMA_WHAT_TO_DO_dilemma (3).npy,I am in dilemma what to do,183,dev
+csltr_0258,I_AM_IN_DILEMMA_WHAT_TO_DO_dilemma (4).npy,I am in dilemma what to do,192,train
+csltr_0259,I_AM_IN_DILEMMA_WHAT_TO_DO_dilemma (5).npy,I am in dilemma what to do,141,train
+csltr_0260,I_AM_IN_DILEMMA_WHAT_TO_DO_dilemma.npy,I am in dilemma what to do,168,train
+csltr_0261,I_AM_IN_DILEMMA_WHAT_TO_DO_i am in dilemma what to do (2).npy,I am in dilemma what to do,75,train
+csltr_0262,I_AM_IN_DILEMMA_WHAT_TO_DO_i am in dilemma what to do.npy,I am in dilemma what to do,125,train
+csltr_0263,I_AM_NOT_REALLY_SURE_i am not really sure (2).npy,I am not really sure,50,test
+csltr_0264,I_AM_NOT_REALLY_SURE_i am not really sure.npy,I am not really sure,75,dev
+csltr_0265,I_AM_NOT_REALLY_SURE_MVI_6546.npy,I am not really sure,78,train
+csltr_0266,I_AM_NOT_REALLY_SURE_really sure (2).npy,I am not really sure,103,train
+csltr_0267,I_AM_NOT_REALLY_SURE_really sure (3).npy,I am not really sure,81,train
+csltr_0268,I_AM_NOT_REALLY_SURE_really sure (4).npy,I am not really sure,95,train
+csltr_0269,I_AM_NOT_REALLY_SURE_really sure.npy,I am not really sure,100,train
+csltr_0270,I_AM_REALLY_GRATEFUL_i am really grateful (2).npy,I am really grateful,50,test
+csltr_0271,I_AM_REALLY_GRATEFUL_i am really grateful.npy,I am really grateful,75,dev
+csltr_0272,I_AM_REALLY_GRATEFUL_MVI_6104.npy,I am really grateful,133,train
+csltr_0273,I_AM_REALLY_GRATEFUL_MVI_6395.npy,I am really grateful,131,train
+csltr_0274,I_AM_REALLY_GRATEFUL_MVI_6539.npy,I am really grateful,93,train
+csltr_0275,I_AM_REALLY_GRATEFUL_MVI_6721.npy,I am really grateful,120,train
+csltr_0276,I_AM_REALLY_GRATEFUL_MVI_6849.npy,I am really grateful,110,train
+csltr_0277,I_AM_SITTING_IN_THE_CLASS_i am sitting in the class (2).npy,I am sitting in the class,50,test
+csltr_0278,I_AM_SITTING_IN_THE_CLASS_i am sitting in the class.npy,I am sitting in the class,100,dev
+csltr_0279,I_AM_SITTING_IN_THE_CLASS_sitting (2).npy,I am sitting in the class,160,train
+csltr_0280,I_AM_SITTING_IN_THE_CLASS_sitting (3).npy,I am sitting in the class,173,train
+csltr_0281,I_AM_SITTING_IN_THE_CLASS_sitting (4).npy,I am sitting in the class,177,train
+csltr_0282,I_AM_SITTING_IN_THE_CLASS_sitting (5).npy,I am sitting in the class,176,train
+csltr_0283,I_AM_SITTING_IN_THE_CLASS_sitting.npy,I am sitting in the class,149,train
+csltr_0284,I_AM_SO_SORRY_TO_HEAR_THAT_i am so sorry to hear that (2).npy,I am so sorry to hear that,25,test
+csltr_0285,I_AM_SO_SORRY_TO_HEAR_THAT_i am so sorry to hear that.npy,I am so sorry to hear that,75,dev
+csltr_0286,I_AM_SO_SORRY_TO_HEAR_THAT_sorry hear (2).npy,I am so sorry to hear that,88,train
+csltr_0287,I_AM_SO_SORRY_TO_HEAR_THAT_sorry hear (3).npy,I am so sorry to hear that,131,train
+csltr_0288,I_AM_SO_SORRY_TO_HEAR_THAT_sorry hear (4).npy,I am so sorry to hear that,115,train
+csltr_0289,I_AM_SO_SORRY_TO_HEAR_THAT_sorry hear (5).npy,I am so sorry to hear that,113,train
+csltr_0290,I_AM_SO_SORRY_TO_HEAR_THAT_sorry hear.npy,I am so sorry to hear that,123,train
+csltr_0291,I_AM_SUFFERING_FROM_FEVER_fever (2).npy,I am suffering from fever,72,test
+csltr_0292,I_AM_SUFFERING_FROM_FEVER_fever (3).npy,I am suffering from fever,100,dev
+csltr_0293,I_AM_SUFFERING_FROM_FEVER_fever (4).npy,I am suffering from fever,101,train
+csltr_0294,I_AM_SUFFERING_FROM_FEVER_fever (5).npy,I am suffering from fever,97,train
+csltr_0295,I_AM_SUFFERING_FROM_FEVER_fever.npy,I am suffering from fever,98,train
+csltr_0296,I_AM_SUFFERING_FROM_FEVER_i am suffering from fever (2).npy,I am suffering from fever,50,train
+csltr_0297,I_AM_SUFFERING_FROM_FEVER_i am suffering from fever.npy,I am suffering from fever,50,train
+csltr_0298,I_AM_TIRED_i am tired (2).npy,I am tired,75,test
+csltr_0299,I_AM_TIRED_i am tired.npy,I am tired,75,dev
+csltr_0300,I_AM_TIRED_tired (2).npy,I am tired,95,train
+csltr_0301,I_AM_TIRED_tired (3).npy,I am tired,102,train
+csltr_0302,I_AM_TIRED_tired (4).npy,I am tired,74,train
+csltr_0303,I_AM_TIRED_tired (5).npy,I am tired,116,train
+csltr_0304,I_AM_TIRED_tired.npy,I am tired,105,train
+csltr_0305,I_AM_VERY_HAPPY_i am very happy (2).npy,I am very happy,50,test
+csltr_0306,I_AM_VERY_HAPPY_i am very happy.npy,I am very happy,75,dev
+csltr_0307,I_AM_VERY_HAPPY_very happy (2).npy,I am very happy,87,train
+csltr_0308,I_AM_VERY_HAPPY_very happy (3).npy,I am very happy,74,train
+csltr_0309,I_AM_VERY_HAPPY_very happy (4).npy,I am very happy,110,train
+csltr_0310,I_AM_VERY_HAPPY_very happy.npy,I am very happy,89,train
+csltr_0311,I_CAN_NOT_HELP_YOU_THERE_i can not help you there (2).npy,I can not help you there,50,test
+csltr_0312,I_CAN_NOT_HELP_YOU_THERE_i can not help you there.npy,I can not help you there,100,dev
+csltr_0313,I_CAN_NOT_HELP_YOU_THERE_MVI_6109.npy,I can not help you there,128,train
+csltr_0314,I_CAN_NOT_HELP_YOU_THERE_MVI_6399.npy,I can not help you there,109,train
+csltr_0315,I_CAN_NOT_HELP_YOU_THERE_MVI_6545.npy,I can not help you there,94,train
+csltr_0316,I_CAN_NOT_HELP_YOU_THERE_MVI_6725.npy,I can not help you there,101,train
+csltr_0317,I_CAN_NOT_HELP_YOU_THERE_MVI_6854.npy,I can not help you there,86,train
+csltr_0318,I_DO_NOT_AGREE_agree (2).npy,I do not agree,102,test
+csltr_0319,I_DO_NOT_AGREE_agree (3).npy,I do not agree,110,dev
+csltr_0320,I_DO_NOT_AGREE_agree (4).npy,I do not agree,110,train
+csltr_0321,I_DO_NOT_AGREE_agree (5).npy,I do not agree,130,train
+csltr_0322,I_DO_NOT_AGREE_agree.npy,I do not agree,100,train
+csltr_0323,I_DO_NOT_AGREE_i do not agree (2).npy,I do not agree,50,train
+csltr_0324,I_DO_NOT_AGREE_i do not agree.npy,I do not agree,75,train
+csltr_0325,I_DO_NOT_LIKE_IT_hate (2).npy,I do not like it,88,test
+csltr_0326,I_DO_NOT_LIKE_IT_hate (3).npy,I do not like it,104,dev
+csltr_0327,I_DO_NOT_LIKE_IT_hate (4).npy,I do not like it,109,train
+csltr_0328,I_DO_NOT_LIKE_IT_hate it.npy,I do not like it,105,train
+csltr_0329,I_DO_NOT_LIKE_IT_hate.npy,I do not like it,110,train
+csltr_0330,I_DO_NOT_LIKE_IT_i do not like it (2).npy,I do not like it,4500,train
+csltr_0331,I_DO_NOT_LIKE_IT_i do not like it.npy,I do not like it,100,train
+csltr_0332,I_DO_NOT_MEAN_IT_i do not mean it (3).npy,I do not mean it,75,test
+csltr_0333,I_DO_NOT_MEAN_IT_i do not mean it.npy,I do not mean it,100,dev
+csltr_0334,I_DO_NOT_MEAN_IT_mean (2).npy,I do not mean it,149,train
+csltr_0335,I_DO_NOT_MEAN_IT_mean (3).npy,I do not mean it,125,train
+csltr_0336,I_DO_NOT_MEAN_IT_mean (4).npy,I do not mean it,107,train
+csltr_0337,I_DO_NOT_MEAN_IT_mean (5).npy,I do not mean it,173,train
+csltr_0338,I_DO_NOT_MEAN_IT_mean.npy,I do not mean it,105,train
+csltr_0340,I_ENJOYED_A_LOT_enjoy (2).npy,I enjoyed a lot,83,train
+csltr_0341,I_ENJOYED_A_LOT_enjoy.npy,I enjoyed a lot,71,test
+csltr_0342,I_ENJOYED_A_LOT_enjoyed (2).npy,I enjoyed a lot,96,train
+csltr_0343,I_ENJOYED_A_LOT_enjoyed (3).npy,I enjoyed a lot,112,train
+csltr_0344,I_ENJOYED_A_LOT_enjoyed (4).npy,I enjoyed a lot,99,train
+csltr_0345,I_ENJOYED_A_LOT_enjoyed.npy,I enjoyed a lot,94,dev
+csltr_0346,I_ENJOYED_A_LOT_i enjoyed a lot (2).npy,I enjoyed a lot,50,train
+csltr_0347,I_ENJOYED_A_LOT_i enjoyed a lot.npy,I enjoyed a lot,75,train
+csltr_0348,I_GOT_HURT_got hurt (2).npy,I got hurt,95,test
+csltr_0349,I_GOT_HURT_got hurt (3).npy,I got hurt,106,dev
+csltr_0350,I_GOT_HURT_got hurt (4).npy,I got hurt,95,train
+csltr_0351,I_GOT_HURT_got hurt (5).npy,I got hurt,120,train
+csltr_0352,I_GOT_HURT_got hurt.npy,I got hurt,97,train
+csltr_0353,I_GOT_HURT_i got hurt (2).npy,I got hurt,75,train
+csltr_0354,I_GOT_HURT_i got hurt.npy,I got hurt,50,train
+csltr_0355,I_LIKE_YOU_I_LOVE_YOU_i love you (2).npy,I like you i love you,75,train
+csltr_0356,I_LIKE_YOU_I_LOVE_YOU_i love you.npy,I like you i love you,75,test
+csltr_0357,I_LIKE_YOU_I_LOVE_YOU_love.npy,I like you i love you,97,train
+csltr_0358,I_LIKE_YOU_I_LOVE_YOU_MVI_6207.npy,I like you i love you,76,train
+csltr_0359,I_LIKE_YOU_I_LOVE_YOU_MVI_6505.npy,I like you i love you,76,train
+csltr_0360,I_LIKE_YOU_I_LOVE_YOU_MVI_6682.npy,I like you i love you,79,dev
+csltr_0361,I_LIKE_YOU_I_LOVE_YOU_MVI_6814.npy,I like you i love you,97,train
+csltr_0362,I_LIKE_YOU_I_LOVE_YOU_MVI_6956.npy,I like you i love you,77,train
+csltr_0363,I_NEED_WATER_i need water 1.npy,I need water,75,test
+csltr_0364,I_NEED_WATER_i need water 2.npy,I need water,75,dev
+csltr_0365,I_NEED_WATER_i need water 3.npy,I need water,125,train
+csltr_0366,I_NEED_WATER_i need water 4.npy,I need water,98,train
+csltr_0367,I_NEED_WATER_i need water 5.npy,I need water,106,train
+csltr_0368,I_NEED_WATER_i need water 6.npy,I need water,133,train
+csltr_0369,I_NEED_WATER_i need water 7.npy,I need water,131,train
+csltr_0370,I_PROMISE_i promise (2).npy,I promise,50,test
+csltr_0371,I_PROMISE_i promise.npy,I promise,50,dev
+csltr_0372,I_PROMISE_promise (2).npy,I promise,109,train
+csltr_0373,I_PROMISE_promise (3).npy,I promise,94,train
+csltr_0374,I_PROMISE_promise (4).npy,I promise,95,train
+csltr_0375,I_PROMISE_promise (5).npy,I promise,91,train
+csltr_0376,I_PROMISE_promise.npy,I promise,88,train
+csltr_0377,I_REALLY_APPRECIATE_IT_i really appreciate it (1).npy,I really appreciate it,50,test
+csltr_0378,I_REALLY_APPRECIATE_IT_i really appreciate it (2).npy,I really appreciate it,75,dev
+csltr_0379,I_REALLY_APPRECIATE_IT_i really appreciate it (3).npy,I really appreciate it,105,train
+csltr_0380,I_REALLY_APPRECIATE_IT_i really appreciate it (4).npy,I really appreciate it,116,train
+csltr_0381,I_REALLY_APPRECIATE_IT_i really appreciate it (5).npy,I really appreciate it,99,train
+csltr_0382,I_REALLY_APPRECIATE_IT_i really appreciate it (6).npy,I really appreciate it,93,train
+csltr_0383,I_REALLY_APPRECIATE_IT_i really appreciate it (7).npy,I really appreciate it,90,train
+csltr_0384,I_SOMEHOW_GOT_TO_KNOW_ABOUT_IT_i somehow got to know about it..npy,I somehow got to know about it,99,test
+csltr_0385,I_SOMEHOW_GOT_TO_KNOW_ABOUT_IT_i somehow got to know about it.npy,I somehow got to know about it,50,dev
+csltr_0386,I_SOMEHOW_GOT_TO_KNOW_ABOUT_IT_somehow (2).npy,I somehow got to know about it,104,train
+csltr_0387,I_SOMEHOW_GOT_TO_KNOW_ABOUT_IT_somehow (3).npy,I somehow got to know about it,149,train
+csltr_0388,I_SOMEHOW_GOT_TO_KNOW_ABOUT_IT_somehow (4).npy,I somehow got to know about it,146,train
+csltr_0389,I_SOMEHOW_GOT_TO_KNOW_ABOUT_IT_somehow (5).npy,I somehow got to know about it,122,train
+csltr_0390,I_SOMEHOW_GOT_TO_KNOW_ABOUT_IT_somehow.npy,I somehow got to know about it,116,train
+csltr_0391,I_WAS_STOPPED_BY_SOME_ONE_i was stopped by someone (2).npy,I was stopped by some one,125,test
+csltr_0392,I_WAS_STOPPED_BY_SOME_ONE_i was stopped by someone.npy,I was stopped by some one,75,dev
+csltr_0393,I_WAS_STOPPED_BY_SOME_ONE_MVI_6504.npy,I was stopped by some one,121,train
+csltr_0394,I_WAS_STOPPED_BY_SOME_ONE_MVI_6955.npy,I was stopped by some one,116,train
+csltr_0395,I_WAS_STOPPED_BY_SOME_ONE_stopped (2).npy,I was stopped by some one,129,train
+csltr_0396,I_WAS_STOPPED_BY_SOME_ONE_stopped (3).npy,I was stopped by some one,104,train
+csltr_0397,I_WAS_STOPPED_BY_SOME_ONE_stopped.npy,I was stopped by some one,118,train
+csltr_0398,IT_DOES_NOT_MAKE_ANY_DIFFERENCE_TO_ME_difference (2).npy,It does not make any difference to me,155,test
+csltr_0399,IT_DOES_NOT_MAKE_ANY_DIFFERENCE_TO_ME_difference (3).npy,It does not make any difference to me,121,dev
+csltr_0400,IT_DOES_NOT_MAKE_ANY_DIFFERENCE_TO_ME_difference (4).npy,It does not make any difference to me,121,train
+csltr_0401,IT_DOES_NOT_MAKE_ANY_DIFFERENCE_TO_ME_difference (5).npy,It does not make any difference to me,126,train
+csltr_0402,IT_DOES_NOT_MAKE_ANY_DIFFERENCE_TO_ME_difference.npy,It does not make any difference to me,109,train
+csltr_0403,IT_DOES_NOT_MAKE_ANY_DIFFERENCE_TO_ME_it does not make any difference to me (2).npy,It does not make any difference to me,75,train
+csltr_0404,IT_DOES_NOT_MAKE_ANY_DIFFERENCE_TO_ME_it does not make any difference to me.npy,It does not make any difference to me,50,train
+csltr_0405,IT_WAS_NICE_CHATTING_WITH_YOU_it was nice chatting with you (2).npy,It was nice chatting with you,100,test
+csltr_0406,IT_WAS_NICE_CHATTING_WITH_YOU_it was nice chatting with you.npy,It was nice chatting with you,75,dev
+csltr_0407,IT_WAS_NICE_CHATTING_WITH_YOU_MVI_6107.npy,It was nice chatting with you,135,train
+csltr_0408,IT_WAS_NICE_CHATTING_WITH_YOU_MVI_6398.npy,It was nice chatting with you,130,train
+csltr_0409,IT_WAS_NICE_CHATTING_WITH_YOU_MVI_6542.npy,It was nice chatting with you,126,train
+csltr_0410,IT_WAS_NICE_CHATTING_WITH_YOU_MVI_6724.npy,It was nice chatting with you,127,train
+csltr_0411,IT_WAS_NICE_CHATTING_WITH_YOU_MVI_6853.npy,It was nice chatting with you,134,train
+csltr_0412,LET_HIM_TAKE_TIME_let him take time (2).npy,Let him take time,75,test
+csltr_0413,LET_HIM_TAKE_TIME_let him take time.npy,Let him take time,75,dev
+csltr_0414,LET_HIM_TAKE_TIME_time (2).npy,Let him take time,86,train
+csltr_0415,LET_HIM_TAKE_TIME_time (3).npy,Let him take time,117,train
+csltr_0416,LET_HIM_TAKE_TIME_time (4).npy,Let him take time,101,train
+csltr_0417,LET_HIM_TAKE_TIME_time (5).npy,Let him take time,90,train
+csltr_0418,LET_HIM_TAKE_TIME_time.npy,Let him take time,95,train
+csltr_0419,MY_NAME_IS_XXXXXXXX_my name is xxxxxxxx (1).npy,My name is xxxxxxxx,86,test
+csltr_0420,MY_NAME_IS_XXXXXXXX_my name is xxxxxxxx (2).npy,My name is xxxxxxxx,88,dev
+csltr_0421,MY_NAME_IS_XXXXXXXX_my name is xxxxxxxx (3).npy,My name is xxxxxxxx,56,train
+csltr_0422,MY_NAME_IS_XXXXXXXX_my name is xxxxxxxx (4).npy,My name is xxxxxxxx,71,train
+csltr_0423,MY_NAME_IS_XXXXXXXX_my name is xxxxxxxx (5).npy,My name is xxxxxxxx,67,train
+csltr_0424,MY_NAME_IS_XXXXXXXX_my name is xxxxxxxx (6).npy,My name is xxxxxxxx,50,train
+csltr_0425,MY_NAME_IS_XXXXXXXX_my name is xxxxxxxx (7).npy,My name is xxxxxxxx,75,train
+csltr_0426,NICE_TO_MEET_YOU_nice to meet you (1).npy,Nice to meet you,118,test
+csltr_0427,NICE_TO_MEET_YOU_nice to meet you (3).npy,Nice to meet you,115,dev
+csltr_0428,NICE_TO_MEET_YOU_nice to meet you (4).npy,Nice to meet you,111,train
+csltr_0429,NICE_TO_MEET_YOU_nice to meet you (5).npy,Nice to meet you,128,train
+csltr_0430,NICE_TO_MEET_YOU_nice to meet you (6).npy,Nice to meet you,94,train
+csltr_0431,NICE_TO_MEET_YOU_nice to meet you (7).npy,Nice to meet you,50,train
+csltr_0432,NICE_TO_MEET_YOU_nice to meet you (8).npy,Nice to meet you,99,train
+csltr_0434,NOW_ONWARDS_HE_WILL_NEVER_HURT_YOU_never hurt (2).npy,Now onwards he will never hurt you,131,test
+csltr_0435,NOW_ONWARDS_HE_WILL_NEVER_HURT_YOU_never hurt (3).npy,Now onwards he will never hurt you,170,dev
+csltr_0436,NOW_ONWARDS_HE_WILL_NEVER_HURT_YOU_never hurt (4).npy,Now onwards he will never hurt you,153,train
+csltr_0437,NOW_ONWARDS_HE_WILL_NEVER_HURT_YOU_never hurt (5).npy,Now onwards he will never hurt you,179,train
+csltr_0438,NOW_ONWARDS_HE_WILL_NEVER_HURT_YOU_never hurt.npy,Now onwards he will never hurt you,146,train
+csltr_0439,NOW_ONWARDS_HE_WILL_NEVER_HURT_YOU_now onwards he will never hurt you.npy,Now onwards he will never hurt you,100,train
+csltr_0440,POUR_SOME_MORE_WATER_INTO_THE_GLASS_pour (2).npy,Pour some more water into the glass,93,test
+csltr_0441,POUR_SOME_MORE_WATER_INTO_THE_GLASS_pour (3).npy,Pour some more water into the glass,96,dev
+csltr_0442,POUR_SOME_MORE_WATER_INTO_THE_GLASS_pour (4).npy,Pour some more water into the glass,92,train
+csltr_0443,POUR_SOME_MORE_WATER_INTO_THE_GLASS_pour (5).npy,Pour some more water into the glass,96,train
+csltr_0444,POUR_SOME_MORE_WATER_INTO_THE_GLASS_pour some more water into the glass (2).npy,Pour some more water into the glass,75,train
+csltr_0445,POUR_SOME_MORE_WATER_INTO_THE_GLASS_pour some more water into the glass.npy,Pour some more water into the glass,100,train
+csltr_0446,POUR_SOME_MORE_WATER_INTO_THE_GLASS_pour.npy,Pour some more water into the glass,100,train
+csltr_0447,PREPARE_THE_BED_bed (2).npy,Prepare the bed,96,test
+csltr_0448,PREPARE_THE_BED_bed (3).npy,Prepare the bed,145,dev
+csltr_0449,PREPARE_THE_BED_bed (4).npy,Prepare the bed,110,train
+csltr_0450,PREPARE_THE_BED_bed (5).npy,Prepare the bed,120,train
+csltr_0451,PREPARE_THE_BED_bed.npy,Prepare the bed,115,train
+csltr_0452,PREPARE_THE_BED_prepare the bed (2).npy,Prepare the bed,75,train
+csltr_0453,PREPARE_THE_BED_prepare the bed.npy,Prepare the bed,100,train
+csltr_0454,SERVE_THE_FOOD_serve (2).npy,Serve the food,113,train
+csltr_0455,SERVE_THE_FOOD_serve (3).npy,Serve the food,166,dev
+csltr_0456,SERVE_THE_FOOD_serve (4).npy,Serve the food,125,train
+csltr_0457,SERVE_THE_FOOD_serve (5).npy,Serve the food,112,train
+csltr_0458,SERVE_THE_FOOD_serve 1.npy,Serve the food,142,train
+csltr_0459,SERVE_THE_FOOD_serve food.npy,Serve the food,120,train
+csltr_0460,SERVE_THE_FOOD_serve the food (2).npy,Serve the food,75,train
+csltr_0461,SERVE_THE_FOOD_serve the food.npy,Serve the food,75,test
+csltr_0462,SERVE_THE_FOOD_serve.npy,Serve the food,126,train
+csltr_0463,SHALL_WE_GO_OUTSIDE_MVI_6498.npy,Shall we go outside,92,test
+csltr_0464,SHALL_WE_GO_OUTSIDE_outside (2).npy,Shall we go outside,107,dev
+csltr_0465,SHALL_WE_GO_OUTSIDE_outside (3).npy,Shall we go outside,97,train
+csltr_0466,SHALL_WE_GO_OUTSIDE_outside (4).npy,Shall we go outside,122,train
+csltr_0467,SHALL_WE_GO_OUTSIDE_outside.npy,Shall we go outside,108,train
+csltr_0468,SHALL_WE_GO_OUTSIDE_shall we go outside (2).npy,Shall we go outside,50,train
+csltr_0469,SHALL_WE_GO_OUTSIDE_shall we go outside.npy,Shall we go outside,75,train
+csltr_0470,SPEAK_SOFTLY_softly (2).npy,Speak softly,82,train
+csltr_0471,SPEAK_SOFTLY_softly (3).npy,Speak softly,101,test
+csltr_0472,SPEAK_SOFTLY_softly (4).npy,Speak softly,84,train
+csltr_0473,SPEAK_SOFTLY_softly (5).npy,Speak softly,75,train
+csltr_0474,SPEAK_SOFTLY_softly 1.npy,Speak softly,90,train
+csltr_0475,SPEAK_SOFTLY_softly.npy,Speak softly,89,dev
+csltr_0476,SPEAK_SOFTLY_speak softly (2).npy,Speak softly,75,train
+csltr_0477,SPEAK_SOFTLY_speak softly.npy,Speak softly,25,train
+csltr_0478,TAKE_CARE_OF_YOURSELF_Take care (2).npy,Take care of yourself,99,test
+csltr_0479,TAKE_CARE_OF_YOURSELF_take care (3).npy,Take care of yourself,121,dev
+csltr_0480,TAKE_CARE_OF_YOURSELF_take care (4).npy,Take care of yourself,102,train
+csltr_0481,TAKE_CARE_OF_YOURSELF_take care (5).npy,Take care of yourself,120,train
+csltr_0482,TAKE_CARE_OF_YOURSELF_take care of yourself (2).npy,Take care of yourself,50,train
+csltr_0483,TAKE_CARE_OF_YOURSELF_take care of yourself.npy,Take care of yourself,75,train
+csltr_0484,TAKE_CARE_OF_YOURSELF_take care.npy,Take care of yourself,130,train
+csltr_0485,TELL_ME_TRUTH_tell me truth (2).npy,Tell me truth,75,test
+csltr_0486,TELL_ME_TRUTH_tell me truth.npy,Tell me truth,50,dev
+csltr_0487,TELL_ME_TRUTH_truth (2).npy,Tell me truth,84,train
+csltr_0488,TELL_ME_TRUTH_truth (3).npy,Tell me truth,73,train
+csltr_0489,TELL_ME_TRUTH_truth (4).npy,Tell me truth,81,train
+csltr_0490,TELL_ME_TRUTH_truth.npy,Tell me truth,77,train
+csltr_0491,THANK_YOU_SO_MUCH_thank you so much (1).npy,Thank you so much,108,test
+csltr_0492,THANK_YOU_SO_MUCH_thank you so much (3).npy,Thank you so much,98,dev
+csltr_0493,THANK_YOU_SO_MUCH_thank you so much (4).npy,Thank you so much,100,train
+csltr_0494,THANK_YOU_SO_MUCH_thank you so much (5).npy,Thank you so much,81,train
+csltr_0495,THANK_YOU_SO_MUCH_thank you so much (6).npy,Thank you so much,77,train
+csltr_0496,THANK_YOU_SO_MUCH_thank you so much (7).npy,Thank you so much,50,train
+csltr_0497,THANK_YOU_SO_MUCH_thank you so much (8).npy,Thank you so much,50,train
+csltr_0498,THAT_IS_SO_KIND_OF_YOU_MVI_6106.npy,That is so kind of you,100,test
+csltr_0499,THAT_IS_SO_KIND_OF_YOU_MVI_6396.npy,That is so kind of you,116,dev
+csltr_0500,THAT_IS_SO_KIND_OF_YOU_MVI_6540.npy,That is so kind of you,87,train
+csltr_0501,THAT_IS_SO_KIND_OF_YOU_MVI_6722.npy,That is so kind of you,94,train
+csltr_0502,THAT_IS_SO_KIND_OF_YOU_MVI_6850.npy,That is so kind of you,79,train
+csltr_0503,THAT_IS_SO_KIND_OF_YOU_that is so kind of you (2).npy,That is so kind of you,75,train
+csltr_0504,THAT_IS_SO_KIND_OF_YOU_that is so kind of you.npy,That is so kind of you,75,train
+csltr_0505,THIS_PLACE_IS_BEAUTIFUL_beautiful (2).npy,This place is beautiful,128,test
+csltr_0506,THIS_PLACE_IS_BEAUTIFUL_beautiful (3).npy,This place is beautiful,95,dev
+csltr_0507,THIS_PLACE_IS_BEAUTIFUL_beautiful (4).npy,This place is beautiful,112,train
+csltr_0508,THIS_PLACE_IS_BEAUTIFUL_beautiful.npy,This place is beautiful,97,train
+csltr_0509,THIS_PLACE_IS_BEAUTIFUL_MVI_6502.npy,This place is beautiful,105,train
+csltr_0510,THIS_PLACE_IS_BEAUTIFUL_this place is beautiful (2).npy,This place is beautiful,50,train
+csltr_0511,THIS_PLACE_IS_BEAUTIFUL_this place is beautiful.npy,This place is beautiful,75,train
+csltr_0512,TRY_TO_UNDERSTAND_try to understand (2).npy,Try to understand,75,test
+csltr_0513,TRY_TO_UNDERSTAND_try to understand.npy,Try to understand,75,dev
+csltr_0514,TRY_TO_UNDERSTAND_understand (2).npy,Try to understand,145,train
+csltr_0515,TRY_TO_UNDERSTAND_understand (3).npy,Try to understand,139,train
+csltr_0516,TRY_TO_UNDERSTAND_understand (4).npy,Try to understand,130,train
+csltr_0517,TRY_TO_UNDERSTAND_understand (5).npy,Try to understand,145,train
+csltr_0518,TRY_TO_UNDERSTAND_understand.npy,Try to understand,119,train
+csltr_0519,TURN_ON_LIGHT_TURN_OFF_LIGHT_turn on (2).npy,Turn on light turn off light,74,test
+csltr_0520,TURN_ON_LIGHT_TURN_OFF_LIGHT_turn on (3).npy,Turn on light turn off light,93,dev
+csltr_0521,TURN_ON_LIGHT_TURN_OFF_LIGHT_turn on (4).npy,Turn on light turn off light,66,train
+csltr_0522,TURN_ON_LIGHT_TURN_OFF_LIGHT_turn on (5).npy,Turn on light turn off light,81,train
+csltr_0523,TURN_ON_LIGHT_TURN_OFF_LIGHT_turn on light turn off light.npy,Turn on light turn off light,75,train
+csltr_0524,TURN_ON_LIGHT_TURN_OFF_LIGHT_turn on lightturn off light.npy,Turn on light turn off light,50,train
+csltr_0525,TURN_ON_LIGHT_TURN_OFF_LIGHT_turn on.npy,Turn on light turn off light,65,train
+csltr_0526,WE_ARE_ALL_WITH_YOU_all.npy,We are all with you,114,test
+csltr_0527,WE_ARE_ALL_WITH_YOU_MVI_6208.npy,We are all with you,89,dev
+csltr_0528,WE_ARE_ALL_WITH_YOU_MVI_6506.npy,We are all with you,86,train
+csltr_0529,WE_ARE_ALL_WITH_YOU_MVI_6684.npy,We are all with you,80,train
+csltr_0530,WE_ARE_ALL_WITH_YOU_MVI_6957.npy,We are all with you,99,train
+csltr_0531,WE_ARE_ALL_WITH_YOU_we are all with you (2).npy,We are all with you,50,train
+csltr_0532,WE_ARE_ALL_WITH_YOU_we are all with you.npy,We are all with you,75,train
+csltr_0533,WEAR_THE_SHIRT_shirt (2).npy,Wear the shirt,69,test
+csltr_0534,WEAR_THE_SHIRT_shirt (3).npy,Wear the shirt,94,dev
+csltr_0535,WEAR_THE_SHIRT_shirt (4).npy,Wear the shirt,110,train
+csltr_0536,WEAR_THE_SHIRT_shirt (5).npy,Wear the shirt,100,train
+csltr_0537,WEAR_THE_SHIRT_shirt.npy,Wear the shirt,82,train
+csltr_0538,WEAR_THE_SHIRT_wear the shirt (2).npy,Wear the shirt,50,train
+csltr_0539,WEAR_THE_SHIRT_wear the shirt.npy,Wear the shirt,50,train
+csltr_0540,WHAT_ARE_YOU_DOING_what are you doing (1).npy,What are you doing,93,test
+csltr_0541,WHAT_ARE_YOU_DOING_what are you doing (3).npy,What are you doing,92,dev
+csltr_0542,WHAT_ARE_YOU_DOING_what are you doing (4).npy,What are you doing,93,train
+csltr_0543,WHAT_ARE_YOU_DOING_what are you doing (5).npy,What are you doing,112,train
+csltr_0544,WHAT_ARE_YOU_DOING_what are you doing (6).npy,What are you doing,99,train
+csltr_0545,WHAT_ARE_YOU_DOING_what are you doing (7).npy,What are you doing,50,train
+csltr_0546,WHAT_ARE_YOU_DOING_what are you doing (8).npy,What are you doing,75,train
+csltr_0547,WHAT_DID_YOU_TELL_HIM_MVI_6497.npy,What did you tell him,83,test
+csltr_0548,WHAT_DID_YOU_TELL_HIM_tell him (2).npy,What did you tell him,81,dev
+csltr_0549,WHAT_DID_YOU_TELL_HIM_tell him (3).npy,What did you tell him,106,train
+csltr_0550,WHAT_DID_YOU_TELL_HIM_tell him (4).npy,What did you tell him,102,train
+csltr_0551,WHAT_DID_YOU_TELL_HIM_tell him.npy,What did you tell him,77,train
+csltr_0552,WHAT_DID_YOU_TELL_HIM_what did you tell him (2).npy,What did you tell him,75,train
+csltr_0553,WHAT_DID_YOU_TELL_HIM_what did you tell him.npy,What did you tell him,50,train
+csltr_0554,WHAT_DO_YOU_DO_what do you do (1).npy,What do you do,92,test
+csltr_0555,WHAT_DO_YOU_DO_what do you do (3).npy,What do you do,89,dev
+csltr_0556,WHAT_DO_YOU_DO_what do you do (4).npy,What do you do,99,train
+csltr_0557,WHAT_DO_YOU_DO_what do you do (5).npy,What do you do,89,train
+csltr_0558,WHAT_DO_YOU_DO_what do you do (6).npy,What do you do,50,train
+csltr_0559,WHAT_DO_YOU_DO_what do you do (7).npy,What do you do,50,train
+csltr_0560,WHAT_DO_YOU_THINK_what do you think (1).npy,What do you think,99,test
+csltr_0561,WHAT_DO_YOU_THINK_what do you think (3).npy,What do you think,79,dev
+csltr_0562,WHAT_DO_YOU_THINK_what do you think (4).npy,What do you think,75,train
+csltr_0563,WHAT_DO_YOU_THINK_what do you think (5).npy,What do you think,100,train
+csltr_0564,WHAT_DO_YOU_THINK_what do you think (6).npy,What do you think,86,train
+csltr_0565,WHAT_DO_YOU_THINK_what do you think (7).npy,What do you think,25,train
+csltr_0566,WHAT_DO_YOU_THINK_what do you think (8).npy,What do you think,100,train
+csltr_0567,WHAT_DO_YOU_WANT_TO_BECOME_become (2).npy,What do you want to become,85,test
+csltr_0568,WHAT_DO_YOU_WANT_TO_BECOME_become (3).npy,What do you want to become,113,dev
+csltr_0569,WHAT_DO_YOU_WANT_TO_BECOME_become (4).npy,What do you want to become,92,train
+csltr_0570,WHAT_DO_YOU_WANT_TO_BECOME_become (5).npy,What do you want to become,104,train
+csltr_0571,WHAT_DO_YOU_WANT_TO_BECOME_become.npy,What do you want to become,96,train
+csltr_0572,WHAT_DO_YOU_WANT_TO_BECOME_what do you want to become (2).npy,What do you want to become,50,train
+csltr_0573,WHAT_DO_YOU_WANT_TO_BECOME_what do you want to become.npy,What do you want to become,100,train
+csltr_0574,WHAT_HAPPENED_happen.npy,What happened,94,test
+csltr_0575,WHAT_HAPPENED_happened (2).npy,What happened,89,dev
+csltr_0576,WHAT_HAPPENED_happened (3).npy,What happened,89,train
+csltr_0577,WHAT_HAPPENED_happened.npy,What happened,62,train
+csltr_0578,WHAT_HAPPENED_MVI_6495.npy,What happened,94,train
+csltr_0579,WHAT_HAPPENED_what happened.npy,What happened,75,train
+csltr_0583,WHAT_IS_YOUR_PHONE_NUMBER_what is your phone number (1).npy,What is your phone number,147,test
+csltr_0584,WHAT_IS_YOUR_PHONE_NUMBER_what is your phone number (3).npy,What is your phone number,116,dev
+csltr_0585,WHAT_IS_YOUR_PHONE_NUMBER_what is your phone number (4).npy,What is your phone number,138,train
+csltr_0586,WHAT_IS_YOUR_PHONE_NUMBER_what is your phone number (5).npy,What is your phone number,134,train
+csltr_0587,WHAT_IS_YOUR_PHONE_NUMBER_what is your phone number (6).npy,What is your phone number,112,train
+csltr_0588,WHAT_IS_YOUR_PHONE_NUMBER_what is your phone number (7).npy,What is your phone number,50,train
+csltr_0589,WHAT_IS_YOUR_PHONE_NUMBER_what is your phone number (8).npy,What is your phone number,75,train
+csltr_0590,WHAT_YOU_WANT_what you want (1).npy,What you want,88,test
+csltr_0591,WHAT_YOU_WANT_what you want (3).npy,What you want,92,dev
+csltr_0592,WHAT_YOU_WANT_what you want (4).npy,What you want,105,train
+csltr_0593,WHAT_YOU_WANT_what you want (5).npy,What you want,94,train
+csltr_0594,WHAT_YOU_WANT_what you want (6).npy,What you want,93,train
+csltr_0595,WHAT_YOU_WANT_what you want (7).npy,What you want,25,train
+csltr_0596,WHAT_YOU_WANT_what you want (8).npy,What you want,100,train
+csltr_0597,WHEN_WILL_THE_TRAIN_LEAVE_leave (2).npy,When will the train leave,119,test
+csltr_0598,WHEN_WILL_THE_TRAIN_LEAVE_leave (3).npy,When will the train leave,110,dev
+csltr_0599,WHEN_WILL_THE_TRAIN_LEAVE_leave (4).npy,When will the train leave,107,train
+csltr_0600,WHEN_WILL_THE_TRAIN_LEAVE_leave (5).npy,When will the train leave,117,train
+csltr_0601,WHEN_WILL_THE_TRAIN_LEAVE_leave.npy,When will the train leave,121,train
+csltr_0602,WHEN_WILL_THE_TRAIN_LEAVE_when will the train leave (2).npy,When will the train leave,50,train
+csltr_0603,WHEN_WILL_THE_TRAIN_LEAVE_when will the train leave.npy,When will the train leave,100,train
+csltr_0604,WHERE_ARE_YOU_FROM_where are you from (1).npy,Where are you from,96,test
+csltr_0605,WHERE_ARE_YOU_FROM_where are you from (3).npy,Where are you from,95,dev
+csltr_0606,WHERE_ARE_YOU_FROM_where are you from (4).npy,Where are you from,95,train
+csltr_0607,WHERE_ARE_YOU_FROM_where are you from (5).npy,Where are you from,96,train
+csltr_0608,WHERE_ARE_YOU_FROM_where are you from (6).npy,Where are you from,25,train
+csltr_0609,WHERE_ARE_YOU_FROM_where are you from (7).npy,Where are you from,50,train
+csltr_0610,WHICH_COLLEGESCHOOL_ARE_YOU_FROM_college school (2).npy,Which collegeschool are you from,174,test
+csltr_0611,WHICH_COLLEGESCHOOL_ARE_YOU_FROM_college school (3).npy,Which collegeschool are you from,149,dev
+csltr_0612,WHICH_COLLEGESCHOOL_ARE_YOU_FROM_college school.npy,Which collegeschool are you from,141,train
+csltr_0613,WHICH_COLLEGESCHOOL_ARE_YOU_FROM_school college (2).npy,Which collegeschool are you from,192,train
+csltr_0614,WHICH_COLLEGESCHOOL_ARE_YOU_FROM_school college.npy,Which collegeschool are you from,129,train
+csltr_0615,WHICH_COLLEGESCHOOL_ARE_YOU_FROM_which collegeschool are you from (2).npy,Which collegeschool are you from,50,train
+csltr_0616,WHICH_COLLEGESCHOOL_ARE_YOU_FROM_which collegeschool are you from.npy,Which collegeschool are you from,75,train
+csltr_0617,WHO_ARE_YOU_who are you (1).npy,Who are you,106,test
+csltr_0618,WHO_ARE_YOU_who are you (3).npy,Who are you,83,dev
+csltr_0619,WHO_ARE_YOU_who are you (4).npy,Who are you,75,train
+csltr_0620,WHO_ARE_YOU_who are you (5).npy,Who are you,70,train
+csltr_0621,WHO_ARE_YOU_who are you (6).npy,Who are you,87,train
+csltr_0622,WHO_ARE_YOU_who are you (7).npy,Who are you,50,train
+csltr_0623,WHO_ARE_YOU_who are you (8).npy,Who are you,50,train
+csltr_0624,WHY_ARE_YOU_ANGRY_angry (2).npy,Why are you angry,88,test
+csltr_0625,WHY_ARE_YOU_ANGRY_angry (3).npy,Why are you angry,93,dev
+csltr_0626,WHY_ARE_YOU_ANGRY_angry (4).npy,Why are you angry,99,train
+csltr_0627,WHY_ARE_YOU_ANGRY_angry (5).npy,Why are you angry,93,train
+csltr_0628,WHY_ARE_YOU_ANGRY_angry.npy,Why are you angry,79,train
+csltr_0629,WHY_ARE_YOU_ANGRY_why are you angry (2).npy,Why are you angry,50,train
+csltr_0630,WHY_ARE_YOU_ANGRY_why are you angry.npy,Why are you angry,50,train
+csltr_0631,WHY_ARE_YOU_CRYING_crying (2).npy,Why are you crying,100,test
+csltr_0632,WHY_ARE_YOU_CRYING_crying (3).npy,Why are you crying,116,dev
+csltr_0633,WHY_ARE_YOU_CRYING_crying (4).npy,Why are you crying,91,train
+csltr_0634,WHY_ARE_YOU_CRYING_crying (5).npy,Why are you crying,100,train
+csltr_0635,WHY_ARE_YOU_CRYING_crying.npy,Why are you crying,100,train
+csltr_0636,WHY_ARE_YOU_CRYING_why are you crying (2).npy,Why are you crying,50,train
+csltr_0637,WHY_ARE_YOU_CRYING_why are you crying.npy,Why are you crying,75,train
+csltr_0638,WHY_ARE_YOU_DISAPPOINTED_disappointed (2).npy,Why are you disappointed,123,test
+csltr_0639,WHY_ARE_YOU_DISAPPOINTED_disappointed (3).npy,Why are you disappointed,103,dev
+csltr_0640,WHY_ARE_YOU_DISAPPOINTED_disappointed (4).npy,Why are you disappointed,99,train
+csltr_0641,WHY_ARE_YOU_DISAPPOINTED_disappointed (5).npy,Why are you disappointed,116,train
+csltr_0642,WHY_ARE_YOU_DISAPPOINTED_disappointed.npy,Why are you disappointed,94,train
+csltr_0643,WHY_ARE_YOU_DISAPPOINTED_why are you disappointed (2).npy,Why are you disappointed,75,train
+csltr_0644,WHY_ARE_YOU_DISAPPOINTED_why are you disappointed.npy,Why are you disappointed,75,train
+csltr_0645,YOU_ARE_BAD_bad (2).npy,You are bad,77,train
+csltr_0646,YOU_ARE_BAD_bad (3).npy,You are bad,76,test
+csltr_0647,YOU_ARE_BAD_bad (4).npy,You are bad,73,train
+csltr_0648,YOU_ARE_BAD_bad (5).npy,You are bad,58,train
+csltr_0649,YOU_ARE_BAD_bad 1.npy,You are bad,101,train
+csltr_0650,YOU_ARE_BAD_bad.npy,You are bad,75,dev
+csltr_0651,YOU_ARE_BAD_you are bad (2).npy,You are bad,25,train
+csltr_0652,YOU_ARE_BAD_you are bad.npy,You are bad,25,train
+csltr_0653,YOU_ARE_GOOD_good (2).npy,You are good,71,test
+csltr_0654,YOU_ARE_GOOD_good (3).npy,You are good,69,dev
+csltr_0655,YOU_ARE_GOOD_good (4).npy,You are good,70,train
+csltr_0656,YOU_ARE_GOOD_good (5).npy,You are good,76,train
+csltr_0657,YOU_ARE_GOOD_good.npy,You are good,66,train
+csltr_0658,YOU_ARE_GOOD_you are good (2).npy,You are good,25,train
+csltr_0659,YOU_ARE_GOOD_you are good.npy,You are good,50,train
+csltr_0660,YOU_ARE_WELCOME_welcome (2).npy,You are welcome,51,test
+csltr_0661,YOU_ARE_WELCOME_welcome (3).npy,You are welcome,83,dev
+csltr_0662,YOU_ARE_WELCOME_welcome (4).npy,You are welcome,66,train
+csltr_0663,YOU_ARE_WELCOME_welcome (5).npy,You are welcome,82,train
+csltr_0664,YOU_ARE_WELCOME_welcome.npy,You are welcome,71,train
+csltr_0665,YOU_ARE_WELCOME_you are welcome (2).npy,You are welcome,50,train
+csltr_0666,YOU_ARE_WELCOME_you are welcome.npy,You are welcome,25,train
+csltr_0667,YOU_CAN_DO_IT_can do (2).npy,You can do it,95,test
+csltr_0668,YOU_CAN_DO_IT_can do (3).npy,You can do it,98,dev
+csltr_0669,YOU_CAN_DO_IT_can do (4).npy,You can do it,87,train
+csltr_0670,YOU_CAN_DO_IT_can do (5).npy,You can do it,85,train
+csltr_0671,YOU_CAN_DO_IT_can do.npy,You can do it,95,train
+csltr_0672,YOU_CAN_DO_IT_you can do it (2).npy,You can do it,50,train
+csltr_0673,YOU_CAN_DO_IT_you can do it.npy,You can do it,75,train
+csltr_0674,YOU_DO_ANYTHING_I_DO_NOT_CARE_care.npy,You do anything i do not care,169,test
+csltr_0675,YOU_DO_ANYTHING_I_DO_NOT_CARE_donotcare.npy,You do anything i do not care,133,dev
+csltr_0676,YOU_DO_ANYTHING_I_DO_NOT_CARE_dont care (2).npy,You do anything i do not care,150,train
+csltr_0677,YOU_DO_ANYTHING_I_DO_NOT_CARE_dont care.npy,You do anything i do not care,186,train
+csltr_0678,"YOU_DO_ANYTHING_I_DO_NOT_CARE_you do anything, i do not care (2).npy",You do anything i do not care,75,train
+csltr_0679,"YOU_DO_ANYTHING_I_DO_NOT_CARE_you do anything, i do not care.npy",You do anything i do not care,125,train
+csltr_0680,YOU_NEED_A_MEDICINE_TAKE_THIS_ONE_medicine (2).npy,You need a medicine take this one,118,test
+csltr_0681,YOU_NEED_A_MEDICINE_TAKE_THIS_ONE_medicine (3).npy,You need a medicine take this one,155,dev
+csltr_0682,YOU_NEED_A_MEDICINE_TAKE_THIS_ONE_medicine (4).npy,You need a medicine take this one,111,train
+csltr_0683,YOU_NEED_A_MEDICINE_TAKE_THIS_ONE_medicine (5).npy,You need a medicine take this one,115,train
+csltr_0684,YOU_NEED_A_MEDICINE_TAKE_THIS_ONE_medicine.npy,You need a medicine take this one,118,train
+csltr_0685,"YOU_NEED_A_MEDICINE_TAKE_THIS_ONE_you need a medicine, take this one..npy",You need a medicine take this one,50,train
+csltr_0686,"YOU_NEED_A_MEDICINE_TAKE_THIS_ONE_you need a medicine, take this one.npy",You need a medicine take this one,75,train

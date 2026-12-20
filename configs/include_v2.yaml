@@ -1,0 +1,52 @@
+seed: 42
+data:
+  dataset_name: include_extended
+  fps: 12
+  max_frames: 240
+  max_text_tokens: 64
+  train_ratio: 0.8
+  dev_ratio: 0.1
+  test_ratio: 0.1
+
+features:
+  hands:
+    model: facebook/dinov2-small
+    crop_size: 224
+    margin: 0.3
+  videomae:
+    model: MCG-NJU/videomae-base
+    window: 16
+    stride: 4
+
+model:
+  d_model: 512
+  layers: 4
+  heads: 8
+  ff: 2048
+  dropout: 0.15
+  fusion: gated
+  streams: ["V", "H", "K"]
+  num_visual_tokens: 24
+  lm: google/flan-t5-base
+  lora:
+    r: 32
+    alpha: 64
+    dropout: 0.05
+    targets: ["q", "k", "v", "o", "wi", "wo"]
+
+train:
+  precision: bf16
+  epochs: 20
+  batch_size: 4
+  grad_accum: 4
+  lr_lora: 2.0e-4
+  lr_new: 3.0e-4
+  weight_decay: 0.01
+  warmup_ratio: 0.06
+  label_smoothing: 0.1
+  clip_grad: 1.0
+  grad_checkpointing: true
+
+decode:
+  num_beams: 4
+  max_new_tokens: 64

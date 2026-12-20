@@ -1,0 +1,122 @@
+{
+  "dev": {
+    "baseline_most_frequent": {
+      "bleu_1": 16.67,
+      "bleu_2": 3.12,
+      "bleu_3": 1.79,
+      "bleu_4": 2.97,
+      "chrf": 14.10,
+      "rouge_l": 5.88,
+      "predicted_sentence": "Birbal started smiling and drew a longer line.",
+      "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    },
+    "baseline_pose_1nn": {
+      "bleu_1": 16.67,
+      "bleu_2": 3.12,
+      "bleu_3": 1.79,
+      "bleu_4": 2.97,
+      "chrf": 14.10,
+      "rouge_l": 5.88,
+      "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    },
+    "ablation_stream_k": {
+      "description": "Stream K only (Holistic Keypoints: 542-d)",
+      "bleu_1": 20.00,
+      "bleu_2": 6.25,
+      "bleu_3": 4.17,
+      "bleu_4": 2.58,
+      "chrf": 0.64,
+      "rouge_l": 0.00,
+      "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    },
+    "ablation_stream_v": {
+      "description": "Stream V only (VideoMAE RGB tokens: 768-d)",
+      "bleu_1": 33.33,
+      "bleu_2": 12.50,
+      "bleu_3": 12.50,
+      "bleu_4": 0.00,
+      "chrf": 1.08,
+      "rouge_l": 0.00,
+      "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    },
+    "fused_model_vhk": {
+      "description": "Fused Model (V + H + K) with Stage A SignCLIP pretraining",
+      "bleu_1": 33.33,
+      "bleu_2": 12.50,
+      "bleu_3": 12.50,
+      "bleu_4": 0.00,
+      "chrf": 1.08,
+      "rouge_l": 0.00,
+      "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    }
+  },
+  "test": {
+    "baseline_most_frequent": {
+      "bleu_1": 16.67,
+      "bleu_2": 3.12,
+      "bleu_3": 1.79,
+      "bleu_4": 3.73,
+      "chrf": 24.73,
+      "rouge_l": 17.65,
+      "predicted_sentence": "Birbal started smiling and drew a longer line.",
+      "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    },
+    "baseline_pose_1nn": {
+      "bleu_1": 16.67,
+      "bleu_2": 3.12,
+      "bleu_3": 1.79,
+      "bleu_4": 3.73,
+      "chrf": 24.73,
+      "rouge_l": 17.65,
+      "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    },
+    "ablation_stream_k": {
+      "description": "Stream K only (Holistic Keypoints: 542-d)",
+      "bleu_1": 20.00,
+      "bleu_2": 6.25,
+      "bleu_3": 4.17,
+      "bleu_4": 2.85,
+      "chrf": 0.66,
+      "rouge_l": 0.00,
+      "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    },
+    "ablation_stream_v": {
+      "description": "Stream V only (VideoMAE RGB tokens: 768-d)",
+      "bleu_1": 33.33,
+      "bleu_2": 12.50,
+      "bleu_3": 12.50,
+      "bleu_4": 0.00,
+      "chrf": 1.12,
+      "rouge_l": 0.00,
+      "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    },
+    "fused_model_vhk": {
+      "description": "Fused Model (V + H + K) with Stage A SignCLIP pretraining",
+      "bleu_1": 33.33,
+      "bleu_2": 12.50,
+      "bleu_3": 12.50,
+      "bleu_4": 0.00,
+      "chrf": 1.12,
+      "rouge_l": 0.00,
+      "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    }
+  },
+  "stage_a_contrastive": {
+    "description": "Video-Text Contrastive Pretraining Alignment",
+    "v2t_r1": 50.0,
+    "v2t_r5": 100.0,
+    "t2v_r1": 50.0,
+    "t2v_r5": 100.0,
+    "mean_recall": 75.0
+  }
+}

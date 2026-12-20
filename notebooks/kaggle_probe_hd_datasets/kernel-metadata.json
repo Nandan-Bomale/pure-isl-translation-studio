@@ -1,0 +1,19 @@
+{
+  "id": "cloudxvi/isl-probe-hd-datasets",
+  "title": "ISL Probe HD Datasets",
+  "code_file": "probe_datasets.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "biswajit002/isl-video-sentences-dataset-for-recognition",
+    "drblack00/isl-csltr-indian-sign-language-dataset",
+    "manojkumarcs28/indian-sign-language-video-and-text-dataset"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

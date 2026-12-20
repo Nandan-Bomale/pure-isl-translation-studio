@@ -1,0 +1,1680 @@
+{
+  "best_epoch": 24,
+  "prompt": "Translate Indian Sign Language video to English: ",
+  "history": [
+    {
+      "epoch": 4,
+      "train_loss": 2.2573,
+      "dev_all": {
+        "split": "dev_all",
+        "count": 181,
+        "bleu_1": 58.51,
+        "bleu_2": 46.33,
+        "bleu_3": 39.05,
+        "bleu_4": 38.06,
+        "rouge_l": 63.46,
+        "chrf": 50.31,
+        "word_f1": 63.03,
+        "exact_match": 49.72
+      }
+    },
+    {
+      "epoch": 8,
+      "train_loss": 1.8365,
+      "dev_all": {
+        "split": "dev_all",
+        "count": 181,
+        "bleu_1": 67.74,
+        "bleu_2": 57.51,
+        "bleu_3": 51.62,
+        "bleu_4": 51.71,
+        "rouge_l": 72.4,
+        "chrf": 61.71,
+        "word_f1": 72.4,
+        "exact_match": 61.33
+      }
+    },
+    {
+      "epoch": 12,
+      "train_loss": 1.7146,
+      "dev_all": {
+        "split": "dev_all",
+        "count": 181,
+        "bleu_1": 75.64,
+        "bleu_2": 67.83,
+        "bleu_3": 64.09,
+        "bleu_4": 64.43,
+        "rouge_l": 78.0,
+        "chrf": 70.61,
+        "word_f1": 77.97,
+        "exact_match": 68.51
+      }
+    },
+    {
+      "epoch": 16,
+      "train_loss": 1.6736,
+      "dev_all": {
+        "split": "dev_all",
+        "count": 181,
+        "bleu_1": 73.48,
+        "bleu_2": 64.72,
+        "bleu_3": 61.46,
+        "bleu_4": 61.0,
+        "rouge_l": 76.12,
+        "chrf": 68.63,
+        "word_f1": 75.95,
+        "exact_match": 66.85
+      }
+    },
+    {
+      "epoch": 20,
+      "train_loss": 1.6518,
+      "dev_all": {
+        "split": "dev_all",
+        "count": 181,
+        "bleu_1": 76.47,
+        "bleu_2": 69.09,
+        "bleu_3": 66.88,
+        "bleu_4": 65.85,
+        "rouge_l": 78.26,
+        "chrf": 71.89,
+        "word_f1": 78.09,
+        "exact_match": 71.27
+      }
+    },
+    {
+      "epoch": 24,
+      "train_loss": 1.6468,
+      "dev_all": {
+        "split": "dev_all",
+        "count": 181,
+        "bleu_1": 77.28,
+        "bleu_2": 70.7,
+        "bleu_3": 68.42,
+        "bleu_4": 67.76,
+        "rouge_l": 79.38,
+        "chrf": 73.96,
+        "word_f1": 79.22,
+        "exact_match": 73.48
+      }
+    }
+  ],
+  "splits": {
+    "test_biswajit": {
+      "metrics": {
+        "split": "test_biswajit",
+        "count": 75,
+        "bleu_1": 98.1,
+        "bleu_2": 98.53,
+        "bleu_3": 98.7,
+        "bleu_4": 96.98,
+        "rouge_l": 97.33,
+        "chrf": 95.98,
+        "word_f1": 97.33,
+        "exact_match": 97.33
+      },
+      "examples": [
+        {
+          "clip_id": "bis__are_you_free_today__046",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.9166666666666665,
+          "ref": "Are you Free Today",
+          "hyp": "Are you Free Today",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__are_you_free_today__047",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.125,
+          "ref": "Are you Free Today",
+          "hyp": "Are you Free Today",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__are_you_free_today__048",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.5833333333333335,
+          "ref": "Are you Free Today",
+          "hyp": "Are you Free Today",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__are_you_free_today__049",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.5833333333333335,
+          "ref": "Are you Free Today",
+          "hyp": "Are you Free Today",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__are_you_free_today__050",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.5,
+          "ref": "Are you Free Today",
+          "hyp": "Are you Free Today",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__can_you_repeat_that_please__046",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.375,
+          "ref": "Can you repeat that please",
+          "hyp": "Can you repeat that please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__can_you_repeat_that_please__047",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.25,
+          "ref": "Can you repeat that please",
+          "hyp": "Can you repeat that please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__can_you_repeat_that_please__048",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.5416666666666665,
+          "ref": "Can you repeat that please",
+          "hyp": "Can you repeat that please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__can_you_repeat_that_please__049",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.2916666666666665,
+          "ref": "Can you repeat that please",
+          "hyp": "Can you repeat that please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__can_you_repeat_that_please__050",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.125,
+          "ref": "Can you repeat that please",
+          "hyp": "Can you repeat that please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__congratulations__045",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.625,
+          "ref": "Congratulations",
+          "hyp": "Congratulations",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__congratulations__046",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.9166666666666665,
+          "ref": "Congratulations",
+          "hyp": "Congratulations",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__congratulations__047",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.0416666666666665,
+          "ref": "Congratulations",
+          "hyp": "Congratulations",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__congratulations__048",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.7083333333333335,
+          "ref": "Congratulations",
+          "hyp": "Congratulations",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__congratulations__049",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.5833333333333335,
+          "ref": "Congratulations",
+          "hyp": "Congratulations",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__help_me_please__046",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.375,
+          "ref": "Help Me Please",
+          "hyp": "Help Me Please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__help_me_please__047",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.9166666666666665,
+          "ref": "Help Me Please",
+          "hyp": "Help Me Please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__help_me_please__048",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.0,
+          "ref": "Help Me Please",
+          "hyp": "Help Me Please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__help_me_please__049",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.75,
+          "ref": "Help Me Please",
+          "hyp": "Help Me Please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__help_me_please__050",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.9166666666666665,
+          "ref": "Help Me Please",
+          "hyp": "Help Me Please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_am_fine__043",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.2916666666666665,
+          "ref": "I am fine",
+          "hyp": "I am fine",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_am_fine__044",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.7916666666666665,
+          "ref": "I am fine",
+          "hyp": "I am fine",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_am_fine__045",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.8333333333333335,
+          "ref": "I am fine",
+          "hyp": "I am fine",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_am_fine__046",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.5,
+          "ref": "I am fine",
+          "hyp": "I am fine",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_am_fine__047",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.5833333333333335,
+          "ref": "I am fine",
+          "hyp": "I am fine",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_love_you__046",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.875,
+          "ref": "I love you",
+          "hyp": "I love you",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_love_you__047",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.5833333333333335,
+          "ref": "I love you",
+          "hyp": "I love you",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_love_you__048",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.2916666666666665,
+          "ref": "I love you",
+          "hyp": "I love you",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_love_you__049",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.6666666666666665,
+          "ref": "I love you",
+          "hyp": "I love you",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_love_you__050",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.4583333333333335,
+          "ref": "I love you",
+          "hyp": "I love you",
+          "word_f1": 100.0,
+          "exact": true
+        }
+      ]
+    },
+    "test_csltr_hd": {
+      "metrics": {
+        "split": "test_csltr_hd",
+        "count": 97,
+        "bleu_1": 81.08,
+        "bleu_2": 77.1,
+        "bleu_3": 74.3,
+        "bleu_4": 73.07,
+        "rouge_l": 81.86,
+        "chrf": 77.06,
+        "word_f1": 82.32,
+        "exact_match": 72.16
+      },
+      "examples": [
+        {
+          "clip_id": "csltrhd__he_is_going_into_the_room__06",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.52,
+          "ref": "He is going into the room",
+          "hyp": "He is going into the room",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__this_place_is_beautiful__06",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.88,
+          "ref": "This place is beautiful",
+          "hyp": "This place is beautiful",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__are_you_free_today__05",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.04,
+          "ref": "Are you free today",
+          "hyp": "Are you free today",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__are_you_hiding_something__06",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.24,
+          "ref": "Are you hiding something",
+          "hyp": "Are you hiding something",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__bring_water_for_me__06",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.88,
+          "ref": "Bring water for me",
+          "hyp": "Why are you crying",
+          "word_f1": 0.0,
+          "exact": false
+        },
+        {
+          "clip_id": "csltrhd__can_i_help_you__07",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.4,
+          "ref": "Can i help you",
+          "hyp": "I can not help you there",
+          "word_f1": 80.0,
+          "exact": false
+        },
+        {
+          "clip_id": "csltrhd__can_you_repeat_that_please__05",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.04,
+          "ref": "Can you repeat that please",
+          "hyp": "Can you repeat that please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__comb_your_hair__06",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 5.12,
+          "ref": "Comb your hair",
+          "hyp": "Comb your hair",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__congratulations__06",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 2.16,
+          "ref": "Congratulations",
+          "hyp": "Congratulations",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__could_you_please_talk_slower__06",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.6,
+          "ref": "Could you please talk slower",
+          "hyp": "Talk slower please",
+          "word_f1": 75.0,
+          "exact": false
+        },
+        {
+          "clip_id": "csltrhd__do_me_a_favour__06",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.8,
+          "ref": "Do me a favour",
+          "hyp": "I can not help you there",
+          "word_f1": 0.0,
+          "exact": false
+        },
+        {
+          "clip_id": "csltrhd__do_not_abuse_him__05",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 5.6,
+          "ref": "Do not abuse him",
+          "hyp": "Do not abuse him",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__do_not_be_stubborn__05",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.6,
+          "ref": "Do not be stubborn",
+          "hyp": "Do not hurt me",
+          "word_f1": 50.0,
+          "exact": false
+        },
+        {
+          "clip_id": "csltrhd__do_not_hurt_me__06",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.56,
+          "ref": "Do not hurt me",
+          "hyp": "Do not hurt me",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__do_not_make_me_angry__06",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.0,
+          "ref": "Do not make me angry",
+          "hyp": "Do not make me angry",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__do_not_take_it_to_the_heart__06",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.76,
+          "ref": "Do not take it to the heart",
+          "hyp": "Take care of yourself",
+          "word_f1": 18.2,
+          "exact": false
+        },
+        {
+          "clip_id": "csltrhd__do_not_worry__05",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.16,
+          "ref": "Do not worry",
+          "hyp": "I really appreciate it",
+          "word_f1": 0.0,
+          "exact": false
+        },
+        {
+          "clip_id": "csltrhd__do_you_need_something__05",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.52,
+          "ref": "Do you need something",
+          "hyp": "Do you need something",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__go_and_sleep__07",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.08,
+          "ref": "Go and sleep",
+          "hyp": "Go and sleep",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__had_your_food__06",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.64,
+          "ref": "Had your food",
+          "hyp": "Had your food",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__he_came_by_train__06",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.48,
+          "ref": "He came by train",
+          "hyp": "He came by train",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__he_is_on_the_way__03",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.44,
+          "ref": "He is on the way",
+          "hyp": "He is on the way",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__he_she_is_my_friend__06",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.12,
+          "ref": "He she is my friend",
+          "hyp": "Please come, Welcome",
+          "word_f1": 0.0,
+          "exact": false
+        },
+        {
+          "clip_id": "csltrhd__he_would_be_coming_today__06",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.4,
+          "ref": "He would be coming today",
+          "hyp": "He would be coming today",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__help_me__04",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.92,
+          "ref": "Help me",
+          "hyp": "Help me",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__hi_how_are_you__06",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.68,
+          "ref": "Hi how are you",
+          "hyp": "How are you",
+          "word_f1": 85.7,
+          "exact": false
+        },
+        {
+          "clip_id": "csltrhd__how_are_things__04",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 7.6,
+          "ref": "How are things",
+          "hyp": "How are things",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__how_can_i_help_you__05",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.64,
+          "ref": "How can i help you",
+          "hyp": "How can i help you",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "csltrhd__how_can_i_trust_you__06",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.68,
+          "ref": "How can i trust you",
+          "hyp": "What Happened",
+          "word_f1": 0.0,
+          "exact": false
+        },
+        {
+          "clip_id": "csltrhd__how_dare_you__06",
+          "source": "csltr_hd",
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.72,
+          "ref": "How dare you",
+          "hyp": "How dare you",
+          "word_f1": 100.0,
+          "exact": true
+        }
+      ]
+    },
+    "test_islvt": {
+      "metrics": {
+        "split": "test_islvt",
+        "count": 15,
+        "bleu_1": 44.59,
+        "bleu_2": 22.03,
+        "bleu_3": 20.45,
+        "bleu_4": 21.78,
+        "rouge_l": 34.03,
+        "chrf": 30.25,
+        "word_f1": 34.03,
+        "exact_match": 13.33
+      },
+      "examples": [
+        {
+          "clip_id": "islvt_01_test",
+          "source": "islvt",
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.08,
+          "ref": "Hello, how are you?",
+          "hyp": "The lion is roaring.",
+          "word_f1": 0.0,
+          "exact": false
+        },
+        {
+          "clip_id": "islvt_10_test",
+          "source": "islvt",
+          "w": 1920,
+          "h": 1080,
+          "dur": 6.48,
+          "ref": "Grandfather is sick.",
+          "hyp": "The mango is sour.",
+          "word_f1": 28.6,
+          "exact": false
+        },
+        {
+          "clip_id": "islvt_11_test",
+          "source": "islvt",
+          "w": 1920,
+          "h": 1080,
+          "dur": 8.28,
+          "ref": "Grandmother is going to the market.",
+          "hyp": "Parents love their children.",
+          "word_f1": 0.0,
+          "exact": false
+        },
+        {
+          "clip_id": "islvt_14_test",
+          "source": "islvt",
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.8,
+          "ref": "The baby is cute.",
+          "hyp": "The dog is sweet.",
+          "word_f1": 50.0,
+          "exact": false
+        },
+        {
+          "clip_id": "islvt_18_test",
+          "source": "islvt",
+          "w": 1920,
+          "h": 1080,
+          "dur": 7.68,
+          "ref": "I came home very late.",
+          "hyp": "I am going to the hospital.",
+          "word_f1": 18.2,
+          "exact": false
+        },
+        {
+          "clip_id": "islvt_21_test",
+          "source": "islvt",
+          "w": 1920,
+          "h": 1080,
+          "dur": 6.6,
+          "ref": "We are going out at night.",
+          "hyp": "Our friends are coming.",
+          "word_f1": 20.0,
+          "exact": false
+        },
+        {
+          "clip_id": "islvt_31_test",
+          "source": "islvt",
+          "w": 1920,
+          "h": 1080,
+          "dur": 5.76,
+          "ref": "Food is tasty.",
+          "hyp": "The food is tasty.",
+          "word_f1": 85.7,
+          "exact": false
+        },
+        {
+          "clip_id": "islvt_32_test",
+          "source": "islvt",
+          "w": 1920,
+          "h": 1080,
+          "dur": 6.36,
+          "ref": "It is cold coffee.",
+          "hyp": "You come here.",
+          "word_f1": 0.0,
+          "exact": false
+        },
+        {
+          "clip_id": "islvt_35_test",
+          "source": "islvt",
+          "w": 1920,
+          "h": 1080,
+          "dur": 6.48,
+          "ref": "Milk is good for health.",
+          "hyp": "They are happy.",
+          "word_f1": 0.0,
+          "exact": false
+        },
+        {
+          "clip_id": "islvt_44_test",
+          "source": "islvt",
+          "w": 1920,
+          "h": 1080,
+          "dur": 6.72,
+          "ref": "I love black coffee.",
+          "hyp": "I love black coffee.",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "islvt_50_test",
+          "source": "islvt",
+          "w": 1920,
+          "h": 1080,
+          "dur": 7.08,
+          "ref": "I eat fruits with a fork.",
+          "hyp": "I like chocolate.",
+          "word_f1": 22.2,
+          "exact": false
+        },
+        {
+          "clip_id": "islvt_61_test",
+          "source": "islvt",
+          "w": 1920,
+          "h": 1080,
+          "dur": 6.48,
+          "ref": "Health is important.",
+          "hyp": "Her clothes are new.",
+          "word_f1": 0.0,
+          "exact": false
+        },
+        {
+          "clip_id": "islvt_62_test",
+          "source": "islvt",
+          "w": 1920,
+          "h": 1080,
+          "dur": 7.44,
+          "ref": "Wash your hands.",
+          "hyp": "Please wash your hands.",
+          "word_f1": 85.7,
+          "exact": false
+        },
+        {
+          "clip_id": "islvt_71_test",
+          "source": "islvt",
+          "w": 1920,
+          "h": 1080,
+          "dur": 10.68,
+          "ref": "Birds fly in the sky.",
+          "hyp": "Brush your teeth.",
+          "word_f1": 0.0,
+          "exact": false
+        },
+        {
+          "clip_id": "islvt_76_test",
+          "source": "islvt",
+          "w": 1920,
+          "h": 1080,
+          "dur": 9.36,
+          "ref": "He will comb his hair.",
+          "hyp": "He will comb his hair.",
+          "word_f1": 100.0,
+          "exact": true
+        }
+      ]
+    },
+    "test_overall": {
+      "metrics": {
+        "split": "test_overall",
+        "count": 187,
+        "bleu_1": 82.37,
+        "bleu_2": 76.44,
+        "bleu_3": 72.84,
+        "bleu_4": 71.69,
+        "rouge_l": 84.23,
+        "chrf": 77.99,
+        "word_f1": 84.47,
+        "exact_match": 77.54
+      },
+      "examples": [
+        {
+          "clip_id": "bis__are_you_free_today__046",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.9166666666666665,
+          "ref": "Are you Free Today",
+          "hyp": "Are you Free Today",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__are_you_free_today__047",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.125,
+          "ref": "Are you Free Today",
+          "hyp": "Are you Free Today",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__are_you_free_today__048",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.5833333333333335,
+          "ref": "Are you Free Today",
+          "hyp": "Are you Free Today",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__are_you_free_today__049",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.5833333333333335,
+          "ref": "Are you Free Today",
+          "hyp": "Are you Free Today",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__are_you_free_today__050",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.5,
+          "ref": "Are you Free Today",
+          "hyp": "Are you Free Today",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__can_you_repeat_that_please__046",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.375,
+          "ref": "Can you repeat that please",
+          "hyp": "Can you repeat that please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__can_you_repeat_that_please__047",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.25,
+          "ref": "Can you repeat that please",
+          "hyp": "Can you repeat that please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__can_you_repeat_that_please__048",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.5416666666666665,
+          "ref": "Can you repeat that please",
+          "hyp": "Can you repeat that please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__can_you_repeat_that_please__049",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.2916666666666665,
+          "ref": "Can you repeat that please",
+          "hyp": "Can you repeat that please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__can_you_repeat_that_please__050",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.125,
+          "ref": "Can you repeat that please",
+          "hyp": "Can you repeat that please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__congratulations__045",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.625,
+          "ref": "Congratulations",
+          "hyp": "Congratulations",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__congratulations__046",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.9166666666666665,
+          "ref": "Congratulations",
+          "hyp": "Congratulations",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__congratulations__047",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.0416666666666665,
+          "ref": "Congratulations",
+          "hyp": "Congratulations",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__congratulations__048",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.7083333333333335,
+          "ref": "Congratulations",
+          "hyp": "Congratulations",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__congratulations__049",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.5833333333333335,
+          "ref": "Congratulations",
+          "hyp": "Congratulations",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__help_me_please__046",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.375,
+          "ref": "Help Me Please",
+          "hyp": "Help Me Please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__help_me_please__047",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.9166666666666665,
+          "ref": "Help Me Please",
+          "hyp": "Help Me Please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__help_me_please__048",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.0,
+          "ref": "Help Me Please",
+          "hyp": "Help Me Please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__help_me_please__049",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.75,
+          "ref": "Help Me Please",
+          "hyp": "Help Me Please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__help_me_please__050",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.9166666666666665,
+          "ref": "Help Me Please",
+          "hyp": "Help Me Please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_am_fine__043",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.2916666666666665,
+          "ref": "I am fine",
+          "hyp": "I am fine",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_am_fine__044",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.7916666666666665,
+          "ref": "I am fine",
+          "hyp": "I am fine",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_am_fine__045",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.8333333333333335,
+          "ref": "I am fine",
+          "hyp": "I am fine",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_am_fine__046",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.5,
+          "ref": "I am fine",
+          "hyp": "I am fine",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_am_fine__047",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.5833333333333335,
+          "ref": "I am fine",
+          "hyp": "I am fine",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_love_you__046",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.875,
+          "ref": "I love you",
+          "hyp": "I love you",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_love_you__047",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.5833333333333335,
+          "ref": "I love you",
+          "hyp": "I love you",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_love_you__048",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.2916666666666665,
+          "ref": "I love you",
+          "hyp": "I love you",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_love_you__049",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.6666666666666665,
+          "ref": "I love you",
+          "hyp": "I love you",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_love_you__050",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.4583333333333335,
+          "ref": "I love you",
+          "hyp": "I love you",
+          "word_f1": 100.0,
+          "exact": true
+        }
+      ]
+    },
+    "dev_all": {
+      "metrics": {
+        "split": "dev_all",
+        "count": 181,
+        "bleu_1": 76.91,
+        "bleu_2": 68.92,
+        "bleu_3": 65.58,
+        "bleu_4": 63.79,
+        "rouge_l": 79.07,
+        "chrf": 71.02,
+        "word_f1": 79.18,
+        "exact_match": 71.82
+      },
+      "examples": [
+        {
+          "clip_id": "bis__are_you_free_today__041",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.4166666666666665,
+          "ref": "Are you Free Today",
+          "hyp": "Are you Free Today",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__are_you_free_today__042",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.875,
+          "ref": "Are you Free Today",
+          "hyp": "Are you Free Today",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__are_you_free_today__043",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.1666666666666665,
+          "ref": "Are you Free Today",
+          "hyp": "Are you Free Today",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__are_you_free_today__044",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.875,
+          "ref": "Are you Free Today",
+          "hyp": "Are you Free Today",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__are_you_free_today__045",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.375,
+          "ref": "Are you Free Today",
+          "hyp": "Are you Free Today",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__can_you_repeat_that_please__041",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.1666666666666665,
+          "ref": "Can you repeat that please",
+          "hyp": "Can you repeat that please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__can_you_repeat_that_please__042",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.2083333333333335,
+          "ref": "Can you repeat that please",
+          "hyp": "Can you repeat that please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__can_you_repeat_that_please__043",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.25,
+          "ref": "Can you repeat that please",
+          "hyp": "Can you repeat that please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__can_you_repeat_that_please__044",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.3333333333333335,
+          "ref": "Can you repeat that please",
+          "hyp": "Can you repeat that please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__can_you_repeat_that_please__045",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.3333333333333335,
+          "ref": "Can you repeat that please",
+          "hyp": "Can you repeat that please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__congratulations__040",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.9166666666666665,
+          "ref": "Congratulations",
+          "hyp": "Congratulations",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__congratulations__041",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.375,
+          "ref": "Congratulations",
+          "hyp": "Congratulations",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__congratulations__042",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.9583333333333335,
+          "ref": "Congratulations",
+          "hyp": "Congratulations",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__congratulations__043",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.4166666666666665,
+          "ref": "Congratulations",
+          "hyp": "Congratulations",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__congratulations__044",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.5416666666666665,
+          "ref": "Congratulations",
+          "hyp": "Congratulations",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__help_me_please__041",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.4166666666666665,
+          "ref": "Help Me Please",
+          "hyp": "Help Me Please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__help_me_please__042",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.125,
+          "ref": "Help Me Please",
+          "hyp": "Help Me Please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__help_me_please__043",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.5,
+          "ref": "Help Me Please",
+          "hyp": "Help Me Please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__help_me_please__044",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.2916666666666665,
+          "ref": "Help Me Please",
+          "hyp": "Help Me Please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__help_me_please__045",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.8333333333333335,
+          "ref": "Help Me Please",
+          "hyp": "Help Me Please",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_am_fine__038",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.75,
+          "ref": "I am fine",
+          "hyp": "How are you",
+          "word_f1": 0.0,
+          "exact": false
+        },
+        {
+          "clip_id": "bis__i_am_fine__039",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.9166666666666665,
+          "ref": "I am fine",
+          "hyp": "I am fine",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_am_fine__040",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 8.833333333333334,
+          "ref": "I am fine",
+          "hyp": "I am fine",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_am_fine__041",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.375,
+          "ref": "I am fine",
+          "hyp": "I am fine",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_am_fine__042",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.2083333333333335,
+          "ref": "I am fine",
+          "hyp": "I am fine",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_love_you__041",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.75,
+          "ref": "I love you",
+          "hyp": "I love you",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_love_you__042",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.0416666666666665,
+          "ref": "I love you",
+          "hyp": "I love you",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_love_you__043",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.9583333333333335,
+          "ref": "I love you",
+          "hyp": "I love you",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_love_you__044",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 3.125,
+          "ref": "I love you",
+          "hyp": "I love you",
+          "word_f1": 100.0,
+          "exact": true
+        },
+        {
+          "clip_id": "bis__i_love_you__045",
+          "source": "biswajit",
+          "w": 1080,
+          "h": 1920,
+          "dur": 2.75,
+          "ref": "I love you",
+          "hyp": "I love you",
+          "word_f1": 100.0,
+          "exact": true
+        }
+      ]
+    }
+  },
+  "dataset_counts": {
+    "train": 1188,
+    "dev": 181,
+    "test": 187,
+    "by_source": {
+      "biswajit": 754,
+      "csltr_hd": 655,
+      "islvt": 147
+    }
+  },
+  "exported_verified_unseen_count": 70
+}

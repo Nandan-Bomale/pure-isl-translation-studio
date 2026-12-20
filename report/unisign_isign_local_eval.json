@@ -1,0 +1,302 @@
+{
+  "zeroshot_dev60": {
+    "count": 40,
+    "bleu_1": 30.23,
+    "bleu_2": 20.45,
+    "bleu_3": 16.49,
+    "bleu_4": 7.6,
+    "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "chrf": 18.29,
+    "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+    "rouge_1": 39.9,
+    "rouge_2": 27.08,
+    "rouge_l": 39.66,
+    "split": "dev_zeroshot"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 5.4417,
+      "bleu_1": 23.4,
+      "bleu_4": 4.24,
+      "rouge_l": 31.53,
+      "chrf": 18.07
+    },
+    {
+      "epoch": 2,
+      "loss": 5.073,
+      "bleu_1": 25.92,
+      "bleu_4": 5.57,
+      "rouge_l": 34.66,
+      "chrf": 19.75
+    },
+    {
+      "epoch": 3,
+      "loss": 4.9362,
+      "bleu_1": 26.02,
+      "bleu_4": 6.31,
+      "rouge_l": 36.67,
+      "chrf": 20.89
+    },
+    {
+      "epoch": 4,
+      "loss": 4.8516,
+      "bleu_1": 26.66,
+      "bleu_4": 7.68,
+      "rouge_l": 37.4,
+      "chrf": 21.66
+    },
+    {
+      "epoch": 5,
+      "loss": 4.7898,
+      "bleu_1": 27.67,
+      "bleu_4": 7.42,
+      "rouge_l": 38.88,
+      "chrf": 21.49
+    },
+    {
+      "epoch": 6,
+      "loss": 4.7839,
+      "bleu_1": 27.65,
+      "bleu_4": 8.01,
+      "rouge_l": 39.63,
+      "chrf": 22.03
+    }
+  ],
+  "splits": {
+    "dev": {
+      "metrics": {
+        "count": 451,
+        "bleu_1": 27.44,
+        "bleu_2": 8.97,
+        "bleu_3": 5.2,
+        "bleu_4": 7.38,
+        "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+        "chrf": 22.63,
+        "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+        "rouge_1": 38.38,
+        "rouge_2": 18.12,
+        "rouge_l": 37.46,
+        "split": "dev"
+      },
+      "examples": [
+        {
+          "clip_id": "csltr_0001",
+          "ref": "Are you free today",
+          "hyp": "I am afraid of that"
+        },
+        {
+          "clip_id": "csltr_0008",
+          "ref": "Are you hiding something",
+          "hyp": "Do you like homework"
+        },
+        {
+          "clip_id": "csltr_0015",
+          "ref": "Bring water for me",
+          "hyp": "You are bad"
+        },
+        {
+          "clip_id": "csltr_0026",
+          "ref": "Can i help you",
+          "hyp": "Can i help you"
+        },
+        {
+          "clip_id": "csltr_0030",
+          "ref": "Can you repeat that please",
+          "hyp": "Can i help you"
+        },
+        {
+          "clip_id": "csltr_0037",
+          "ref": "Comb your hair",
+          "hyp": "Comb your hair"
+        },
+        {
+          "clip_id": "csltr_0044",
+          "ref": "Congratulations",
+          "hyp": "Where are you"
+        },
+        {
+          "clip_id": "csltr_0051",
+          "ref": "Could you please talk slower",
+          "hyp": "Go and read the story"
+        },
+        {
+          "clip_id": "csltr_0058",
+          "ref": "Do me a favour",
+          "hyp": "When I landed"
+        },
+        {
+          "clip_id": "csltr_0065",
+          "ref": "Do not abuse him",
+          "hyp": "Do not abuse him"
+        },
+        {
+          "clip_id": "csltr_0071",
+          "ref": "Do not be stubborn",
+          "hyp": "Do not hurt me"
+        },
+        {
+          "clip_id": "csltr_0077",
+          "ref": "Do not hurt me",
+          "hyp": "Do not hurt me"
+        }
+      ]
+    },
+    "test_isign": {
+      "metrics": {
+        "count": 200,
+        "bleu_1": 19.78,
+        "bleu_2": 2.47,
+        "bleu_3": 0.56,
+        "bleu_4": 1.44,
+        "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+        "chrf": 18.22,
+        "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+        "rouge_1": 17.24,
+        "rouge_2": 3.68,
+        "rouge_l": 15.83,
+        "split": "test_isign"
+      },
+      "examples": [
+        {
+          "clip_id": "vbuEvtq_3Fg--11",
+          "ref": "these are the different ways the infection can spread.",
+          "hyp": "The video has been shared on social media."
+        },
+        {
+          "clip_id": "6u-ZspWSpwE--7",
+          "ref": "The authorities then named the Deaf boy Jayant.",
+          "hyp": "According to authorities, the suspect is identified as a 24-year-old man."
+        },
+        {
+          "clip_id": "P0u31Q68-RM--4",
+          "ref": "They were constantly fighting against the Central Government.",
+          "hyp": "The central government has been very busy."
+        },
+        {
+          "clip_id": "343da2e475d7-116",
+          "ref": "MAT MATE",
+          "hyp": "page number number number"
+        },
+        {
+          "clip_id": "PfzgNUJ-JRU--19",
+          "ref": "There is nobody like him.  #Azaan #NayaIndia and #NayaKashmir.",
+          "hyp": "There are a lot of cases in India including the Kashmir, Kashmir and Kashmir."
+        },
+        {
+          "clip_id": "hb35dNBjlqc--22",
+          "ref": "NexCAR19 is developed in IIT Bombay and Tata Memorial Hospital.",
+          "hyp": "They were given a vaccine which was administered by India, Taliban and Biden."
+        },
+        {
+          "clip_id": "P0u31Q68-RM--0",
+          "ref": "PM Modi announced that the 3 farm laws will be revoked on 19 November 2021",
+          "hyp": "On 19th January, the Supreme Court announced that,"
+        },
+        {
+          "clip_id": "sNpB6aQvTfg--20",
+          "ref": "These hashtags will create awareness among governments, hearing parents, teachers, schools, etc.",
+          "hyp": "They have a lot of money to pay for their daughters and their children."
+        },
+        {
+          "clip_id": "7bccd31315d7-96",
+          "ref": "J",
+          "hyp": "and a letter."
+        },
+        {
+          "clip_id": "zy9VVbp5XJw--17",
+          "ref": "Meanwhile, India\u2019s President, Ram Nath Kovind, Prime Minister Narendra Modi",
+          "hyp": "PM Modi and India Prime Minister Modi said,"
+        },
+        {
+          "clip_id": "qGFwpI6VRbE--171",
+          "ref": "On the bottom of the page we see two newspaper reports.",
+          "hyp": "They live in places such as cities."
+        },
+        {
+          "clip_id": "ZgLAbuVYfhM--12",
+          "ref": "After the meeting Kejriwal and AAP leader visited the Gandhi memorial in Delhi to pay respect to the esteemed leader.",
+          "hyp": "When they arrived in Delhi, they were asked to go to the temple to pray."
+        }
+      ]
+    },
+    "test_vocab": {
+      "metrics": {
+        "count": 252,
+        "bleu_1": 60.99,
+        "bleu_2": 43.58,
+        "bleu_3": 34.85,
+        "bleu_4": 38.88,
+        "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+        "chrf": 52.84,
+        "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+        "rouge_1": 72.87,
+        "rouge_2": 27.73,
+        "rouge_l": 72.58,
+        "split": "test_vocab"
+      },
+      "examples": [
+        {
+          "clip_id": "csltr_0000",
+          "ref": "Are you free today",
+          "hyp": "Nice to meet you"
+        },
+        {
+          "clip_id": "csltr_0007",
+          "ref": "Are you hiding something",
+          "hyp": "You do anything i do"
+        },
+        {
+          "clip_id": "csltr_0014",
+          "ref": "Bring water for me",
+          "hyp": "Pour some more water into the glass"
+        },
+        {
+          "clip_id": "csltr_0022",
+          "ref": "Can i help you",
+          "hyp": "Can you help me"
+        },
+        {
+          "clip_id": "csltr_0029",
+          "ref": "Can you repeat that please",
+          "hyp": "You can do it"
+        },
+        {
+          "clip_id": "csltr_0036",
+          "ref": "Comb your hair",
+          "hyp": "Comb your hair"
+        },
+        {
+          "clip_id": "csltr_0043",
+          "ref": "Congratulations",
+          "hyp": "You are welcome"
+        },
+        {
+          "clip_id": "csltr_0050",
+          "ref": "Could you please talk slower",
+          "hyp": "Tell me truth"
+        },
+        {
+          "clip_id": "csltr_0057",
+          "ref": "Do me a favour",
+          "hyp": "You are welcome"
+        },
+        {
+          "clip_id": "csltr_0064",
+          "ref": "Do not abuse him",
+          "hyp": "Do you need something"
+        },
+        {
+          "clip_id": "csltr_0070",
+          "ref": "Do not be stubborn",
+          "hyp": "Do not worry"
+        },
+        {
+          "clip_id": "csltr_0076",
+          "ref": "Do not hurt me",
+          "hyp": "Do not hurt me"
+        }
+      ]
+    }
+  }
+}

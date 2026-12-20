@@ -1,0 +1,11 @@
+clip_id,video_path,text,duration,fps,source_video,split
+smoke_clip_000,data/raw/smoke_clip_000.mp4,Birbal started smiling and drew a longer line.,3.0,12,smoke_source_00,train
+smoke_clip_001,data/raw/smoke_clip_001.mp4,Discuss with your partner what Birbal would do.,3.0,12,smoke_source_00,train
+smoke_clip_002,data/raw/smoke_clip_002.mp4,Now read further and examine the result.,3.0,12,smoke_source_01,train
+smoke_clip_003,data/raw/smoke_clip_003.mp4,Under the drawn line he drew another line.,3.0,12,smoke_source_01,train
+smoke_clip_004,data/raw/smoke_clip_004.mp4,One day Akbar drew a line on the floor.,3.0,12,smoke_source_02,train
+smoke_clip_005,data/raw/smoke_clip_005.mp4,Make this line shorter without erasing it.,3.0,12,smoke_source_02,train
+smoke_clip_006,data/raw/smoke_clip_006.mp4,The court members looked at the line in surprise.,3.0,12,smoke_source_03,dev
+smoke_clip_007,data/raw/smoke_clip_007.mp4,Nobody knew what to do with the challenge.,3.0,12,smoke_source_03,dev
+smoke_clip_008,data/raw/smoke_clip_008.mp4,Birbal went near the line and made it longer.,3.0,12,smoke_source_04,test
+smoke_clip_009,data/raw/smoke_clip_009.mp4,Everyone in the royal court was impressed.,3.0,12,smoke_source_04,test

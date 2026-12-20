@@ -1,0 +1,20 @@
+{
+  "id": "cloudxvi/pure-isl-unisign-stgcn-mt5-isign20k",
+  "title": "Pure ISL UniSign STGCN mT5 iSign20K",
+  "code_file": "train_pure_isl.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaP100",
+  "dataset_sources": [
+    "inferno12123/isign-stage2-20k",
+    "dassatya/isign-dataset",
+    "daskoushik/isltranslate"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

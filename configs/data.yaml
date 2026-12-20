@@ -1,0 +1,17 @@
+dataset:
+  primary: ISLTranslate
+  raw_dir: data/raw
+  manifest_path: data/manifest.csv
+  splits_dir: data/splits
+  cache_dir: cache
+processing:
+  fps: 12
+  max_frames: 300
+  min_dur_s: 1.0
+  max_dur_s: 30.0
+  max_text_tokens: 64
+  split_ratios:
+    train: 0.8
+    dev: 0.1
+    test: 0.1
+  group_by: signer_or_source_video

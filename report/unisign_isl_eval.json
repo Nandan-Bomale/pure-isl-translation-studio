@@ -1,0 +1,568 @@
+{
+  "zeroshot_dev60": {
+    "count": 40,
+    "bleu_1": 7.89,
+    "bleu_2": 0.44,
+    "bleu_3": 0.27,
+    "bleu_4": 0.62,
+    "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "chrf": 10.88,
+    "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+    "rouge_1": 16.44,
+    "rouge_2": 0.73,
+    "rouge_l": 15.32,
+    "split": "dev_zeroshot"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 4.599,
+      "bleu_1": 64.46,
+      "bleu_4": 55.3,
+      "rouge_l": 43.5,
+      "chrf": 56.74
+    },
+    {
+      "epoch": 2,
+      "loss": 3.0691,
+      "bleu_1": 72.94,
+      "bleu_4": 70.96,
+      "rouge_l": 56.11,
+      "chrf": 70.83
+    },
+    {
+      "epoch": 3,
+      "loss": 2.8676,
+      "bleu_1": 75.47,
+      "bleu_4": 74.29,
+      "rouge_l": 62.61,
+      "chrf": 74.7
+    },
+    {
+      "epoch": 4,
+      "loss": 2.7475,
+      "bleu_1": 81.6,
+      "bleu_4": 79.06,
+      "rouge_l": 69.05,
+      "chrf": 79.68
+    },
+    {
+      "epoch": 5,
+      "loss": 2.6646,
+      "bleu_1": 82.17,
+      "bleu_4": 81.11,
+      "rouge_l": 71.25,
+      "chrf": 82.05
+    },
+    {
+      "epoch": 6,
+      "loss": 2.5234,
+      "bleu_1": 82.65,
+      "bleu_4": 81.78,
+      "rouge_l": 70.34,
+      "chrf": 81.33
+    },
+    {
+      "epoch": 7,
+      "loss": 2.4906,
+      "bleu_1": 84.25,
+      "bleu_4": 83.21,
+      "rouge_l": 72.74,
+      "chrf": 83.29
+    },
+    {
+      "epoch": 8,
+      "loss": 2.4786,
+      "bleu_1": 84.76,
+      "bleu_4": 83.89,
+      "rouge_l": 74.82,
+      "chrf": 83.93
+    },
+    {
+      "epoch": 9,
+      "loss": 2.4386,
+      "bleu_1": 85.41,
+      "bleu_4": 84.18,
+      "rouge_l": 75.38,
+      "chrf": 84.49
+    },
+    {
+      "epoch": 10,
+      "loss": 2.4094,
+      "bleu_1": 85.88,
+      "bleu_4": 84.56,
+      "rouge_l": 75.26,
+      "chrf": 84.72
+    }
+  ],
+  "splits": {
+    "dev": {
+      "metrics": {
+        "count": 271,
+        "bleu_1": 85.12,
+        "bleu_2": 85.28,
+        "bleu_3": 85.13,
+        "bleu_4": 83.42,
+        "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+        "chrf": 83.65,
+        "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+        "rouge_1": 74.63,
+        "rouge_2": 52.23,
+        "rouge_l": 74.42,
+        "split": "dev"
+      },
+      "examples": [
+        {
+          "clip_id": "v3_csltr_0008",
+          "ref": "Are you hiding something",
+          "hyp": "I am in dilemma what to do"
+        },
+        {
+          "clip_id": "v3_csltr_0026",
+          "ref": "Can i help you",
+          "hyp": "Can i help you"
+        },
+        {
+          "clip_id": "v3_csltr_0037",
+          "ref": "Comb your hair",
+          "hyp": "Comb your hair"
+        },
+        {
+          "clip_id": "v3_csltr_0044",
+          "ref": "Congratulations",
+          "hyp": "Congratulations"
+        },
+        {
+          "clip_id": "v3_csltr_0058",
+          "ref": "Do me a favour",
+          "hyp": "How can i trust you"
+        },
+        {
+          "clip_id": "v3_csltr_0065",
+          "ref": "Do not abuse him",
+          "hyp": "Do not abuse him"
+        },
+        {
+          "clip_id": "v3_csltr_0071",
+          "ref": "Do not be stubborn",
+          "hyp": "Do not abuse him"
+        },
+        {
+          "clip_id": "v3_csltr_0077",
+          "ref": "Do not hurt me",
+          "hyp": "Do not hurt me"
+        },
+        {
+          "clip_id": "v3_csltr_0084",
+          "ref": "Do not make me angry",
+          "hyp": "Do not make me angry"
+        },
+        {
+          "clip_id": "v3_csltr_0091",
+          "ref": "Do not take it to the heart",
+          "hyp": "Do not abuse him"
+        },
+        {
+          "clip_id": "v3_csltr_0098",
+          "ref": "Do not worry",
+          "hyp": "What did you tell him"
+        },
+        {
+          "clip_id": "v3_csltr_0105",
+          "ref": "Do you need something",
+          "hyp": "You need a medicine take this one"
+        }
+      ]
+    },
+    "test_continuous": {
+      "metrics": {
+        "count": 110,
+        "bleu_1": 98.59,
+        "bleu_2": 97.71,
+        "bleu_3": 96.64,
+        "bleu_4": 97.14,
+        "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+        "chrf": 98.76,
+        "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+        "rouge_1": 98.31,
+        "rouge_2": 97.19,
+        "rouge_l": 98.31,
+        "split": "test_continuous"
+      },
+      "examples": [
+        {
+          "clip_id": "cont_test_0000",
+          "ref": "Hello! How are you doing today?",
+          "hyp": "Hello! How are you doing today?"
+        },
+        {
+          "clip_id": "cont_test_0001",
+          "ref": "Good morning! How are you?",
+          "hyp": "Good morning! How are you?"
+        },
+        {
+          "clip_id": "cont_test_0002",
+          "ref": "Good afternoon! How are you doing?",
+          "hyp": "Good afternoon! How are you doing?"
+        },
+        {
+          "clip_id": "cont_test_0003",
+          "ref": "Good evening! I am really pleased to see you.",
+          "hyp": "Good evening! I am really pleased to see you."
+        },
+        {
+          "clip_id": "cont_test_0004",
+          "ref": "Hello! I am doing alright, thank you.",
+          "hyp": "Hello! I am doing alright, thank you."
+        },
+        {
+          "clip_id": "cont_test_0005",
+          "ref": "Good morning! We are all doing alright.",
+          "hyp": "Good morning! We are all doing alright."
+        },
+        {
+          "clip_id": "cont_test_0006",
+          "ref": "We are very pleased that the summer season is here.",
+          "hyp": "We are very pleased that the summer season is here."
+        },
+        {
+          "clip_id": "cont_test_0007",
+          "ref": "I am doing alright despite the cold winter.",
+          "hyp": "I am doing alright despite the cold winter."
+        },
+        {
+          "clip_id": "cont_test_0008",
+          "ref": "They said hello, and we thanked them.",
+          "hyp": "They said hello, and we thanked them."
+        },
+        {
+          "clip_id": "cont_test_0009",
+          "ref": "He wished us a good morning and said he is alright.",
+          "hyp": "He wished us a good morning and said he is alright."
+        },
+        {
+          "clip_id": "cont_test_0010",
+          "ref": "She is very pleased with this lovely spring weather.",
+          "hyp": "She is very pleased with this lovely spring weather."
+        },
+        {
+          "clip_id": "cont_test_0011",
+          "ref": "Glad you are alright. Thank you, and good night!",
+          "hyp": "Glad you are alright. Thank you, and good night!"
+        }
+      ]
+    },
+    "test_unseen_sentences": {
+      "metrics": {
+        "count": 83,
+        "bleu_1": 12.53,
+        "bleu_2": 2.54,
+        "bleu_3": 0.26,
+        "bleu_4": 1.1,
+        "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+        "chrf": 10.96,
+        "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+        "rouge_1": 16.74,
+        "rouge_2": 4.09,
+        "rouge_l": 15.9,
+        "split": "test_unseen_sentences"
+      },
+      "examples": [
+        {
+          "clip_id": "v3_csltr_0000",
+          "ref": "Are you free today",
+          "hyp": "You can do it"
+        },
+        {
+          "clip_id": "v3_csltr_0001",
+          "ref": "Are you free today",
+          "hyp": "I do not agree"
+        },
+        {
+          "clip_id": "v3_csltr_0002",
+          "ref": "Are you free today",
+          "hyp": "I like you i love you"
+        },
+        {
+          "clip_id": "v3_csltr_0003",
+          "ref": "Are you free today",
+          "hyp": "I am afraid of that"
+        },
+        {
+          "clip_id": "v3_csltr_0004",
+          "ref": "Are you free today",
+          "hyp": "I like you i love you"
+        },
+        {
+          "clip_id": "v3_csltr_0005",
+          "ref": "Are you free today",
+          "hyp": "Do not worry"
+        },
+        {
+          "clip_id": "v3_csltr_0006",
+          "ref": "Are you free today",
+          "hyp": "Do not be stubborn"
+        },
+        {
+          "clip_id": "v3_csltr_0014",
+          "ref": "Bring water for me",
+          "hyp": "Why are you crying"
+        },
+        {
+          "clip_id": "v3_csltr_0015",
+          "ref": "Bring water for me",
+          "hyp": "I need water"
+        },
+        {
+          "clip_id": "v3_csltr_0016",
+          "ref": "Bring water for me",
+          "hyp": "I need water"
+        },
+        {
+          "clip_id": "v3_csltr_0017",
+          "ref": "Bring water for me",
+          "hyp": "I am age"
+        },
+        {
+          "clip_id": "v3_csltr_0018",
+          "ref": "Bring water for me",
+          "hyp": "Serve the food"
+        }
+      ]
+    },
+    "test_unseen_signer": {
+      "metrics": {
+        "count": 86,
+        "bleu_1": 48.76,
+        "bleu_2": 40.07,
+        "bleu_3": 37.5,
+        "bleu_4": 39.88,
+        "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+        "chrf": 44.67,
+        "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+        "rouge_1": 50.32,
+        "rouge_2": 39.92,
+        "rouge_l": 50.09,
+        "split": "test_unseen_signer"
+      },
+      "examples": [
+        {
+          "clip_id": "v3_csltr_0007",
+          "ref": "Are you hiding something",
+          "hyp": "Do you need something"
+        },
+        {
+          "clip_id": "v3_csltr_0022",
+          "ref": "Can i help you",
+          "hyp": "I need you"
+        },
+        {
+          "clip_id": "v3_csltr_0036",
+          "ref": "Comb your hair",
+          "hyp": "Comb your hair"
+        },
+        {
+          "clip_id": "v3_csltr_0043",
+          "ref": "Congratulations",
+          "hyp": "You can do it"
+        },
+        {
+          "clip_id": "v3_csltr_0057",
+          "ref": "Do me a favour",
+          "hyp": "You can help me"
+        },
+        {
+          "clip_id": "v3_csltr_0064",
+          "ref": "Do not abuse him",
+          "hyp": "Do not abuse him"
+        },
+        {
+          "clip_id": "v3_csltr_0070",
+          "ref": "Do not be stubborn",
+          "hyp": "Do not abuse him"
+        },
+        {
+          "clip_id": "v3_csltr_0076",
+          "ref": "Do not hurt me",
+          "hyp": "I do not like it"
+        },
+        {
+          "clip_id": "v3_csltr_0083",
+          "ref": "Do not make me angry",
+          "hyp": "Who are you"
+        },
+        {
+          "clip_id": "v3_csltr_0090",
+          "ref": "Do not take it to the heart",
+          "hyp": "Do not hurt me"
+        },
+        {
+          "clip_id": "v3_csltr_0097",
+          "ref": "Do not worry",
+          "hyp": "Do not hurt me"
+        },
+        {
+          "clip_id": "v3_csltr_0104",
+          "ref": "Do you need something",
+          "hyp": "How can i help you"
+        }
+      ]
+    },
+    "test_vocab": {
+      "metrics": {
+        "count": 193,
+        "bleu_1": 80.0,
+        "bleu_2": 88.06,
+        "bleu_3": 88.89,
+        "bleu_4": 85.59,
+        "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+        "chrf": 80.73,
+        "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+        "rouge_1": 77.72,
+        "rouge_2": 22.28,
+        "rouge_l": 77.72,
+        "split": "test_vocab"
+      },
+      "examples": [
+        {
+          "clip_id": "v3_inc_days_and_time_66_sunday_mvi_5008_mov",
+          "ref": "Sunday",
+          "hyp": "Sunday"
+        },
+        {
+          "clip_id": "v3_inc_days_and_time_67_monday_mvi_4593_mov",
+          "ref": "Monday",
+          "hyp": "Monday"
+        },
+        {
+          "clip_id": "v3_inc_days_and_time_67_monday_mvi_4594_mov",
+          "ref": "Monday",
+          "hyp": "Monday"
+        },
+        {
+          "clip_id": "v3_inc_days_and_time_67_monday_mvi_5447_mov",
+          "ref": "Monday",
+          "hyp": "Monday"
+        },
+        {
+          "clip_id": "v3_inc_days_and_time_68_tuesday_mvi_4596_mov",
+          "ref": "Tuesday",
+          "hyp": "Tuesday"
+        },
+        {
+          "clip_id": "v3_inc_days_and_time_69_wednesday_mvi_4600_mov",
+          "ref": "Wednesday",
+          "hyp": "Wednesday"
+        },
+        {
+          "clip_id": "v3_inc_days_and_time_70_thursday_mvi_5021_mov",
+          "ref": "Thursday",
+          "hyp": "Thursday"
+        },
+        {
+          "clip_id": "v3_inc_days_and_time_71_friday_mvi_4609_mov",
+          "ref": "Friday",
+          "hyp": "Friday"
+        },
+        {
+          "clip_id": "v3_inc_days_and_time_72_saturday_mvi_9158_mp4",
+          "ref": "Saturday",
+          "hyp": "Saturday"
+        },
+        {
+          "clip_id": "v3_inc_days_and_time_73_today_mvi_4616_mov",
+          "ref": "Today",
+          "hyp": "Today"
+        },
+        {
+          "clip_id": "v3_inc_days_and_time_74_tomorrow_mvi_5477_mov",
+          "ref": "Tomorrow",
+          "hyp": "Tomorrow"
+        },
+        {
+          "clip_id": "v3_inc_days_and_time_75_yesterday_mvi_4624_mov",
+          "ref": "Yesterday",
+          "hyp": "Yesterday"
+        }
+      ]
+    },
+    "test_unseen_videos": {
+      "metrics": {
+        "count": 26,
+        "bleu_1": 9.09,
+        "bleu_2": 0.6,
+        "bleu_3": 0.4,
+        "bleu_4": 0.34,
+        "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+        "chrf": 6.94,
+        "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+        "rouge_1": 5.3,
+        "rouge_2": 0.0,
+        "rouge_l": 5.3,
+        "split": "test_unseen_videos"
+      },
+      "examples": [
+        {
+          "clip_id": "islrtc_FUE2HWmUIS8_000",
+          "ref": "Good Morning, doctor. May I come in?",
+          "hyp": "I am age."
+        },
+        {
+          "clip_id": "islrtc_FUE2HWmUIS8_001",
+          "ref": "Good Morning, Come in please. What is your name and age?",
+          "hyp": "How can i trust you"
+        },
+        {
+          "clip_id": "islrtc_FUE2HWmUIS8_002",
+          "ref": "I am Premavati. I am 56 years old.",
+          "hyp": "I enjoyed a lot."
+        },
+        {
+          "clip_id": "islrtc_FUE2HWmUIS8_003",
+          "ref": "I am not feeling well for the past few days.",
+          "hyp": "How are you doing today?"
+        },
+        {
+          "clip_id": "islrtc_FUE2HWmUIS8_004",
+          "ref": "What's the problem?.",
+          "hyp": "What do you think"
+        },
+        {
+          "clip_id": "islrtc_FUE2HWmUIS8_005",
+          "ref": "I have got stomach pain, fever and also cough",
+          "hyp": "I am in dilemma what to do"
+        },
+        {
+          "clip_id": "islrtc_FUE2HWmUIS8_006",
+          "ref": "Okay, let me check, Does it hurt here?",
+          "hyp": "Do not abuse him"
+        },
+        {
+          "clip_id": "islrtc_FUE2HWmUIS8_007",
+          "ref": "Well, you are suffering from a stomach infection.",
+          "hyp": "I do not agree"
+        },
+        {
+          "clip_id": "islrtc_FUE2HWmUIS8_008",
+          "ref": "I am also getting dizzy and coughing",
+          "hyp": "What did you tell him"
+        },
+        {
+          "clip_id": "islrtc_FUE2HWmUIS8_009",
+          "ref": "Didyou changeyourdietrecentlyorhavesomethingunhealthy?",
+          "hyp": "They do not care about it"
+        },
+        {
+          "clip_id": "islrtc_FUE2HWmUIS8_010",
+          "ref": "Actually, I v wenttoamelalastweekandate food from the stalls there. I had cold water.",
+          "hyp": "My friend is going into the room."
+        },
+        {
+          "clip_id": "islrtc_FUE2HWmUIS8_011",
+          "ref": "Okay, so you are probably suffering from food poisoning.",
+          "hyp": "He is going into the room"
+        }
+      ]
+    }
+  }
+}

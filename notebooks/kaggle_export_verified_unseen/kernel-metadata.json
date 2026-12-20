@@ -1,0 +1,20 @@
+{
+  "id": "cloudxvi/isl-export-verified-unseen",
+  "title": "ISL Export Verified Unseen",
+  "code_file": "export_verified_unseen.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaP100",
+  "dataset_sources": [
+    "drblack00/isl-csltr-indian-sign-language-dataset"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "cloudxvi/isl-unisign-coco-133-continuous"
+  ],
+  "model_sources": []
+}

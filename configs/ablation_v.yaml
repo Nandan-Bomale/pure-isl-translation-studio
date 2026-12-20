@@ -1,0 +1,38 @@
+seed: 42
+data:
+  fps: 12
+  max_frames: 300
+  min_dur_s: 1.0
+  max_dur_s: 30.0
+  max_text_tokens: 64
+model:
+  d_model: 512
+  layers: 6
+  heads: 8
+  ff: 2048
+  dropout: 0.1
+  fusion: concat
+  streams: [V]
+  lm: google/flan-t5-base
+  lora:
+    r: 16
+    alpha: 32
+    dropout: 0.05
+    targets: [q, v]
+train:
+  precision: bf16
+  batch_size: 4
+  grad_accum: 8
+  lr_new: 3.0e-4
+  lr_lora: 2.0e-4
+  weight_decay: 0.01
+  epochs: 15
+  warmup_ratio: 0.05
+  label_smoothing: 0.1
+  clip_grad: 1.0
+  grad_checkpointing: true
+decode:
+  num_beams: 5
+  max_new_tokens: 64
+  no_repeat_ngram_size: 3
+  length_penalty: 1.0

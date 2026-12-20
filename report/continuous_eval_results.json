@@ -1,0 +1,64 @@
+{
+  "test_clips": 110,
+  "count": 110,
+  "bleu_1": 97.49,
+  "bleu_2": 91.04,
+  "bleu_3": 87.36,
+  "bleu_4": 82.82,
+  "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+  "chrf": 87.35,
+  "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+  "rouge_1": 92.17,
+  "rouge_2": 86.48,
+  "rouge_l": 91.77,
+  "samples": [
+    {
+      "clip_id": "cont_test_0000",
+      "glosses": "Hello | How are you",
+      "ref": "Hello! How are you doing today?",
+      "hyp": "Good afternoon! How are you?"
+    },
+    {
+      "clip_id": "cont_test_0001",
+      "glosses": "Good Morning | How are you",
+      "ref": "Good morning! How are you?",
+      "hyp": "Good afternoon! How are you?"
+    },
+    {
+      "clip_id": "cont_test_0002",
+      "glosses": "Good afternoon | How are you",
+      "ref": "Good afternoon! How are you doing?",
+      "hyp": "Good afternoon! How are you?"
+    },
+    {
+      "clip_id": "cont_test_0003",
+      "glosses": "Good evening | I | Pleased",
+      "ref": "Good evening! I am really pleased to see you.",
+      "hyp": "Good evening! I am really pleased to see you."
+    },
+    {
+      "clip_id": "cont_test_0004",
+      "glosses": "Hello | I | Alright | Thank you",
+      "ref": "Hello! I am doing alright, thank you.",
+      "hyp": "Hello! I am doing alright, thank you."
+    },
+    {
+      "clip_id": "cont_test_0005",
+      "glosses": "Good Morning | we | Alright",
+      "ref": "Good morning! We are all doing alright.",
+      "hyp": "Good morning! We are doing alright."
+    },
+    {
+      "clip_id": "cont_test_0006",
+      "glosses": "we | Pleased | Summer",
+      "ref": "We are very pleased that the summer season is here.",
+      "hyp": "We are very pleased that the summer season."
+    },
+    {
+      "clip_id": "cont_test_0007",
+      "glosses": "I | Winter | Alright",
+      "ref": "I am doing alright despite the cold winter.",
+      "hyp": "I am doing alright despite the cold winter."
+    }
+  ]
+}

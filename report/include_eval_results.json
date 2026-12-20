@@ -1,0 +1,285 @@
+{
+  "dataset": "INCLUDE Extended (44 classes: Greetings, Pronouns, Seasons, Days&Time)",
+  "num_classes": 44,
+  "test_clips": 154,
+  "models": {
+    "Stream_K_838d": {
+      "top1": 90.91,
+      "top3": 98.7,
+      "macro_precision": 89.61,
+      "macro_recall": 92.53,
+      "macro_f1": 89.35,
+      "weighted_f1": 90.82
+    },
+    "Stream_V_VideoMAE": {
+      "top1": 84.42,
+      "top3": 96.1,
+      "macro_precision": 85.48,
+      "macro_recall": 87.68,
+      "macro_f1": 85.0,
+      "weighted_f1": 83.55
+    },
+    "Stream_H_DINOv2": {
+      "top1": 92.86,
+      "top3": 99.35,
+      "macro_precision": 95.53,
+      "macro_recall": 96.38,
+      "macro_f1": 94.73,
+      "weighted_f1": 93.11
+    },
+    "Gated_HK_Live": {
+      "top1": 90.91,
+      "top3": 98.7,
+      "macro_precision": 91.73,
+      "macro_recall": 92.66,
+      "macro_f1": 90.77,
+      "weighted_f1": 90.88
+    },
+    "Gated_VK": {
+      "top1": 94.16,
+      "top3": 98.05,
+      "macro_precision": 95.85,
+      "macro_recall": 96.4,
+      "macro_f1": 95.24,
+      "weighted_f1": 93.9
+    },
+    "Gated_VHK": {
+      "top1": 94.16,
+      "top3": 98.05,
+      "macro_precision": 96.16,
+      "macro_recall": 97.02,
+      "macro_f1": 95.61,
+      "weighted_f1": 94.12
+    },
+    "MultiStream_Ensemble_VHK": {
+      "top1": 93.51,
+      "top3": 98.7,
+      "macro_precision": 96.81,
+      "macro_recall": 96.51,
+      "macro_f1": 95.7,
+      "weighted_f1": 93.16
+    }
+  },
+  "per_class": {
+    "Afternoon": {
+      "total": 1,
+      "correct": 1,
+      "acc": 100.0
+    },
+    "Alright": {
+      "total": 4,
+      "correct": 4,
+      "acc": 100.0
+    },
+    "Evening": {
+      "total": 1,
+      "correct": 1,
+      "acc": 100.0
+    },
+    "Fall": {
+      "total": 5,
+      "correct": 5,
+      "acc": 100.0
+    },
+    "Friday": {
+      "total": 1,
+      "correct": 1,
+      "acc": 100.0
+    },
+    "Good Morning": {
+      "total": 7,
+      "correct": 7,
+      "acc": 100.0
+    },
+    "Good afternoon": {
+      "total": 6,
+      "correct": 6,
+      "acc": 100.0
+    },
+    "Good evening": {
+      "total": 7,
+      "correct": 6,
+      "acc": 85.71
+    },
+    "Good night": {
+      "total": 4,
+      "correct": 4,
+      "acc": 100.0
+    },
+    "Hello": {
+      "total": 10,
+      "correct": 10,
+      "acc": 100.0
+    },
+    "Hour": {
+      "total": 1,
+      "correct": 1,
+      "acc": 100.0
+    },
+    "How are you": {
+      "total": 4,
+      "correct": 4,
+      "acc": 100.0
+    },
+    "I": {
+      "total": 7,
+      "correct": 3,
+      "acc": 42.86
+    },
+    "Minute": {
+      "total": 1,
+      "correct": 1,
+      "acc": 100.0
+    },
+    "Monday": {
+      "total": 3,
+      "correct": 3,
+      "acc": 100.0
+    },
+    "Monsoon": {
+      "total": 3,
+      "correct": 3,
+      "acc": 100.0
+    },
+    "Month": {
+      "total": 1,
+      "correct": 1,
+      "acc": 100.0
+    },
+    "Morning": {
+      "total": 1,
+      "correct": 1,
+      "acc": 100.0
+    },
+    "Night": {
+      "total": 1,
+      "correct": 1,
+      "acc": 100.0
+    },
+    "Pleased": {
+      "total": 4,
+      "correct": 4,
+      "acc": 100.0
+    },
+    "Saturday": {
+      "total": 1,
+      "correct": 1,
+      "acc": 100.0
+    },
+    "Season": {
+      "total": 3,
+      "correct": 3,
+      "acc": 100.0
+    },
+    "Second": {
+      "total": 2,
+      "correct": 2,
+      "acc": 100.0
+    },
+    "Spring": {
+      "total": 3,
+      "correct": 3,
+      "acc": 100.0
+    },
+    "Summer": {
+      "total": 5,
+      "correct": 5,
+      "acc": 100.0
+    },
+    "Sunday": {
+      "total": 1,
+      "correct": 1,
+      "acc": 100.0
+    },
+    "Thank you": {
+      "total": 9,
+      "correct": 9,
+      "acc": 100.0
+    },
+    "Thursday": {
+      "total": 1,
+      "correct": 1,
+      "acc": 100.0
+    },
+    "Time": {
+      "total": 4,
+      "correct": 4,
+      "acc": 100.0
+    },
+    "Today": {
+      "total": 1,
+      "correct": 1,
+      "acc": 100.0
+    },
+    "Tomorrow": {
+      "total": 1,
+      "correct": 1,
+      "acc": 100.0
+    },
+    "Tuesday": {
+      "total": 1,
+      "correct": 1,
+      "acc": 100.0
+    },
+    "Wednesday": {
+      "total": 1,
+      "correct": 1,
+      "acc": 100.0
+    },
+    "Week": {
+      "total": 1,
+      "correct": 1,
+      "acc": 100.0
+    },
+    "Winter": {
+      "total": 3,
+      "correct": 3,
+      "acc": 100.0
+    },
+    "Year": {
+      "total": 7,
+      "correct": 3,
+      "acc": 42.86
+    },
+    "Yesterday": {
+      "total": 1,
+      "correct": 1,
+      "acc": 100.0
+    },
+    "he": {
+      "total": 4,
+      "correct": 3,
+      "acc": 75.0
+    },
+    "it": {
+      "total": 11,
+      "correct": 11,
+      "acc": 100.0
+    },
+    "she": {
+      "total": 4,
+      "correct": 4,
+      "acc": 100.0
+    },
+    "they": {
+      "total": 4,
+      "correct": 4,
+      "acc": 100.0
+    },
+    "we": {
+      "total": 4,
+      "correct": 4,
+      "acc": 100.0
+    },
+    "you": {
+      "total": 4,
+      "correct": 4,
+      "acc": 100.0
+    },
+    "you (plural)": {
+      "total": 6,
+      "correct": 6,
+      "acc": 100.0
+    }
+  }
+}
