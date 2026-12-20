@@ -179,7 +179,7 @@ def build_html() -> str:
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Multi-Task Pure Indian Sign Language Continuous Sentence Translation</title>
+<title>Gloss-Guided Continuous Indian Sign Language Video Translation With Real-Time Multilingual Live Web Deployment</title>
 <style>
   @page {{
     size: letter portrait;
@@ -450,13 +450,13 @@ def build_html() -> str:
 <body>
 
 <div class="ieee-topbar">
-  <span class="brand">N. V. BOMALE <i>et al.</i></span>
-  <span>PURE-ISL CONTINUOUS SENTENCE TRANSLATION &amp; LIVE DEPLOYMENT</span>
+  <span class="brand">CONTINUOUS ISL VIDEO TRANSLATION</span>
+  <span>REAL-TIME MULTILINGUAL LIVE WEB DEPLOYMENT</span>
   <span>DECEMBER 2026</span>
 </div>
 
 <div class="article-type">Research Article</div>
-<h1 class="paper-title">Multi-Task Gloss-Conditioned Pure Indian Sign Language Continuous Sentence Translation via COCO-133 ST-GCN and LoRA-Adapted mT5 With Real-Time Multilingual Web Deployment</h1>
+<h1 class="paper-title">Gloss-Guided Continuous Indian Sign Language Video Translation With Real-Time Multilingual Live Web Deployment</h1>
 
 <div class="authors">Nandan V Bomale<sup>1</sup>, Mustafa Raza<sup>1</sup>, Ansar<sup>1</sup>, and Akshit Kudri<sup>1</sup></div>
 <div class="guide-line">Under the Guidance of Prof. Prashant Narayankar<sup>1</sup></div>

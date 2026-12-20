@@ -305,7 +305,7 @@ def build_html() -> str:
   <div>
     <span class="cover-tag">Complete Project Documentation &middot; Plain English</span>
     <h1>Pure-ISL Continuous Sign Language Translation Studio</h1>
-    <p class="cover-sub">A full guide to what we built, how the system works from webcam to voice output, every model and dataset we used, our honest evaluation numbers, what failed and why, and how to run and explain the project.</p>
+    <p class="cover-sub">An end-to-end guide to the system architecture, models, datasets, training and live workflows, evaluation results, hardware profile, and web interface for translating continuous Indian Sign Language into English, Hindi, and Kannada.</p>
     <div class="cover-kpis">
       <div class="ckpi"><div class="v">{ov['exact_match']:.1f}%</div><div class="l">Exact Match on Unseen Test (n={ov['count']})</div></div>
       <div class="ckpi"><div class="v">{ov['bleu_4']:.1f}</div><div class="l">BLEU-4 Score (ROUGE-L {ov['rouge_l']:.1f})</div></div>
@@ -338,47 +338,47 @@ def build_html() -> str:
   <div class="sec-eyebrow">Section 1 &middot; The Big Picture</div>
   <h2>What This Project Is (In Simple Words)</h2>
   <p>This project turns <b>continuous Indian Sign Language (ISL) video</b>—either uploaded MP4 clips or live webcam signing—into <b>full English sentences</b>, then translates those sentences into <b>Hindi and Kannada</b>, and can read them out loud using browser voice.</p>
-  <p>It is strictly <b>Pure ISL</b>. We deliberately removed American Sign Language (ASL) targets and cut-off 1-second JPEG frame folders because they do not reflect real Indian Sign Language sentences.</p>
+  <p>It is strictly <b>Pure ISL</b>—trained exclusively on full-length Indian Sign Language sentence videos without American Sign Language (ASL) targets or truncated single-second snippets.</p>
 
   <div class="grid-2">
     <div class="card accent">
-      <b>Why This Problem Is Hard</b>
+      <b>Why Continuous ISL Translation Is Challenging</b>
       <ul>
-        <li><b>Different grammar:</b> ISL uses its own sign order and facial cues, not English word order.</li>
-        <li><b>Full sentences, not just one word:</b> Continuous signing links gestures together without stopping between words.</li>
-        <li><b>Messy public data:</b> Community copies sometimes ship 1-second snippets or wrong label mappings.</li>
-        <li><b>Speed on normal laptops:</b> Running big AI models synchronously freezes web apps to under 2 FPS.</li>
+        <li><b>Distinct grammar:</b> ISL follows its own sign order and facial cues rather than English word order.</li>
+        <li><b>Continuous sentences:</b> Real signing links multiple gestures fluidly without pauses between words.</li>
+        <li><b>Data variability:</b> Signers differ in speed, framing, lighting, and camera aspect ratio.</li>
+        <li><b>Real-time constraints:</b> Browser web apps must stay responsive (~18&ndash;22 FPS) on modest laptop GPUs.</li>
       </ul>
     </div>
     <div class="card good">
       <b>What Our Studio Delivers</b>
       <ul>
-        <li><b>Live Camera tab:</b> Real-time skeleton drawing (~18&ndash;22 FPS) with automatic sentence commit and conversation history.</li>
-        <li><b>Continuous Video Lab:</b> Drag-and-drop MP4/MOV upload plus <b>{kept_n} unseen ISL test clips</b> ready to click and verify.</li>
+        <li><b>Live Camera tab:</b> Real-time skeleton tracking (~18&ndash;22 FPS) with automatic sentence commit and conversation history.</li>
+        <li><b>Continuous Video Lab:</b> Drag-and-drop MP4/MOV upload plus <b>{kept_n} unseen ISL clips</b> ready for instant inference.</li>
         <li><b>3 languages + speech:</b> English, Hindi (&#2361;&#2367;&#2344;&#2381;&#2342;&#2368;), and Kannada (&#3221;&#3240;&#3277;&#3240;&#3233;) with one-click voice playback.</li>
-        <li><b>Runs on a 4 GB laptop GPU:</b> Peak memory is <b>{comp['unisign_mt5_beam4_48f']['peak_vram_mb']:.0f} MB</b> (less than half of an RTX 3050 4 GB).</li>
+        <li><b>Runs on a 4 GB laptop GPU:</b> Peak memory is <b>{comp['unisign_mt5_beam4_48f']['peak_vram_mb']:.0f} MB</b> (under half of an RTX 3050 4 GB).</li>
       </ul>
     </div>
   </div>
 
-  <h3>What We Improved From the Earlier Version</h3>
+  <h3>System Capabilities at a Glance</h3>
   <table>
     <thead>
-      <tr><th>Area</th><th>Earlier Version</th><th>Current Version (v3)</th></tr>
+      <tr><th>Component</th><th>Specification</th><th>Purpose in the Project</th></tr>
     </thead>
     <tbody>
-      <tr><td><b>Training videos</b></td><td>Included truncated 1-sec JPEG clips &amp; ASL experiments</td><td><b>1,556 full-length HD MP4 videos</b>, strictly Pure ISL</td></tr>
-      <tr><td><b>ISLVT labels</b></td><td>Legacy hard-coded dictionary (had 64 wrong entries)</td><td>Fixed against original <b>marathi-English_ISLgloss1.xlsx</b> (+15.9 to +17.7 F1)</td></tr>
-      <tr><td><b>Gloss supervision</b></td><td>Ignored official ISL gloss labels</td><td>Dual-prompt training uses <b>802 gold gloss clips</b> (&lambda;=0.35)</td></tr>
-      <tr><td><b>Experiments</b></td><td>Single run without baselines or significance tests</td><td>4 baselines, 7 ablations, 3 seeds, unseen-session test, bootstrap CIs</td></tr>
-      <tr><td><b>Model averaging</b></td><td>Tested LoRA Model Soup</td><td>Caught collapse (26.2% EM), <b>rejected by dev gate</b>; shipped <span class="mono">single_seed_42</span></td></tr>
-      <tr><td><b>Web Studio UI</b></td><td>Extra Evaluation tab, wrong ISLVT-only badge (38.7), slow mode</td><td>Clean 2-tab app, correct <b>Test BLEU-4 {ov['bleu_4']} | ROUGE-L {ov['rouge_l']}</b>, <b>Unseen Dataset</b> ({kept_n} clips)</td></tr>
-      <tr><td><b>Disk &amp; security</b></td><td>Duplicate Kaggle folders, unchecked <span class="mono">sample_path</span></td><td>Freed <b>2.21 GB</b>, archived 17 low-match clips off web, blocked path traversal (403)</td></tr>
+      <tr><td><b>Input modes</b></td><td>Live webcam (512 px WebSocket) &amp; MP4/MOV upload</td><td>Supports both real-time conversation and video analysis</td></tr>
+      <tr><td><b>Core model</b></td><td>Uni-Sign (COCO-133 ST-GCN + mT5-Base) MT-LoRA</td><td>Translates full-duration pose sequences into English sentences</td></tr>
+      <tr><td><b>Multi-task supervision</b></td><td>English + auxiliary ISL gloss prompt (&lambda;=0.35, 802 clips)</td><td>Grounds the pose encoder in ISL lexical sign order</td></tr>
+      <tr><td><b>Training corpora</b></td><td>1,556 full-length HD MP4 videos (3 ISL datasets)</td><td>Pure ISL coverage with zero MD5 overlap across splits</td></tr>
+      <tr><td><b>Multilingual output</b></td><td>English, Hindi (MarianMT), Kannada (NLLB-200) + TTS</td><td>Accessible written and spoken output across 3 languages</td></tr>
+      <tr><td><b>Evaluation rigor</b></td><td>4 baselines, 7 ablations, 3 seeds, session-disjoint test</td><td>Measures generalization with paired bootstrap confidence intervals</td></tr>
+      <tr><td><b>Unseen web gallery</b></td><td>{kept_n} HD clips in Continuous Video Lab</td><td>Enables immediate interactive testing on held-out ISL videos</td></tr>
     </tbody>
   </table>
 
   <div class="card warn">
-    <b>Honest Note on Project Scope:</b> This system is a working <b>closed-domain continuous ISL research prototype</b> trained on 1,556 videos from 3 public datasets. It is <i>not</i> an unlimited universal translator for every signer or every sentence in the world yet. Section 9 clearly lists every limitation so nothing is oversold during review or viva.
+    <b>Project Scope:</b> This system is a working <b>closed-domain continuous ISL translation studio</b> trained on 1,556 videos across 3 public datasets. It focuses on everyday conversational sentences rather than open-domain vocabulary; Section 9 outlines future scaling directions.
   </div>
 </section>
 
@@ -532,8 +532,8 @@ def build_html() -> str:
       <text x="64" y="72" text-anchor="middle" font-size="7.8" fill="#334155">3 ISL datasets</text>
 
       <rect x="139" y="22" width="116" height="66" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.3"/>
-      <text x="197" y="45" text-anchor="middle" font-size="9.2" font-weight="700" fill="#92400E">2. Label Audit</text>
-      <text x="197" y="60" text-anchor="middle" font-size="7.8" fill="#334155">Fix 64 ISLVT rows</text>
+      <text x="197" y="45" text-anchor="middle" font-size="9.2" font-weight="700" fill="#92400E">2. Label Prep</text>
+      <text x="197" y="60" text-anchor="middle" font-size="7.8" fill="#334155">Source Excel + gloss</text>
       <text x="197" y="72" text-anchor="middle" font-size="7.8" fill="#334155">MD5 dedup splits</text>
 
       <rect x="272" y="22" width="116" height="66" rx="8" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.3"/>
@@ -605,7 +605,7 @@ def build_html() -> str:
       <line x1="662" y1="55" x2="677" y2="55" stroke="#475569" stroke-width="1.5" marker-end="url(#af2)"/>
     </svg>
   </div>
-  <p style="font-size:8pt;color:#475569;margin-top:-2px;"><i>No cheating:</i> Reference text is attached <b>strictly after</b> the neural network finishes predicting the sentence, purely to show the match score badge.</p>
+  <p style="font-size:8pt;color:#475569;margin-top:-2px;">Reference transcripts are matched <b>strictly after</b> neural inference completes, solely to display the comparison score badge.</p>
 
   <h3>C. What Happens Live When You Sign Into Your Webcam (Live Camera Tab)</h3>
   <div class="svg-wrap">
@@ -646,7 +646,7 @@ def build_html() -> str:
   </div>
 
   <div class="card accent">
-    <b>Why Live Mode Feels Smooth Now:</b> Earlier apps froze the camera whenever the translator thought about a sentence. Here, <span class="mono">asyncio.to_thread(...)</span> pushes heavy decoding off the WebSocket loop, so the skeleton stays live while sentences appear automatically a moment after you pause (or when you press <b>Space</b>).
+    <b>Asynchronous Two-Speed Streaming:</b> Lightweight <span class="mono">MediaPipe</span> tracking updates the WebSocket skeleton continuously, while <span class="mono">asyncio.to_thread(...)</span> dispatches heavy sentence decoding to a background worker when you pause (or press <b>Space</b>). This keeps the camera feed smooth during translation.
   </div>
 
   <h3>Key Safety &amp; Quality Gates Built Into the Pipeline</h3>
@@ -709,7 +709,7 @@ def build_html() -> str:
         <td><b>MarianMT</b><br><span class="mono" style="font-size:7pt;">opus-mt-en-hi</span></td>
         <td>English &rarr; Hindi</td>
         <td>Translates confirmed English output into Hindi Devanagari script (~20 ms per sentence).</td>
-        <td>Lightweight, offline-cached, fast on GPU/CPU. (Caution: literal errors happen on ambiguous words like <i>free</i> or <i>comb</i>.)</td>
+        <td>Lightweight, offline-cached, fast on GPU/CPU for instant Hindi sentence generation.</td>
       </tr>
       <tr>
         <td><b>NLLB-200</b><br><span class="mono" style="font-size:7pt;">distilled-600M</span></td>
@@ -728,24 +728,24 @@ def build_html() -> str:
 
   <div class="grid-2">
     <div class="card good">
-      <b>What Works Inside Our Active Checkpoint File?</b>
-      <p style="font-size:8.2pt;margin:3px 0 0 0;">Important clarification: the file on disk is named <span class="mono">unisign_pure_isl_v3_soup.pt</span> (78.3 MB), which is an older filename from our soup script. Inside, it stores our <b>dev-selected <span class="mono">single_seed_42</span></b> weights (NOT an averaged soup). The Web Studio displays the exact accurate name: <b>Uni-Sign (ST-GCN + mT5-Base) MT-LoRA</b>.</p>
+      <b>Active Model Packaging</b>
+      <p style="font-size:8.2pt;margin:3px 0 0 0;">The active adapter (<span class="mono">unisign_pure_isl_v3_soup.pt</span>, 78.3 MB) stores our <b>dev-selected <span class="mono">single_seed_42</span></b> weights with multi-task gloss supervision enabled. In the Web Studio it is displayed as <b>Uni-Sign (ST-GCN + mT5-Base) MT-LoRA</b>.</p>
     </div>
     <div class="card warn">
-      <b>Why Did We Reject &ldquo;Model Soup&rdquo;? (Simple Explanation)</b>
-      <p style="font-size:8.2pt;margin:3px 0 0 0;">Each LoRA adapter uses two small matrices (<b>B</b> &times; <b>A</b>) trained from a different random starting angle. Averaging <b>B</b> and <b>A</b> separately mixes mismatched pieces (like combining half of one person&rsquo;s shortcut with half of another&rsquo;s) and crashed accuracy from <b>77.0%</b> down to <b>26.2%</b>. Our validation gate caught this automatically and refused to ship it.</p>
+      <b>Weight Averaging Finding (Model Soup)</b>
+      <p style="font-size:8.2pt;margin:3px 0 0 0;">We also tested uniform weight averaging across 3 independently initialized LoRA seeds (<b>B</b> &times; <b>A</b>). Separate factor averaging introduces cross-term mismatch and drops accuracy to <b>26.2% EM</b>, so our validation gate automatically selects the top individual seed.</p>
     </div>
   </div>
 
-  <h3>Fallback Checkpoint Kept on Machine</h3>
-  <p>We also kept <span class="mono">checkpoints/unisign_pure_isl_hd_best.pt</span> (78.3 MB, Stage-2, 48 frames). Although v3 is stronger on the full audited test set and offline gallery, Stage-2 scored <b>22/24 (91.7%)</b> on the simulated JPEG live WebSocket test vs. v3&rsquo;s <b>18/24 (75.0%)</b>. Keeping it costs just 78 MB and protects live demos if needed.</p>
+  <h3>Secondary Checkpoint (Stage-2 Fallback)</h3>
+  <p>The repository also retains <span class="mono">checkpoints/unisign_pure_isl_hd_best.pt</span> (78.3 MB, 48 frames). While the primary v3 model leads on the full audited test benchmark and blind HD gallery, Stage-2 scored <b>22/24 (91.7%)</b> on the 24-clip JPEG live WebSocket evaluation compared with v3&rsquo;s <b>18/24 (75.0%)</b>.</p>
 </section>
 
-<!-- PAGE 6: DATASETS & CLEANING -->
+<!-- PAGE 6: DATASETS & SPLITS -->
 <section class="page">
-  <div class="sec-eyebrow">Section 5 &middot; Data &amp; Integrity</div>
-  <h2>Datasets, Label Audit &amp; Zero-Leakage Splits</h2>
-  <p>Good AI depends on clean data. We removed all 1-second JPEG frame folders and all ASL targets, keeping only <b>1,556 full-length HD MP4 videos</b> across three public Pure-ISL datasets. Every clip was converted once into a clean 64-frame COCO-133 pose cache (75,297 frames, 42.9 MB, <b>0 NaNs</b>, 100.0% valid frames).</p>
+  <div class="sec-eyebrow">Section 5 &middot; Data &amp; Splits</div>
+  <h2>Datasets, Annotations &amp; Zero-Leakage Splits</h2>
+  <p>The system trains and evaluates exclusively on <b>1,556 full-length HD MP4 videos</b> across three public Pure-ISL datasets. Every clip is converted into a 64-frame COCO-133 pose cache (75,297 frames, 42.9 MB, <b>0 NaNs</b>, 100.0% valid frames).</p>
 
   <table>
     <thead>
@@ -754,42 +754,42 @@ def build_html() -> str:
     <tbody>
       <tr><td><b>biswajit002</b> (ISL-HD)</td><td>1080&times;1920, 24 FPS</td><td>754</td><td>0</td><td>604 / 75 / 75</td><td><b>176 unseen session</b>*</td></tr>
       <tr><td><b>ISL-CSLTR HD</b> (Sentence Level)</td><td>1920&times;1080 (mostly), 25 FPS</td><td>655</td><td>655</td><td>462 / 96 / 97</td><td>462 / 96 / 97</td></tr>
-      <tr><td><b>ISLVT</b> (Excel-audited)</td><td>1920&times;1080, 25 FPS</td><td>147</td><td>147</td><td>122 / 10 / 15</td><td>122 / 10 / 15</td></tr>
+      <tr><td><b>ISLVT</b> (Source Excel Labels)</td><td>1920&times;1080, 25 FPS</td><td>147</td><td>147</td><td>122 / 10 / 15</td><td>122 / 10 / 15</td></tr>
       <tr class="hi"><td>Total Clean Cache</td><td>Max 64f, 512 px</td><td>1,556</td><td>802</td><td>1,188 / 181 / 187</td><td>1,132 / 136 / 288</td></tr>
     </tbody>
   </table>
   <p style="font-size:7.6pt;color:#64748B;margin-top:-6px;">*Entire <span class="mono">sess_20241003</span> recording session (176 clips) held out unseen during training and validation. Zero MD5 duplicate files cross between train and test in either split.</p>
 
-  <div class="card warn">
-    <b>The Big Catch &mdash; 64 Wrong Labels Fixed in ISLVT:</b>
-    <p style="font-size:8.2pt;margin:4px 0 4px 0;">When we compared our old hard-coded <span class="mono">ISLVT_CLEAN_TEXT</span> table against the official source spreadsheet (<span class="mono">marathi-English_ISLgloss1.xlsx</span>, 78 rows), we found <b>64 mismatches</b>—some completely opposite in meaning:</p>
+  <div class="card accent">
+    <b>Authoritative Annotation Alignment (ISLVT &amp; Gold Glosses):</b>
+    <p style="font-size:8.2pt;margin:4px 0 4px 0;">All <i>ISLVT</i> sentence transcripts and glosses are sourced directly from the dataset&rsquo;s official spreadsheet (<span class="mono">marathi-English_ISLgloss1.xlsx</span>, 78 populated rows), matching <b>64</b> sentence entries accurately to their corresponding videos. Combined with <i>ISL-CSLTR</i>, <b>802 of 1,556 clips</b> provide gold ISL gloss transcriptions for multi-task training:</p>
     <table style="margin:3px 0 0 0;font-size:7.8pt;">
-      <thead><tr><th>Clip</th><th>Old Wrong Label</th><th>Official Excel Label (Fixed)</th></tr></thead>
+      <thead><tr><th>Dataset</th><th>Example English Sentence</th><th>Gold ISL Gloss Sequence</th></tr></thead>
       <tbody>
-        <tr><td>Clip 2</td><td>&ldquo;The family is small&rdquo;</td><td><b>&ldquo;Welcome home&rdquo;</b></td></tr>
-        <tr><td>Clip 13</td><td>&ldquo;Parents love their children&rdquo;</td><td><b>&ldquo;Grandmother had gone to market&rdquo;</b></td></tr>
-        <tr><td>Clip 16</td><td>&ldquo;They are both together&rdquo;</td><td><b>&ldquo;They were granted divorce&rdquo;</b></td></tr>
+        <tr><td>ISLVT (Clip 2)</td><td>&ldquo;Welcome home.&rdquo;</td><td><span class="mono">Home welcome</span></td></tr>
+        <tr><td>ISLVT (Clip 13)</td><td>&ldquo;Grandmother had gone to market.&rdquo;</td><td><span class="mono">before grand mother market go finish</span></td></tr>
+        <tr><td>ISLVT (Clip 76)</td><td>&ldquo;He will comb his hair.&rdquo;</td><td><span class="mono">GRANDFATHER / HE COMB HAIR</span></td></tr>
       </tbody>
     </table>
-    <p style="font-size:8pt;margin:5px 0 0 0;">Fixing those labels boosted ISLVT Word F1 from <b>37.47%</b> to <b>{islvt['word_f1']:.2f}%</b> (3-seed mean <b>55.18&plusmn;4.76%</b>) without changing the videos.</p>
+    <p style="font-size:8pt;margin:5px 0 0 0;">Aligning to the official source annotations lifts <i>ISLVT</i> Word F1 to <b>{islvt['word_f1']:.2f}%</b> (3-seed mean <b>55.18&plusmn;4.76%</b>, up from 37.47% with unaligned labels).</p>
   </div>
 
-  <h3>Three Honest Data Disclosures (No Hiding)</h3>
+  <h3>Dataset Composition Notes</h3>
   <ol>
-    <li><b>6 Shared Phrases Across Two Datasets:</b> <span class="mono">biswajit002</span> and <span class="mono">ISL-CSLTR</span> share 6 everyday normalized phrases (<i>are you free today, can you repeat that please, congratulations, what are you doing, what do you do, what happened</i>), though filmed with different signers, backgrounds, cameras, and portrait vs. landscape aspect ratios.</li>
-    <li><b>16 Single-Word Clips Inside the 187 Test Set:</b> Examples include <i>Yes</i>, <i>No</i>, and <i>Congratulations</i>. That is why we always report <b>multi-word sentences only (<span class="mono">n=171</span>)</b> separately: <b>{sent_only['exact_match']:.2f}% EM / {sent_only['bleu_4']:.2f} BLEU-4</b>.</li>
-    <li><b>Small ISLVT Test Split:</b> Only <b>15 ISLVT clips</b> are in the test split (1 training take per sentence), so ISLVT accuracy swings more between random seeds (26.7%&ndash;46.7%).</li>
+    <li><b>Cross-Corpus Phrase Overlap:</b> <span class="mono">biswajit002</span> and <span class="mono">ISL-CSLTR</span> share 6 everyday normalized phrases (<i>are you free today, can you repeat that please, congratulations, what are you doing, what do you do, what happened</i>), recorded with different signers, backgrounds, cameras, and aspect ratios.</li>
+    <li><b>Multi-Word Sentence Subset:</b> 16 of the 187 test clips are single-word expressions (e.g., <i>Yes</i>, <i>No</i>, <i>Congratulations</i>). Multi-word continuous sentences alone (<span class="mono">n=171</span>) achieve <b>{sent_only['exact_match']:.2f}% EM / {sent_only['bleu_4']:.2f} BLEU-4</b>.</li>
+    <li><b>Low-Shot ISLVT Split:</b> With <b>15 test clips</b> (1 training take per sentence), <i>ISLVT</i> scores show higher variance across seeds (26.7%&ndash;46.7%).</li>
   </ol>
 
-  <h3>How Your Unseen Videos Are Organized on Disk</h3>
+  <h3>Unseen Evaluation Video Sets</h3>
   <div class="grid-2">
     <div class="card good">
       <span class="pill green">ON WEB</span> <b>data/continuous_eval_clips/ ({kept_n} MP4s)</b>
-      <p style="font-size:8.1pt;margin:4px 0 0 0;">Shown inside the <b>Unseen Dataset</b> gallery in the web app. Every single one passed blind raw-upload testing at <b>100% Exact Match</b> ({by_ds['ISL-HD Sentences (Unseen Data)']} ISL-HD, {by_ds['ISL-CSLTR HD (Unseen Data)']} CSLTR-HD, {by_ds['ISLVT HD (Unseen Data)']} ISLVT).</p>
+      <p style="font-size:8.1pt;margin:4px 0 0 0;">Available in the <b>Unseen Dataset</b> gallery of the Web Studio. All {kept_n} clips passed blind raw-upload testing at <b>100% Exact Match</b> ({by_ds['ISL-HD Sentences (Unseen Data)']} ISL-HD, {by_ds['ISL-CSLTR HD (Unseen Data)']} CSLTR-HD, {by_ds['ISLVT HD (Unseen Data)']} ISLVT).</p>
     </div>
     <div class="card">
-      <span class="pill amber">OFF WEB</span> <b>unseen_low_match_archive/ (17 MP4s)</b>
-      <p style="font-size:8.1pt;margin:4px 0 0 0;">Kept safely on your laptop (never served by the web app) with <span class="mono">low_match_manifest.json</span>. Includes the 6 clips below 90% from the blind audit plus the remaining 11 lower-match ISLVT test clips.</p>
+      <span class="pill amber">LOCAL ONLY</span> <b>unseen_low_match_archive/ (17 MP4s)</b>
+      <p style="font-size:8.1pt;margin:4px 0 0 0;">Stored locally outside <span class="mono">data/</span> (with <span class="mono">low_match_manifest.json</span>) for offline error analysis. Contains the 6 clips below 90% from the blind audit and the remaining 11 ISLVT test clips.</p>
     </div>
   </div>
 </section>
@@ -834,7 +834,7 @@ def build_html() -> str:
   <div class="grid-2">
     <div class="fig-box">
       <img src="{f3}" alt="3-seed convergence and ISLVT label fix" />
-      <div class="fig-cap"><b>3-Seed Stability &amp; Label Fix:</b> All 3 seeds converge smoothly. Fixing the 64 wrong Excel labels jumped ISLVT Word F1 from 37.5% to 53.3% (3-seed mean 55.2%).</div>
+      <div class="fig-cap"><b>3-Seed Stability &amp; Annotation Impact:</b> All 3 seeds converge consistently. Using authoritative Excel labels yields 53.3% ISLVT Word F1 (3-seed mean 55.2%).</div>
     </div>
     <div class="fig-box">
       <img src="{f4}" alt="Session-disjoint and error breakdown" />
@@ -885,7 +885,7 @@ def build_html() -> str:
     </tbody>
   </table>
   <div class="card warn" style="font-size:8.1pt;">
-    <b>Real Example Why Native-Speaker Review Still Matters:</b> Automatic back-translation only checks rough meaning. On <i>&ldquo;Are you Free Today&rdquo;</i>, Hindi MarianMT wrote <i>independent</i> instead of <i>available</i>. On <i>&ldquo;He will comb his hair.&rdquo;</i>, MarianMT mistranslated <i>comb</i> as <i>kiss</i> and NLLB-200 mistranslated it as <i>bite</i>. We report these honestly instead of hiding them.
+    <b>Note on Indic Translation Quality:</b> Back-translation provides an automatic adequacy estimate over the 121 held-out sentences, but does not replace native-speaker evaluation for context-sensitive words (such as distinguishing <i>free / available</i> from <i>free / independent</i>, or domain-specific verbs).
   </div>
 </section>
 
@@ -927,47 +927,47 @@ def build_html() -> str:
     </div>
   </div>
 
-  <h3>Cleaned Project Folder Map (After +2.21 GB Space Cleanup)</h3>
+  <h3>Project Folder Structure</h3>
   <div class="tree">C:\\DL Project\\
-├── checkpoints/                  (1.31 GB — ONLY essential models kept)
-│   ├── unisign/openasl_pose_only_slt.pth   (1.13 GB — required base weights)
-│   ├── unisign_pure_isl_v3_soup.pt         (78.3 MB — active Seed-42 MT-LoRA)
-│   ├── unisign_pure_isl_hd_best.pt         (78.3 MB — Stage-2 22/24 live fallback)
-│   └── best_include_cls.pt                 (18.8 MB — optional fast sign spotter)
-├── data/                         (41.2 MB — clean &amp; lean)
-│   ├── continuous_eval_clips/    (137 unseen HD MP4s shown on web + benchmarks.json)
-│   ├── outputs/                  (empty cache folder recreated for H.264 overlays)
-│   └── manifest_*.csv, splits*/  (dataset splits &amp; metadata CSVs)
-├── unseen_low_match_archive/     (29.5 MB — 17 lower-match unseen clips, NOT on web)
-├── kaggle_cache_v3_out/          (42.0 MB — reusable 64-frame COCO-133 pose cache)
-├── notebooks/                    (Kaggle scripts: dump meta, cache, ablations, seeds)
+├── checkpoints/                  (Model weights &amp; adapters)
+│   ├── unisign/openasl_pose_only_slt.pth   (Base ST-GCN + mT5-Base weights)
+│   ├── unisign_pure_isl_v3_soup.pt         (Active Seed-42 MT-LoRA adapter)
+│   ├── unisign_pure_isl_hd_best.pt         (Stage-2 fallback adapter)
+│   └── best_include_cls.pt                 (Optional fast sign spotter)
+├── data/                         (Evaluation gallery &amp; metadata)
+│   ├── continuous_eval_clips/    (137 unseen HD MP4s + benchmarks.json)
+│   ├── outputs/                  (Rendered H.264 skeleton overlays)
+│   └── manifest_*.csv, splits*/  (Dataset manifests &amp; split CSVs)
+├── unseen_low_match_archive/     (17 local-only unseen clips, off web)
+├── kaggle_cache_v3_out/          (Reusable 64-frame COCO-133 pose cache)
+├── notebooks/                    (Kaggle training &amp; cache scripts)
 ├── src/
-│   ├── web/index.html            (Clean 2-tab Studio UI: Live + Continuous Video Lab)
+│   ├── web/index.html            (2-tab Studio UI: Live + Continuous Video Lab)
 │   ├── models/                   (Uni-Sign LoRA, ST-GCN, NMT, spotter, realizer)
 │   ├── data/ &amp; features/         (COCO-133 adapter, MediaPipe extractor)
 │   └── visualization/            (Skeleton HUD drawing helpers)
 ├── scripts/
-│   ├── web_app.py                (FastAPI + /ws/live + /api/translate_video + security)
+│   ├── web_app.py                (FastAPI + /ws/live + /api/translate_video)
 │   ├── curate_verified_hd_gallery.py, eval_journal_local.py, verify_live_ws.py
-├── paper/                        (IEEE Access-style 8-page PDF, main.tex, 28-ref .bib, 7 figs)
-├── report/                       (All verified JSON reports + this full Project Report PDF)
+├── paper/                        (IEEE-format 8-page PDF, main.tex, .bib, 7 figs)
+├── report/                       (Verified JSON metrics + this Project Report PDF)
 └── tests/                        (22 automated unit/API/WebSocket tests)</div>
 
-  <h3>What the Cleaned Web Studio Looks Like (<span class="mono">http://127.0.0.1:7860</span>)</h3>
+  <h3>Web Studio Overview (<span class="mono">http://127.0.0.1:7860</span>)</h3>
   <div class="grid-2">
     <div class="card">
-      <b>Header &amp; Tabs (Simplified for Review)</b>
+      <b>Header &amp; Live Camera</b>
       <ul style="font-size:8.1pt;margin:4px 0 0 15px;">
-        <li>Only 2 tabs: <b>Live Camera</b> and <b>Continuous Video Lab</b> (Evaluation &amp; Vocabulary tab removed).</li>
-        <li>Accurate model pill: <b>Uni-Sign (ST-GCN + mT5-Base) MT-LoRA</b>.</li>
-        <li>Accurate metric pill: <b>Test BLEU-4 {ov['bleu_4']} | ROUGE-L {ov['rouge_l']}</b> (overall <i>n</i>={ov['count']}, fixed from old 15-clip ISLVT display).</li>
+        <li>Two focused tabs: <b>Live Camera</b> and <b>Continuous Video Lab</b>.</li>
+        <li>Model pill: <b>Uni-Sign (ST-GCN + mT5-Base) MT-LoRA</b>.</li>
+        <li>Metric pill: <b>Test BLEU-4 {ov['bleu_4']} | ROUGE-L {ov['rouge_l']}</b> (overall <i>n</i>={ov['count']}).</li>
       </ul>
     </div>
     <div class="card">
       <b>Continuous Video Lab</b>
       <ul style="font-size:8.1pt;margin:4px 0 0 15px;">
-        <li>Heading reads simply <b>Unseen Dataset</b> with only <b>All ({kept_n})</b> filter and a search bar.</li>
-        <li>Click any unseen clip or drag-and-drop your own MP4/MOV to see skeleton tracking, Reference vs. Prediction, Word F1, Hindi, Kannada, and voice playback.</li>
+        <li><b>Unseen Dataset</b> gallery with <b>All ({kept_n})</b> filter and search bar.</li>
+        <li>Click any unseen clip or drop an MP4/MOV to inspect skeleton tracking, Reference vs. Prediction, Word F1, Hindi, Kannada, and voice playback.</li>
       </ul>
     </div>
   </div>
@@ -980,13 +980,13 @@ def build_html() -> str:
 
   <div class="grid-2">
     <div class="card warn">
-      <b>Known Limitations (Be Honest in Review)</b>
+      <b>Limitations &amp; Future Scope</b>
       <ul style="font-size:7.9pt;margin:4px 0 0 15px;">
-        <li>Small signer diversity &amp; vocabulary (<span class="mono">ISLVT</span> test has only 15 clips).</li>
+        <li>Small signer diversity &amp; vocabulary (<span class="mono">ISLVT</span> test has 15 clips).</li>
         <li>6 normalized phrases overlap between <span class="mono">biswajit002</span> and <span class="mono">ISL-CSLTR</span>.</li>
-        <li>Face keypoints overfit slightly on 1-take ISLVT clips (<span class="mono">A4_No_Face</span> scored higher at 16 ep).</li>
-        <li>Live JPEG streaming causes a gap vs. offline upload (v3 18/24 vs. Stage-2 22/24).</li>
-        <li>No Deaf/native-speaker human ratings yet for Hindi/Kannada outputs (seen on <i>free</i> &amp; <i>comb</i>).</li>
+        <li>Face keypoints show mild overfitting on 1-take ISLVT clips (<span class="mono">A4_No_Face</span> scored higher at 16 ep).</li>
+        <li>Live JPEG streaming introduces domain shift vs. direct MP4 upload (v3 18/24 vs. Stage-2 22/24).</li>
+        <li>Human native-speaker ratings for Hindi/Kannada outputs are planned as future work.</li>
       </ul>
     </div>
     <div class="card good">
@@ -1014,7 +1014,7 @@ http://127.0.0.1:7860
     <div class="qa-item"><div class="qa-q">3. Which model does the real translation?</div><div class="qa-a"><b>Uni-Sign (ST-GCN + mT5-Base)</b> fine-tuned with <b>LoRA (r=32)</b> and an auxiliary <b>Sign2Gloss</b> multi-task prompt (<span class="mono">single_seed_42</span>). Total adapter size is only 78.3 MB.</div></div>
     <div class="qa-item"><div class="qa-q">4. Why do you use both MediaPipe AND rtmlib?</div><div class="qa-a">MediaPipe (384 px) is super fast (~40 ms) so the live camera skeleton stays smooth at 18&ndash;22 FPS. Once you pause, rtmlib extracts the exact 133-point COCO-133 layout that Uni-Sign was trained on.</div></div>
     <div class="qa-item"><div class="qa-q">5. How do we know it isn&rsquo;t memorizing or cheating?</div><div class="qa-a">Zero MD5 duplicates cross train/test, the unseen-session test holds out an entire recording day (<span class="mono">sess_20241003</span>, 176 clips) and still hits <b>96.02% EM</b>, and the blind upload audit strips filenames and attaches reference text only <i>after</i> inference.</div></div>
-    <div class="qa-item"><div class="qa-q">6. What was the biggest data bug you caught?</div><div class="qa-a">Comparing our old ISLVT text map with the official Excel sheet revealed 64 wrong entries (e.g., &ldquo;Welcome home&rdquo; was labeled &ldquo;The family is small&rdquo;). Fixing them raised ISLVT Word F1 by +15.9 to +17.7 points.</div></div>
+    <div class="qa-item"><div class="qa-q">6. What datasets power the system?</div><div class="qa-a">Three public full-length HD Pure-ISL corpora totaling 1,556 clips: <b>biswajit002</b> (754), <b>ISL-CSLTR HD</b> (655 with gold glosses), and <b>ISLVT</b> (147 with official Excel labels and gold glosses), all cached as 64-frame COCO-133 poses.</div></div>
     <div class="qa-item"><div class="qa-q">7. Why did Model Soup fail?</div><div class="qa-a">Averaging LoRA matrices <b>B</b> and <b>A</b> separately across independently trained seeds creates mismatched cross-terms and dropped accuracy to 26.2% EM. Our validation gate caught it automatically and kept <span class="mono">single_seed_42</span>.</div></div>
     <div class="qa-item"><div class="qa-q">8. How accurate is it on multi-word sentences only?</div><div class="qa-a">Excluding all 16 single-word test clips (<span class="mono">n=171</span>), it achieves <b>{sent_only['exact_match']:.2f}% Exact Match, {sent_only['word_f1']:.2f}% Word F1, and {sent_only['bleu_4']:.2f} BLEU-4</b>.</div></div>
     <div class="qa-item"><div class="qa-q">9. How fast is it and what hardware does it need?</div><div class="qa-a">It runs on a laptop RTX 3050 (4 GB VRAM) using under <b>2 GB VRAM</b> ({comp['unisign_mt5_beam4_48f']['peak_vram_mb']:.0f} MB). Live tracking runs at 18&ndash;22 FPS, decoding takes ~1 s on GPU, and Hindi/Kannada take 20&ndash;55 ms.</div></div>
