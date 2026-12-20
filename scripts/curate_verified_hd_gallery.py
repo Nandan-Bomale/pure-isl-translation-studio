@@ -1,5 +1,6 @@
 """Blindly verify every exported unseen HD Pure-ISL clip through the live Studio API and curate >=90% F1 gallery."""
 
+import argparse
 import collections
 import json
 import re
@@ -38,7 +39,11 @@ def wait_for_server(url: str = "http://127.0.0.1:7860/api/stats", timeout_s: int
 
 
 def main() -> None:
-    src_dir = Path("kaggle_hd_v2_out/verified_unseen_hd_v2")
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--src-dir", default="kaggle_v3_b_out/verified_unseen_hd_v3")
+    parser.add_argument("--out-audit", default="report/verified_hd_gallery_audit_v3.json")
+    args = parser.parse_args()
+    src_dir = Path(args.src_dir)
     bm_path = src_dir / "benchmarks.json"
     if not bm_path.exists():
         raise FileNotFoundError(f"Missing {bm_path}")
@@ -96,7 +101,7 @@ def main() -> None:
                 "name": it["name"],
                 "video": f"data/continuous_eval_clips/{it['name']}",
                 "gold_text": gold,
-                "gloss": "",
+                "gloss": str(it.get("gloss", "")),
                 "sign_mode": "isl",
                 "w": it.get("w"),
                 "h": it.get("h"),
@@ -125,7 +130,7 @@ def main() -> None:
         "elapsed_s": round(time.time() - t_all, 1),
         "rows": audit_rows,
     }
-    Path("report/verified_hd_gallery_audit.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    Path(args.out_audit).write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print(
         f"\n[DONE] Tested={len(audit_rows)} | Kept(>=90% F1)={len(kept)} | Exact={exact_cnt} | "
         f"ByDataset={by_ds} | Time={summary['elapsed_s']}s",

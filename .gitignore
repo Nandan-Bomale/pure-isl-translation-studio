@@ -36,8 +36,13 @@ kaggle.json
 /kaggle_hd_out/
 /kaggle_hd_v2_out/
 /kaggle_verified_out/
+/kaggle_cache_v3_out/
+/kaggle_v3_a_out/
 
-# Raw Datasets & Cached Outputs (Keep data/continuous_eval_clips/ 69-clip HD demo gallery!)
+# Local-only archive of lower-match unseen clips (kept off web)
+/unseen_low_match_archive/
+
+# Raw Datasets & Cached Outputs (Keep data/continuous_eval_clips/ 137-clip verified unseen HD gallery!)
 data/raw/
 data/islvt_raw/
 data/outputs/

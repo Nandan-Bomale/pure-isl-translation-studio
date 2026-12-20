@@ -1,0 +1,168 @@
+\documentclass[journal]{IEEEtran}
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{multirow}
+\usepackage[hidelinks]{hyperref}
+
+\begin{document}
+
+\title{Multi-Task Gloss-Conditioned Pure Indian Sign Language Continuous Sentence Translation via COCO-133 ST-GCN and LoRA-Adapted mT5 With Real-Time Multilingual Web Deployment}
+
+\author{Nandan~V~Bomale,~Mustafa~Raza,~Ansar,~and~Akshit~Kudri%
+\thanks{December 2026. Layout adapted from \textit{IEEE Access}~\cite{geetha2025continuous}. Source code: \url{https://github.com/Nandan-Bomale/pure-isl-translation-studio}.}%
+\thanks{N.~V.~Bomale, M.~Raza, Ansar, and A.~Kudri are with the Department of Computer Science and Engineering (B.E., CSE), KLE Technological University, Hubballi, Karnataka, India. This work was carried out under the guidance of Prof.~Prashant~Narayankar, KLE Technological University, Hubballi, Karnataka, India.}}
+
+\markboth{N.~V.~Bomale \MakeLowercase{\textit{et al.}}: Multi-Task Pure ISL Continuous Sentence Translation and Live Deployment}%
+{N.~V.~Bomale \MakeLowercase{\textit{et al.}}: Multi-Task Pure ISL Continuous Sentence Translation and Live Deployment}
+
+\maketitle
+
+\begin{abstract}
+Translating continuous Indian Sign Language (ISL) video into written and spoken sentences is still hard in practice. Public datasets often ship truncated clips or noisy labels, mixing in American Sign Language (ASL) hurts ISL accuracy, and synchronous browser pipelines run too slowly for live use. In this paper, we build and test a strictly \textbf{Pure-ISL} continuous sentence translation system and web studio that outputs English, Hindi, and Kannada with browser speech playback. Instead of 1-second JPEG exports or ASL mixtures, we build a reusable 64-frame COCO-133 whole-body pose cache (75,297 frames, 42.9~MB, 0~NaNs, 100.0\% valid frames) across 1,556 full-length HD MP4 videos from \texttt{biswajit002}, \texttt{ISL-CSLTR Videos\_Sentence\_Level}, and \texttt{ISLVT}. Checking the raw annotations turned up 64 mismatches between a legacy hard-coded \texttt{ISLVT} dictionary and the original Excel sheet, plus 802 clips with gold ISL glosses (\texttt{ISL-CSLTR} and \texttt{ISLVT}). Using those glosses, we train a four-part COCO-133 ST-GCN encoder and a LoRA-adapted \texttt{mT5-base} decoder with a \textbf{dual-prompt multi-task loss} predicting both English sentences and auxiliary ISL glosses ($\lambda=0.35$). With zero MD5 overlap and validation-only model selection (beam width 4), our selected model (\texttt{single\_seed\_42}) reaches \textbf{77.01\% Exact Match (EM), 84.69\% Word F1, 73.13 BLEU-4, 84.92 ROUGE-L, and 78.91 chrF} on \texttt{test\_overall} ($n=187$), and \textbf{74.85\% EM / 73.00 BLEU-4} on multi-word sentences alone ($n=171$). Across three random seeds, it averages \textbf{78.61$\pm$1.41\% EM and 74.61$\pm$1.28 BLEU-4}. Fixing the \texttt{ISLVT} labels lifts \texttt{test\_islvt} Word F1 from 37.47\% to \textbf{53.32\%} (3-seed mean 55.18$\pm$4.76\%, +17.71~pts). Paired bootstrap tests (1,000 resamples) confirm clear gains over all baselines ($p<0.001$), pose-only training ($p<0.001$), and removing body-anchor fusion (+10.25 BLEU-4, $p=0.014$). Holding out an entire recording session (\texttt{sess\_20241003}, $n=176$) still gives \textbf{96.02\% EM / 94.30 BLEU-4}. We also report a useful negative result: naively averaging LoRA weights across independent seeds (Model Soup) collapses to 26.20\% EM because of basis mismatch, so our dev gate rejects it automatically. In blind raw-upload testing, \textbf{137 of 143 unseen HD clips (95.8\%) hit 100.0\% EM} (median confidence 94.42\%), and our asynchronous 512~px FastAPI--WebSocket app runs at \textbf{18.0--22.0~FPS} with \textbf{100.0\% pose lock} inside 1,985~MB of VRAM.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Indian Sign Language, continuous sign language translation, multi-task learning, ISL gloss supervision, ST-GCN, LoRA, mT5, bootstrap significance testing, session-disjoint evaluation, multilingual NMT, WebSocket deployment.
+\end{IEEEkeywords}
+
+\section{Introduction}
+\IEEEPARstart{I}{ndian} Sign Language (ISL) is a complete, natural visual-gestural language with distinct syntax, manual articulation, and non-manual markers that differ substantially from spoken English, Hindi, Kannada, and American Sign Language (ASL). Continuous sign language translation (SLT)---mapping full-duration signing videos directly to grammatically coherent spoken sentences---is vital for equitable communication~\cite{geetha2025continuous,camgoz2020sign}.
+
+Although foundation pose-to-text models such as Uni-Sign~\cite{li2025unisign} advance multilingual SLT, practical continuous ISL systems still face five concrete obstacles: (1) truncated 1-second JPEG exports that clip end-of-sentence co-articulation; (2) silent label drift between hard-coded scripts and source corpus spreadsheets (64 mismatches detected in legacy \texttt{ISLVT}); (3) unused gold ISL gloss annotations; (4) insufficient experimental rigor (missing baselines, ablations, multi-seed variance, significance tests, session-disjoint splits, and multi-word-only evaluations); and (5) synchronous browser pipelines stalling at $<2$~FPS with double-mirroring and JPEG streaming domain shift.
+
+Following recent \textit{IEEE Access} continuous ISL reporting standards~\cite{geetha2025continuous}, our contributions are:
+\begin{itemize}
+    \item \textbf{Audited Full-Duration Pure-ISL Cache \& Dual Splits:} 1,556 full-duration HD MP4s (75,297 frames, 42.9~MB, 0~NaNs) with Excel-verified \texttt{ISLVT} text, 802 gold ISL gloss clips, explicit 6-phrase overlap disclosure, MD5 deduplication, and take-disjoint plus session-disjoint splits.
+    \item \textbf{Dual-Prompt Multi-Task Pure-ISL Adaptation:} Auxiliary ISL gloss prompt ($\lambda=0.35$) on a shared ST-GCN + LoRA-\texttt{mT5-base} backbone~\cite{yan2018spatial,hu2022lora,xue2021mt5,caruana1997multitask}, yielding +2.91 dev selection gain, +11.34\% \texttt{CSLTR-HD} EM at 16 epochs, and functional Sign2Gloss output (47.37 BLEU-4).
+    \item \textbf{Rigorous Baselines, Ablations \& Bootstrap Tests:} 4 baselines, 7 single-variable ablations, 3 independent seeds (42, 101, 2026), and 1,000-resample paired bootstrap 95\% CIs and two-sided $p$-values~\cite{koehn2004statistical}.
+    \item \textbf{Honest Negative \& Unexpected Findings:} Mathematical diagnosis of naive LoRA Model Soup~\cite{wortsman2022soups} collapse (26.20\% EM), low-shot facial overfitting (\texttt{A4\_No\_Face}), and JPEG live-vs-offline streaming shift.
+    \item \textbf{End-to-End Multilingual Studio \& Blind Audit:} 137/143 blind-verified unseen HD clips (100.0\% EM), latency/VRAM profiling ($\le 1,985$~MB), and automatic Hindi/Kannada round-trip adequacy checks~\cite{tiedemann2020opus,costajussa2022nllb}.
+\end{itemize}
+
+\section{Related Work}
+\subsection{Continuous and Multi-Task SLT}
+Camg{\"{o}}z \textit{et al.}~\cite{camgoz2020sign,camgoz2021tpami} established Sign Language Transformers jointly modeling recognition and translation, building on multitask inductive bias~\cite{caruana1997multitask}. Gloss-free approaches such as GFSLT-VLP~\cite{zhou2023gfsltvlp} avoid gloss bottlenecks when unavailable, while back-translation~\cite{zhou2021backtranslation} leverages monolingual spoken text. Because 802 of our 1,556 ISL clips ship authentic gold glosses, we directly ablate gloss-free single-task training (\texttt{A6}) against dual-prompt multi-task supervision (\texttt{A7}).
+
+\subsection{Skeleton Encoders and ISL Corpora}
+ST-GCN~\cite{yan2018spatial} decouples pose motion from background clutter and scales inside Uni-Sign~\cite{li2025unisign} over COCO-133 whole-body graphs extracted via RTMW~\cite{jiang2024rtmw} coupled to \texttt{mT5-base}~\cite{xue2021mt5}. ISL resources span isolated words (INCLUDE~\cite{sridhar2020include}), studio sentences (ISL-CSLTR~\cite{elakkiya2021islcsltr}), and educational corpora (ISLTranslate~\cite{joshi2023isltranslate}, iSign~\cite{joshi2024isign}), alongside complementary visual encoders such as VideoMAE~\cite{tong2022videomae} and DINOv2~\cite{oquab2024dinov2}. Closely related \textit{IEEE Access} work by Geetha \textit{et al.}~\cite{geetha2025continuous} combines RGB and pose for continuous ISL recognition. We extend this direction with strictly Pure-ISL continuous sentence translation into EN/HI/KN, audited pose-cache benchmarks, formal significance testing, negative-result reporting, and live browser profiling.
+
+\subsection{Parameter-Efficient Adaptation and Weight Averaging}
+LoRA~\cite{hu2022lora} adapts 580M-parameter \texttt{mT5-base}~\cite{xue2021mt5} efficiently with rank-decomposed matrices, while \texttt{Flan-T5-base}~\cite{chung2024scaling} supports optional fast-mode gloss realization. Model Soups~\cite{wortsman2022soups} averages fine-tuned checkpoints sharing a linear loss basin; we empirically examine why naive factor averaging fails for independently initialized LoRA adapters.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{figures_v3/fig1_architecture_v3.png}
+\caption{Proposed Pure-ISL continuous sentence translation architecture (v3). Dual-prompt training supervises English and gold ISL gloss ($\lambda=0.35$, 802 clips) on shared COCO-133 ST-GCN pose embeddings. Live streaming defaults to \texttt{continuous} mode (512~px 1:1 RGB deque, maxlen=320) feeding an async worker, MarianMT (EN$\to$HI), NLLB-200 (EN$\to$KN), and Web Speech TTS.}
+\label{fig:arch}
+\end{figure*}
+
+\section{Proposed Methodology}
+Frames are sampled with duration-adaptive stride $s(N_f)=1$ ($N_f\le 56$), $2$ ($56<N_f\le 130$), or $3$ ($N_f>130$), capped at $T_{\max}=64$ and resized isotropically to 512~px. \texttt{rtmlib Wholebody} (RTMW-L~\cite{jiang2024rtmw}) extracts COCO-133 keypoints partitioned into body $\mathbf{B}\in\mathbb{R}^{T\times 9\times 3}$, left/right hands $\mathbf{L},\mathbf{R}\in\mathbb{R}^{T\times 21\times 3}$, and face $\mathbf{F}\in\mathbb{R}^{T\times 18\times 3}$. Body coordinates undergo square-box isotropic normalization $\tilde{\mathbf{p}}=\mathrm{clip}(2(\mathbf{p}-\mathbf{o})/S-\mathbf{1},-1,1)$ for confidence $>0.3$; hands are wrist-centered and face nose-centered by $S$.
+
+Each part projects $\mathbb{R}^3\to\mathbb{R}^{64}$ through a spatial ST-GCN~\cite{yan2018spatial} (shared L/R hand weights), receives stop-gradient body-anchor residuals $\mathbf{g}_m \leftarrow \mathbf{g}_m + \mathrm{sg}(\mathbf{g}_{\text{body}}[\dots,a_m])$, passes temporal fusion (kernel 5), pools to $\mathbb{R}^{1024}$, and projects to $d_{\text{model}}=768$ visual tokens $\mathbf{E}_{\text{pose}}$. LoRA adapters~\cite{hu2022lora} ($r=32,\alpha=64$, dropout $0.10$) target \texttt{[q,k,v,o,wi\_0,wi\_1,wo]} on \texttt{bfloat16} \texttt{mT5-base} initialized from Uni-Sign's \texttt{openasl\_pose\_only\_slt.pth}:
+\begin{equation}
+\mathcal{L} = \mathcal{L}_{\mathrm{CE}}(Y_{\mathrm{EN}} \mid P_{\mathrm{EN}}, \mathbf{E}_{\mathrm{pose}}) + \lambda\,\mathbf{1}_{\mathrm{gloss}}\,\mathcal{L}_{\mathrm{CE}}(Y_{\mathrm{GL}} \mid P_{\mathrm{GL}}, \mathbf{E}_{\mathrm{pose}}),
+\end{equation}
+with $\lambda=0.35$, $\epsilon_{\mathrm{EN}}=0.08$, and $\epsilon_{\mathrm{GL}}=0.05$. Coordinate-space augmentations apply boundary trim ($\le 8\%$), speed jitter ($0.78$--$1.25\times$), aspect scaling ($0.86$--$1.16\times$), tilt ($\pm 6^\circ$), Gaussian noise ($\sigma=0.85$~px), and frame dropout ($8\%$). Live deployment defaults to \texttt{continuous} mode streaming un-mirrored 512~px JPEG ($q=0.90$) over FastAPI--WebSocket with MediaPipe~\cite{lugaresi2019mediapipe} (384~px \texttt{VIDEO} mode), 1.80~s pre-roll, pause-tolerant burst triggers (22 no-hand frames / 1.45~s idle / 13.0~s cap), MarianMT~\cite{tiedemann2020opus} EN$\to$HI, and NLLB-200~\cite{costajussa2022nllb} EN$\to$KN.
+
+\section{Corpora, Label Audit, and Protocol}
+We extract one immutable 42.9~MB pose cache (\texttt{ORT-CUDA}, 39.57~ms/frame vs.\ 124.19~ms CPU, 0~NaNs, 100.0\% valid frames) over 1,556 full-duration MP4s: \texttt{biswajit002}~\cite{biswajit_isl_hd} (754 clips, $1080\times 1920$, 24~FPS), \texttt{ISL-CSLTR}~\cite{elakkiya2021islcsltr} (655 clips, 492 at 1080p, 655 gold glosses), and \texttt{ISLVT}~\cite{manojkumar_islvt} (147 clips, 1080p, 147 gold glosses). Comparing \texttt{marathi-English\_ISLgloss1.xlsx} (78 populated rows) against the legacy hard-coded \texttt{ISLVT\_CLEAN\_TEXT} dictionary revealed \textbf{64 discrepancies}, including severe semantic mismatches fixed strictly to the source Excel file. We explicitly disclose 6 normalized overlapping phrases between \texttt{biswajit002} and \texttt{ISL-CSLTR} (distinct signers/cameras) and 16/187 single-word test clips, reporting \texttt{test\_sentences\_only} ($n=171$) alongside \texttt{test\_overall} ($n=187$). Both \texttt{split\_main} (1,188/181/187) and session-disjoint \texttt{split\_session} (1,132/136/288; entire \texttt{sess\_20241003}, $n=176$, unseen) have zero MD5 overlap. Metrics follow SacreBLEU~\cite{post2018call}, ROUGE-L~\cite{lin2004rouge}, chrF~\cite{popovic2015chrf}, Word F1, Exact Match, and 1,000-resample paired bootstrap testing~\cite{koehn2004statistical}.
+
+\section{Experimental Results}
+\begin{table*}[t]
+\caption{Main Pure-ISL Continuous Sentence Translation Benchmark (Beam=4 Unless Noted)}
+\label{tab:main}
+\centering
+\begin{tabular}{lcccccc}
+\toprule
+System / Variant & $n$ & EM (\%) & Word F1 (\%) & BLEU-4 & ROUGE-L & chrF \\
+\midrule
+B0: Most-Frequent Sentence & 187 & 3.21 & 14.35 & 4.29 & 14.14 & 17.50 \\
+B3: Uni-Sign Zero-Shot (OpenASL) & 187 & 4.28 & 15.02 & 0.35 & 15.23 & 12.02 \\
+B1: Pose 1-NN Cosine Retrieval & 187 & 33.69 & 43.75 & 22.61 & 43.46 & 36.53 \\
+B2: From-Scratch BiGRU Seq2Seq & 187 & 51.34 & 58.89 & 38.76 & 59.02 & 48.49 \\
+Stage-0 Legacy (1s JPEGs + ASL) & 97 & 14.43 & --- & 15.97 & 31.40 & 26.87 \\
+Stage-1 Pure-ISL HD (48f, legacy) & 187 & 77.54 & 84.47 & 71.69 & 84.23 & 77.99 \\
+Stage-2 Pure-ISL HD (64f, legacy) & 187 & 75.94 & 82.87 & 70.28 & 82.89 & 78.59 \\
+\textbf{v3 Dev-Selected Final (Seed-42)} & \textbf{187} & \textbf{77.01} & \textbf{84.69} & \textbf{73.13} & \textbf{84.92} & \textbf{78.91} \\
+v3 Sentences Only (multi-word) & 171 & 74.85 & 83.25 & 73.00 & 83.51 & 78.09 \\
+\textbf{v3 3-Seed Mean$\pm$Std (42/101/2026)} & \textbf{187} & \textbf{78.61$\pm$1.41} & \textbf{85.51$\pm$0.80} & \textbf{74.61$\pm$1.28} & \textbf{85.62$\pm$0.69} & \textbf{80.38$\pm$1.27} \\
+v3 Dev All (selection split) & 181 & 79.01 & 85.50 & 76.83 & 85.50 & 81.27 \\
+v3 Aux Sign2Gloss (gold gloss) & 112 & 39.29 & 57.44 & 47.37 & 57.19 & 50.03 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{figures_v3/fig2_baselines_ablations_v3.png}
+\caption{(a) Baselines vs.\ dev-selected v3 model ($n=187$). (b) Controlled single-variable ablations (seed=42, 16 epochs, beam=4).}
+\label{fig:ablation}
+\end{figure*}
+
+Table~\ref{tab:main} and Fig.~\ref{fig:ablation} show clear gains over all baselines ($p<0.001$): +25.67\% EM / +34.36 BLEU-4 over from-scratch BiGRU (\texttt{B2}) and +72.77 BLEU-4 over zero-shot OpenASL (\texttt{B3}). Controlled 16-epoch ablations show LoRA decoder adaptation is indispensable (\texttt{A2}: 29.95\% EM, 17.13 BLEU-4), stop-grad body-anchor residuals contribute +5.91 BLEU-4 vs.\ \texttt{A6} (+10.25 vs.\ v3, $p=0.014$), augmentations add +6.95\% EM vs.\ v3 ($p=0.016$), and dual-prompt gold gloss training (\texttt{A7}) beats \texttt{A6} by +2.91 on \texttt{dev\_all} and +11.34\% \texttt{CSLTR-HD} EM. Unexpectedly, zeroing \texttt{face\_all} (\texttt{A4}) reached 74.33\% EM (60.0\% \texttt{ISLVT}), likely because low-shot lighting/expression noise overfits single-take sentences.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{figures_v3/fig3_learning_curves_seeds_v3.png}
+\caption{(a) Three-seed validation convergence envelope (mean$\pm$std). (b) Impact of auditing \texttt{ISLVT} Excel labels and multi-seed variance.}
+\label{fig:seeds}
+\end{figure*}
+
+Across 3 seeds (Fig.~\ref{fig:seeds}), \texttt{test\_islvt} Word F1 rose from 37.47\% (Stage-2 legacy) to 53.32\% (3-seed mean 55.18$\pm$4.76\%; Seed-2026 reached 46.67\% EM). Naive uniform LoRA Model Soup~\cite{wortsman2022soups} collapsed to \textbf{26.20\% EM / 15.24 BLEU-4} (BN recalibrated: 29.41\% EM / 17.39 B4) due to bilinear gauge rotation $(\mathbf{B}_i\mathbf{G})(\mathbf{G}^{-1}\mathbf{A}_i)$ creating destructive cross-terms $\mathbf{B}_i\mathbf{A}_j$ ($i\ne j$), and was rejected automatically by the dev gate.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{figures_v3/fig4_session_taxonomy_v3.png}
+\caption{(a) Session-disjoint generalization (\texttt{sess\_20241003}, $n=176$ unseen: 96.02\% EM / 94.30 BLEU-4). (b) Automated error taxonomy ($n=187$).}
+\label{fig:session}
+\end{figure*}
+
+On \texttt{split\_session} (Fig.~\ref{fig:session}), holding out all 176 clips of \texttt{sess\_20241003} yields 96.02\% EM, 97.54\% F1, and 94.30 BLEU-4 (\texttt{test\_overall} $n=288$: 82.99\% EM, 78.01 B4). Only 9/187 (4.81\%) test outputs show zero word overlap; most errors are semantically coherent near-misses (tense/synonym substitutions).
+
+\section{Blind Audit, Live Deployment, and Profiling}
+Uploading all 143 exported unseen HD MP4s blindly as anonymized \texttt{blind\_clip.mp4} files yielded \textbf{137/143 (95.8\%) kept---all at 100.0\% EM} (71/71 \texttt{ISL-HD}, 63/68 \texttt{CSLTR-HD}, 3/4 \texttt{ISLVT}; median confidence 94.42\%, mean latency 5.55~s/clip; Fig.~\ref{fig:audit}).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{figures_v3/fig5_audit_gallery_v3.png}
+\caption{Blind raw-upload audit across 143 unseen HD test clips (137/143 kept at 100.0\% EM, median confidence 94.42\%).}
+\label{fig:audit}
+\end{figure*}
+
+Streaming 24 unseen HD clips live through \texttt{/ws/live} in default \texttt{continuous} mode (512~px JPEG $q=0.90$; Fig.~\ref{fig:live}) achieved \textbf{100.0\% pose lock}, 83.9--84.6\% hand lock, and \textbf{18.0--22.0~FPS} (44.6--55.9~ms steady-state). Stage-2 (48f) scored 22/24 (91.67\% EM, 21.6~FPS) while v3 (64f) scored 18/24 (75.00\% EM, 74.57 B4), revealing lossy JPEG re-encoding shift on 6 clips that all pass 100\% offline.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{figures_v3/fig6_live_ws_v3.png}
+\caption{Live continuous WebSocket evaluation (24 unseen HD clips, 512~px JPEG $q=0.90$, v3 checkpoint).}
+\label{fig:live}
+\end{figure*}
+
+On an RTX~3050 Laptop (4~GB VRAM; Fig.~\ref{fig:prof}), MediaPipe averages 40.0~ms (25.0~FPS eq.), CPU \texttt{rtmlib} takes 90.8~ms/frame, Uni-Sign v3 takes 907.4~ms (beam=1, 1,947~MB VRAM) / 987.0~ms (beam=4, 1,985~MB VRAM), MarianMT EN$\to$HI takes 20.4~ms/sent, and NLLB-200 EN$\to$KN takes 55.0~ms/sent. Automatic round-trip back-translation across 121 unique held-out sentences yielded EN$\to$HI$\to$EN 31.46 BLEU-4 / 73.84 ROUGE-L / 57.04 chrF and EN$\to$KN$\to$EN 32.97 BLEU-4 / 71.85 ROUGE-L / 60.54 chrF (pending native human evaluation).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{figures_v3/fig7_latency_vram_v3.png}
+\caption{Per-component inference latency and peak VRAM footprint on RTX~3050 Laptop GPU (4~GB).}
+\label{fig:prof}
+\end{figure*}
+
+\section{Limitations and Future Work}
+Key limitations include modest signer diversity on \texttt{biswajit002}/\texttt{ISLVT}, 6 overlapping phrases across corpora, low-shot \texttt{ISLVT} variance ($n=15$, $\sigma=11.55\%$), unexpected \texttt{A4\_No\_Face} gain suggesting adaptive face dropout, bilinear LoRA Soup failure motivating merged-delta averaging ($\sum_i \mathbf{B}_i\mathbf{A}_i$), JPEG re-encoding shift during live streaming, and lack of native speaker human evaluation for Hindi/Kannada outputs (for example, live spot testing mistranslated \textit{comb} in \textit{``He will comb his hair.''} in both off-the-shelf NMT models).
+
+\section{Conclusion}
+We built and tested a Pure-ISL continuous sentence translation system pairing Excel-checked \texttt{ISLVT} labels, dual-prompt multi-task gold gloss supervision, baselines, ablations, bootstrap tests, session-disjoint evaluation (96.02\% EM), honest negative findings (LoRA Model Soup collapse and live JPEG shift), a 137/143 blind-verified unseen HD gallery (100.0\% EM), and an 18--22~FPS multilingual FastAPI--WebSocket studio under 2~GB VRAM.
+
+\section*{Acknowledgment}
+The authors thank their guide, Prof.~Prashant~Narayankar, and the Department of Computer Science and Engineering, KLE Technological University, Hubballi, for guidance and support.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

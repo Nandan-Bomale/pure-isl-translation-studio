@@ -1,0 +1,163 @@
+{
+  "hardware": {
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "components": {
+    "mediapipe_384px_live": {
+      "mean_ms": 41.94,
+      "p95_ms": 48.21,
+      "fps_equiv": 23.8,
+      "device": "CPU (XNNPACK)"
+    },
+    "rtmlib_wholebody_512px": {
+      "mean_ms_per_frame": 100.01,
+      "p95_ms_per_frame": 111.8,
+      "fps_equiv": 10.0,
+      "device": "CPU (ONNXRuntime)"
+    },
+    "unisign_mt5_beam1_48f": {
+      "mean_ms": 904.8,
+      "p95_ms": 935.9,
+      "peak_vram_mb": 1947.4,
+      "checkpoint": "checkpoints/unisign_pure_isl_hd_best.pt"
+    },
+    "unisign_mt5_beam4_48f": {
+      "mean_ms": 959.8,
+      "p95_ms": 1005.3,
+      "peak_vram_mb": 1985.0,
+      "checkpoint": "checkpoints/unisign_pure_isl_hd_best.pt"
+    },
+    "marian_en_hi": {
+      "mean_ms_per_sent": 22.7,
+      "count": 121
+    },
+    "nllb200_en_kn": {
+      "mean_ms_per_sent": 55.5,
+      "count": 121
+    }
+  },
+  "indic_roundtrip": {
+    "hindi_en_hi_en": {
+      "count": 121,
+      "forward_model": "Helsinki-NLP/opus-mt-en-hi",
+      "backward_model": "Helsinki-NLP/opus-mt-hi-en",
+      "bleu_4": 31.31,
+      "chrf": 56.57,
+      "rouge_l": 73.86,
+      "note": "Automatic round-trip back-translation adequacy check; does not replace native speaker evaluation.",
+      "samples": [
+        {
+          "en": "Are you Free Today",
+          "hi": "क्या आप आज स्वतंत्र हैं",
+          "bt_en": "Are You Free Today"
+        },
+        {
+          "en": "Can you repeat that please",
+          "hi": "आप फिर से बता सकते हैं कि कृपया",
+          "bt_en": "You can tell again that please"
+        },
+        {
+          "en": "Congratulations",
+          "hi": "बधाई",
+          "bt_en": "Congratulations."
+        },
+        {
+          "en": "Help Me Please",
+          "hi": "मेरी मदद करो",
+          "bt_en": "Help me"
+        },
+        {
+          "en": "I am fine",
+          "hi": "मैं ठीक हूँ",
+          "bt_en": "I'm fine"
+        },
+        {
+          "en": "I love you",
+          "hi": "मैं तुमसे प्यार करता हूँ",
+          "bt_en": "I love you."
+        },
+        {
+          "en": "Please come, Welcome",
+          "hi": "कृपया आओ, स्वागत करें",
+          "bt_en": "Please come, welcome."
+        },
+        {
+          "en": "Talk slower please",
+          "hi": "धीमे से बात करें",
+          "bt_en": "Talk Slowly"
+        },
+        {
+          "en": "Thank You",
+          "hi": "धन्यवाद",
+          "bt_en": "Thank you"
+        },
+        {
+          "en": "What Happened",
+          "hi": "क्या हुआ",
+          "bt_en": "What happened"
+        }
+      ]
+    },
+    "kannada_en_kn_en": {
+      "count": 121,
+      "model": "facebook/nllb-200-distilled-600M",
+      "bleu_4": 33.31,
+      "chrf": 60.55,
+      "rouge_l": 71.68,
+      "note": "Automatic round-trip back-translation adequacy check; does not replace native speaker evaluation.",
+      "samples": [
+        {
+          "en": "Are you Free Today",
+          "kn": "ಇಂದು ನೀವು ಮುಕ್ತರಾಗಿದ್ದೀರಾ?",
+          "bt_en": "Do you feel free today?"
+        },
+        {
+          "en": "Can you repeat that please",
+          "kn": "ದಯವಿಟ್ಟು ಪುನರಾವರ್ತಿಸಿ",
+          "bt_en": "Please repeat"
+        },
+        {
+          "en": "Congratulations",
+          "kn": "ಅಭಿನಂದನೆಗಳು",
+          "bt_en": "Congratulations to you."
+        },
+        {
+          "en": "Help Me Please",
+          "kn": "ದಯವಿಟ್ಟು ನನಗೆ ಸಹಾಯ ಮಾಡಿ",
+          "bt_en": "Please help me."
+        },
+        {
+          "en": "I am fine",
+          "kn": "ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ",
+          "bt_en": "I'm all right."
+        },
+        {
+          "en": "I love you",
+          "kn": "ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ",
+          "bt_en": "I love you."
+        },
+        {
+          "en": "Please come, Welcome",
+          "kn": "ದಯವಿಟ್ಟು ಬನ್ನಿ, ಸ್ವಾಗತ",
+          "bt_en": "Please come, welcome."
+        },
+        {
+          "en": "Talk slower please",
+          "kn": "ದಯವಿಟ್ಟು ನಿಧಾನವಾಗಿ ಮಾತನಾಡಿ.",
+          "bt_en": "Please speak slowly."
+        },
+        {
+          "en": "Thank You",
+          "kn": "ಧನ್ಯವಾದಗಳು",
+          "bt_en": "Thank you."
+        },
+        {
+          "en": "What Happened",
+          "kn": "ಏನಾಯಿತು",
+          "bt_en": "What Happened?"
+        }
+      ]
+    }
+  }
+}

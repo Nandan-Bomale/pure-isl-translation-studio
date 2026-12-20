@@ -1,0 +1,407 @@
+{
+  "csltr_vids": {
+    "folders": 101,
+    "resolutions": {
+      "1920x1080": 492,
+      "240x320": 195
+    },
+    "vids_per_sent_dist": {
+      "1": 2,
+      "3": 1,
+      "6": 12,
+      "7": 79,
+      "8": 6,
+      "9": 1
+    },
+    "filename_patterns": {
+      "other": 172,
+      "paren_2": 150,
+      "paren_3": 90,
+      "paren_4": 85,
+      "paren_5": 69,
+      "paren_6": 23,
+      "paren_7": 21,
+      "paren_1": 20,
+      "paren_8": 10,
+      "under_6503": 1,
+      "under_6496": 1,
+      "under_6502": 1,
+      "under_6209": 1,
+      "under_6507": 1,
+      "under_6685": 1,
+      "under_6817": 1,
+      "under_6958": 1,
+      "under_6633": 1,
+      "under_6500": 1,
+      "under_6546": 1
+    },
+    "samples": [
+      {
+        "sent": "He is going into the room",
+        "file": "MVI_6503.MP4",
+        "res": "1920x1080",
+        "dur": 5.2
+      },
+      {
+        "sent": "He is going into the room",
+        "file": "he is going into the room (2).mp4",
+        "res": "240x320",
+        "dur": 4.0
+      },
+      {
+        "sent": "He is going into the room",
+        "file": "he is going into the room.mp4",
+        "res": "240x320",
+        "dur": 3.0
+      },
+      {
+        "sent": "He is going into the room",
+        "file": "room (2).MP4",
+        "res": "1920x1080",
+        "dur": 5.84
+      },
+      {
+        "sent": "He is going into the room",
+        "file": "room (3).MP4",
+        "res": "1920x1080",
+        "dur": 4.56
+      },
+      {
+        "sent": "He is going into the room",
+        "file": "room (4).MP4",
+        "res": "1920x1080",
+        "dur": 5.12
+      },
+      {
+        "sent": "He is going into the room",
+        "file": "room.MP4",
+        "res": "1920x1080",
+        "dur": 4.52
+      },
+      {
+        "sent": "No need to worry dont worry",
+        "file": "MVI_6496.MP4",
+        "res": "1920x1080",
+        "dur": 3.88
+      },
+      {
+        "sent": "This place is beautiful",
+        "file": "MVI_6502.MP4",
+        "res": "1920x1080",
+        "dur": 4.2
+      },
+      {
+        "sent": "This place is beautiful",
+        "file": "beautiful (2).MP4",
+        "res": "1920x1080",
+        "dur": 5.12
+      },
+      {
+        "sent": "This place is beautiful",
+        "file": "beautiful (3).MP4",
+        "res": "1920x1080",
+        "dur": 3.8
+      },
+      {
+        "sent": "This place is beautiful",
+        "file": "beautiful (4).MP4",
+        "res": "1920x1080",
+        "dur": 4.48
+      },
+      {
+        "sent": "This place is beautiful",
+        "file": "beautiful.MP4",
+        "res": "1920x1080",
+        "dur": 3.88
+      },
+      {
+        "sent": "This place is beautiful",
+        "file": "this place is beautiful (2).mp4",
+        "res": "240x320",
+        "dur": 2.0
+      },
+      {
+        "sent": "This place is beautiful",
+        "file": "this place is beautiful.mp4",
+        "res": "240x320",
+        "dur": 3.0
+      },
+      {
+        "sent": "are you free today",
+        "file": "are you free today (2).mp4",
+        "res": "240x320",
+        "dur": 1.0
+      },
+      {
+        "sent": "are you free today",
+        "file": "are you free today.mp4",
+        "res": "240x320",
+        "dur": 2.0
+      },
+      {
+        "sent": "are you free today",
+        "file": "free (2).MP4",
+        "res": "1920x1080",
+        "dur": 3.12
+      },
+      {
+        "sent": "are you free today",
+        "file": "free (3).MP4",
+        "res": "1920x1080",
+        "dur": 3.92
+      },
+      {
+        "sent": "are you free today",
+        "file": "free (4).MP4",
+        "res": "1920x1080",
+        "dur": 3.28
+      },
+      {
+        "sent": "are you free today",
+        "file": "free (5).MP4",
+        "res": "1920x1080",
+        "dur": 4.68
+      },
+      {
+        "sent": "are you free today",
+        "file": "free.MP4",
+        "res": "1920x1080",
+        "dur": 4.04
+      },
+      {
+        "sent": "are you hiding something",
+        "file": "MVI_6209.MP4",
+        "res": "1920x1080",
+        "dur": 3.8
+      },
+      {
+        "sent": "are you hiding something",
+        "file": "MVI_6507.MP4",
+        "res": "1920x1080",
+        "dur": 3.32
+      },
+      {
+        "sent": "are you hiding something",
+        "file": "MVI_6685.MP4",
+        "res": "1920x1080",
+        "dur": 3.48
+      },
+      {
+        "sent": "are you hiding something",
+        "file": "MVI_6817.MP4",
+        "res": "1920x1080",
+        "dur": 4.04
+      },
+      {
+        "sent": "are you hiding something",
+        "file": "MVI_6958.MP4",
+        "res": "1920x1080",
+        "dur": 4.24
+      },
+      {
+        "sent": "are you hiding something",
+        "file": "are you hiding something (2).mp4",
+        "res": "240x320",
+        "dur": 2.0
+      },
+      {
+        "sent": "are you hiding something",
+        "file": "are you hiding something.mp4",
+        "res": "240x320",
+        "dur": 2.0
+      },
+      {
+        "sent": "bring water for me",
+        "file": "bring water for me (1).MP4",
+        "res": "1920x1080",
+        "dur": 4.64
+      },
+      {
+        "sent": "bring water for me",
+        "file": "bring water for me (3).MP4",
+        "res": "1920x1080",
+        "dur": 3.64
+      },
+      {
+        "sent": "bring water for me",
+        "file": "bring water for me (4).MP4",
+        "res": "1920x1080",
+        "dur": 3.6
+      },
+      {
+        "sent": "bring water for me",
+        "file": "bring water for me (5).MP4",
+        "res": "1920x1080",
+        "dur": 3.92
+      },
+      {
+        "sent": "bring water for me",
+        "file": "bring water for me (6).mp4",
+        "res": "240x320",
+        "dur": 2.0
+      },
+      {
+        "sent": "bring water for me",
+        "file": "bring water for me (7).mp4",
+        "res": "240x320",
+        "dur": 2.0
+      }
+    ]
+  },
+  "meta_files": [
+    "/kaggle/input/datasets/drblack00/isl-csltr-indian-sign-language-dataset/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/corpus_csv_files/ISL Corpus sign glosses.csv",
+    "/kaggle/input/datasets/manojkumarcs28/indian-sign-language-video-and-text-dataset/Indian Sign Language Video and Text dataset for sentences (ISLVT)/marathi-English_ISLgloss1.xlsx",
+    "/kaggle/input/datasets/drblack00/isl-csltr-indian-sign-language-dataset/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/corpus_csv_files/ISL_CSLRT_Corpus details.xlsx",
+    "/kaggle/input/datasets/drblack00/isl-csltr-indian-sign-language-dataset/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/corpus_csv_files/ISL_CSLRT_Corpus_frame_details.xlsx",
+    "/kaggle/input/datasets/drblack00/isl-csltr-indian-sign-language-dataset/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/corpus_csv_files/ISL_CSLRT_Corpus_word_details.xlsx",
+    "/kaggle/input/datasets/drblack00/isl-csltr-indian-sign-language-dataset/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/ISL_CSLRT.txt"
+  ],
+  "csltr_csv_head_ISL Corpus sign glosses.csv": [
+    "Sentence,SIGN GLOSSES",
+    "are you free today,YOU FREE TODAY",
+    "are you hiding something,YOU HIDE SOMETHING",
+    "bring water for me,BRING WATER ME",
+    "can i help you,I HELP YOU",
+    "can you repeat that please,YOU REPEAT PLEASE",
+    "comb your hair,COMB YOU HAIR",
+    "congratulations,CONGRATULATIIONS",
+    "could you please talk slower,YOU PLEASE TALK SLOWER",
+    "do me a favour,DO ME FAVOUR",
+    "do not abuse him,DONOT ABUSE HIM",
+    "do not be stubborn,DONOT BE STUBBORN",
+    "do not hurt me ,DONOT HURT ME",
+    "do not make me angry,DO NOT MAKE ME ANGRY",
+    "do not take it to the heart,DO NOT TAKE IT HEART"
+  ],
+  "biswajit": {
+    "prefixes_top": {
+      "VID_202410": 370,
+      "20241004_1": 208,
+      "20241003_1": 176
+    },
+    "sample_res": {
+      "1080x1920": 15
+    },
+    "samples": [
+      {
+        "cls": "Are you Free Today",
+        "file": "20241003_1343100000-0176.mp4"
+      },
+      {
+        "cls": "Are you Free Today",
+        "file": "20241003_1348230000-0100.mp4"
+      },
+      {
+        "cls": "Can you repeat that please",
+        "file": "20241003_1348410000-0119.mp4"
+      },
+      {
+        "cls": "Can you repeat that please",
+        "file": "20241003_1415210000-0094.mp4"
+      },
+      {
+        "cls": "Congratulations",
+        "file": "20241003_1345070000-0086.mp4"
+      },
+      {
+        "cls": "Congratulations",
+        "file": "20241003_1351550000-0101.mp4"
+      },
+      {
+        "cls": "Help Me Please",
+        "file": "20241003_1342180000-0105.mp4"
+      },
+      {
+        "cls": "Help Me Please",
+        "file": "20241003_1347320000-0113.mp4"
+      },
+      {
+        "cls": "I am fine",
+        "file": "20241003_1344240000-0137.mp4"
+      },
+      {
+        "cls": "I am fine",
+        "file": "20241003_1349580000-0129.mp4"
+      },
+      {
+        "cls": "I love you",
+        "file": "20241003_1345530000-0096.mp4"
+      },
+      {
+        "cls": "I love you",
+        "file": "20241003_1353080000-0091.mp4"
+      },
+      {
+        "cls": "Please come,Welcome",
+        "file": "20241003_1344390000-0106.mp4"
+      },
+      {
+        "cls": "Please come,Welcome",
+        "file": "20241003_1350290000-0093.mp4"
+      },
+      {
+        "cls": "Talk slower please",
+        "file": "20241003_1345220000-0143.mp4"
+      },
+      {
+        "cls": "Talk slower please",
+        "file": "20241003_1352400000-0133.mp4"
+      },
+      {
+        "cls": "Thank You",
+        "file": "20241003_1343590000-0114.mp4"
+      },
+      {
+        "cls": "Thank You",
+        "file": "20241003_1416000000-0067.mp4"
+      },
+      {
+        "cls": "What Happened",
+        "file": "20241003_1343430000-0148.mp4"
+      },
+      {
+        "cls": "What Happened",
+        "file": "20241003_1349230000-0124.mp4"
+      }
+    ]
+  },
+  "islvt": {
+    "count": 152,
+    "samples": [
+      "1 hello you how 2.mp4",
+      "1 hello you how.mp4",
+      "10 granfather sick(2).mp4",
+      "10 granfather sick.mp4",
+      "11 grand mother market go(2).mp4",
+      "11 grand mother market go.mp4",
+      "12 grandmother market go will(2).mp4",
+      "12 grandmother market go will.mp4",
+      "13 before grand mother market go finish(2).mp4",
+      "13 before grand mother market go finish.mp4",
+      "14 baby cute(2).mp4",
+      "14 baby cute.mp4",
+      "15 both just seperate(2).mp4",
+      "15 both just seperate.mp4",
+      "16 they apply divorce(2).mp4",
+      "16 they apply divorce.mp4",
+      "17 we place see go which(2).mp4",
+      "17 we place see go which.mp4",
+      "18 i home reach very late(2).mp4",
+      "18 i home reach very late.mp4",
+      "19 this work my not(2).mp4",
+      "19 this work my not.mp4",
+      "2 Home welcome- Copy.mp4",
+      "2 Home welcome.mp4",
+      "20 this day i inform you(2).mp4"
+    ]
+  },
+  "csltr_frames_subfolders": {
+    "1": 96,
+    "2": 96,
+    "3": 96,
+    "5": 96,
+    "6": 96,
+    "7": 93,
+    "4": 90
+  }
+}

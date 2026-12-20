@@ -1,0 +1,22 @@
+{
+  "id": "cloudxvi/isl-journal-v3-soup-session",
+  "title": "ISL Journal v3 Soup Session",
+  "code_file": "run_v3_seeds_soup.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "biswajit002/isl-video-sentences-dataset-for-recognition",
+    "drblack00/isl-csltr-indian-sign-language-dataset",
+    "manojkumarcs28/indian-sign-language-video-and-text-dataset"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "cloudxvi/isl-extract-coco133-cache",
+    "cloudxvi/isl-journal-v3-baselines-ablations"
+  ],
+  "model_sources": []
+}

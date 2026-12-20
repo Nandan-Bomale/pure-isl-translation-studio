@@ -113,17 +113,19 @@ class StudioEngine:
         Path("data/outputs").mkdir(parents=True, exist_ok=True)
 
     def _init_unisign(self):
+        v3_ckpt = "checkpoints/unisign_pure_isl_v3_soup.pt"
         hd_ckpt = "checkpoints/unisign_pure_isl_hd_best.pt"
         coco_ckpt = "checkpoints/unisign_coco133_isl_best.pt"
         pure_ckpt = "checkpoints/unisign_pure_isl_best.pt"
         base_ckpt = "checkpoints/unisign/openasl_pose_only_slt.pth"
         lora_ckpt = "checkpoints/unisign_isl_lora_best.pt"
-        self._isl_max_frames = 44
-        for cand_ckpt, max_f in ((hd_ckpt, 48), (coco_ckpt, 44)):
+        self._isl_max_frames = 64
+        for cand_ckpt, max_f in ((v3_ckpt, 64), (hd_ckpt, 48), (coco_ckpt, 44)):
             if os.path.exists(cand_ckpt) and os.path.exists(base_ckpt):
                 try:
                     ck_meta = torch.load(cand_ckpt, map_location="cpu", weights_only=False).get("meta", {})
-                    print(f"[Studio] Loading Pure-ISL Uni-Sign COCO-133 ({cand_ckpt})...")
+                    eff_max_f = int(ck_meta.get("max_frames", max_f))
+                    print(f"[Studio] Loading Pure-ISL Uni-Sign COCO-133 ({cand_ckpt}, max_frames={eff_max_f})...")
                     m = UniSignLoRAModel(
                         pretrained_ckpt=base_ckpt,
                         use_lora=True,
@@ -138,10 +140,10 @@ class StudioEngine:
                     self._isl_pose_state = m.get_pose_state()
                     self._active_unisign_mode = "isl"
                     self._isl_uses_coco133 = True
-                    self._isl_max_frames = max_f
+                    self._isl_max_frames = eff_max_f
                     m.to(self.device).eval()
                     self.unisign_model = m
-                    print(f"[Studio] Pure-ISL Uni-Sign Ready! (prompt={m.prompt_text!r}, max_frames={max_f}, meta={meta})")
+                    print(f"[Studio] Pure-ISL Uni-Sign Ready! (prompt={m.prompt_text!r}, max_frames={eff_max_f}, meta={meta})")
                     return
                 except Exception as e:
                     print(f"[Warn] {cand_ckpt} load error, checking fallback: {e}")
@@ -425,10 +427,17 @@ class StudioEngine:
         if self.unisign_model is None or len(rgb_frames) < 6:
             return "", 0.0, [], "short"
         if max_sample_frames is None:
-            max_sample_frames = int(getattr(self, "_isl_max_frames", 44))
+            max_sample_frames = int(getattr(self, "_isl_max_frames", 64))
         n_buf = len(rgb_frames)
         n_take = min(n_buf, 18 if preview_only else max_sample_frames)
-        indices = np.linspace(0, n_buf - 1, n_take).astype(int)
+        # Match exact training temporal stride rule s(N_f) = 1 if <=56 else 2 if <=130 else 3
+        stride = 1 if n_buf <= 56 else (2 if n_buf <= 130 else 3)
+        strided_idx = list(range(0, n_buf, stride))
+        if len(strided_idx) > n_take:
+            sel = np.linspace(0, len(strided_idx) - 1, n_take).astype(int)
+            indices = [strided_idx[int(i)] for i in sel]
+        else:
+            indices = strided_idx
         wb = self._get_rtmlib_wholebody()
         kps: List[np.ndarray] = []
         scs: List[np.ndarray] = []
@@ -1068,7 +1077,7 @@ class StudioEngine:
                 "kn_text": "",
                 "top3_str": "",
                 "confidence": 0.0,
-                "model_mode": "Uni-Sign COCO-133" if sign_mode == "isl" else "Uni-Sign OpenASL Base",
+                "model_mode": "Uni-Sign MT-LoRA (COCO-133)" if sign_mode == "isl" else "Uni-Sign OpenASL Base",
                 "latency_s": round(time.time() - t0, 2),
                 "fps": 0.0,
                 "tracked_url": self._render_h264_overlay(video_path, norm_fps, is_dual=False),
@@ -1107,7 +1116,7 @@ class StudioEngine:
                         turn_texts.append(s_fmt)
                 span_traces.append(f"{sent} ({conf*100:.0f}%)")
 
-        tag = "Uni-Sign COCO-133 ISL" if sign_mode == "isl" else "Uni-Sign OpenASL Base"
+        tag = "Uni-Sign MT-LoRA (COCO-133)" if sign_mode == "isl" else "Uni-Sign OpenASL Base"
         if turn_texts:
             final_en = " ".join(turn_texts)
             avg_conf = float(np.mean(accepted_confs))
@@ -1537,16 +1546,22 @@ def create_app(engine: StudioEngine) -> FastAPI:
             classes = sorted(list(set(classes + engine.sentence_classes)))
         if engine.unisign_model is not None:
             mode_str = "UniSign_COCO133_LoRA_ISL" if engine._isl_uses_coco133 else "UniSign_LoRA_ISL"
+            model_display_name = "Uni-Sign (ST-GCN + mT5-Base) MT-LoRA" if engine._isl_uses_coco133 else "Uni-Sign (ST-GCN + mT5-Base) LoRA"
             seq_summary = (
-                "Uni-Sign (ICLR 2025, COCO-133 ST-GCN + mT5-base) LoRA fine-tuned on Pure-ISL HD datasets (ISL-HD Sentences, ISL-CSLTR HD, ISLVT)."
-                if os.path.exists("report/pure_isl_hd_eval.json")
+                "Uni-Sign (ICLR 2025, COCO-133 ST-GCN + mT5-Base) Journal v3: dev-selected single_seed_42 Multi-Task Sign2Gloss+Sign2Text LoRA on Pure-ISL HD corpora (ISL-HD Sentences, ISL-CSLTR HD, Excel-audited ISLVT). Model Soup collapsed and was rejected by the dev gate."
+                if os.path.exists("report/journal_v3_results.json")
                 else (
-                    "Uni-Sign (ICLR 2025, COCO-133 ST-GCN + mT5-base) LoRA fine-tuned across ISL-CSLTR, ISLVT, and iSign."
-                    if engine._isl_uses_coco133
-                    else "Uni-Sign (ICLR 2025, ST-GCN + mT5-base) LoRA fine-tuned on curated ISL corpus."
+                    "Uni-Sign (ICLR 2025, COCO-133 ST-GCN + mT5-Base) LoRA fine-tuned on Pure-ISL HD datasets (ISL-HD Sentences, ISL-CSLTR HD, ISLVT)."
+                    if os.path.exists("report/pure_isl_hd_eval.json")
+                    else (
+                        "Uni-Sign (ICLR 2025, COCO-133 ST-GCN + mT5-Base) LoRA fine-tuned across ISL-CSLTR, ISLVT, and iSign."
+                        if engine._isl_uses_coco133
+                        else "Uni-Sign (ICLR 2025, ST-GCN + mT5-Base) LoRA fine-tuned on curated ISL corpus."
+                    )
                 )
             )
             for cand_rep in (
+                "report/journal_v3_results.json",
                 "report/pure_isl_hd_eval.json",
                 "report/unisign_coco133_isl_eval.json",
                 "report/unisign_isign_local_eval.json",
@@ -1569,11 +1584,13 @@ def create_app(engine: StudioEngine) -> FastAPI:
                     break
         else:
             mode_str = "SlidingWindowSpotter_FlanT5_Seq2Seq"
+            model_display_name = "Sliding-Window Spotter + Flan-T5"
 
         samples = _collect_benchmarks()
 
         return JSONResponse({
             "mode": mode_str,
+            "model_display_name": model_display_name,
             "coco133_active": bool(engine._isl_uses_coco133),
             "asl_available": False,
             "eval_source": eval_source,
@@ -1596,9 +1613,15 @@ def create_app(engine: StudioEngine) -> FastAPI:
         tmp_path = None
         orig_filename = None
         try:
-            if sample_path and os.path.exists(sample_path):
-                target = sample_path
-                orig_filename = Path(sample_path).name
+            if sample_path:
+                data_root = Path("data").resolve()
+                req_path = Path(sample_path).resolve()
+                if data_root not in req_path.parents or not req_path.is_file():
+                    return JSONResponse({"error": "Invalid sample path"}, status_code=403)
+                if req_path.suffix.lower() not in {".mp4", ".mov", ".avi", ".webm"}:
+                    return JSONResponse({"error": "Unsupported media extension"}, status_code=400)
+                target = str(req_path)
+                orig_filename = req_path.name
             elif file is not None:
                 orig_filename = file.filename
                 suffix = Path(file.filename or "clip.mp4").suffix or ".mp4"
@@ -1643,13 +1666,13 @@ def create_app(engine: StudioEngine) -> FastAPI:
     @app.websocket("/ws/live")
     async def ws_live(websocket: WebSocket):
         await websocket.accept()
-        coords_buf = collections.deque(maxlen=180)
-        vis_buf = collections.deque(maxlen=180)
-        ts_buf = collections.deque(maxlen=180)
-        vel_buf = collections.deque(maxlen=180)
-        rgb_buf = collections.deque(maxlen=130)
-        # Pure-ISL modes: "fast_signs" (INCLUDE-44 BiGRU+Transformer, 25+ FPS) or "continuous" (Uni-Sign COCO-133 background worker)
-        live_sign_mode = "fast_signs"
+        coords_buf = collections.deque(maxlen=320)
+        vis_buf = collections.deque(maxlen=320)
+        ts_buf = collections.deque(maxlen=320)
+        vel_buf = collections.deque(maxlen=320)
+        rgb_buf = collections.deque(maxlen=320)
+        # Pure-ISL continuous sentence translation is default when Uni-Sign is loaded; fast_signs remains optional.
+        live_sign_mode = "continuous" if engine.unisign_model is not None else "fast_signs"
 
         gloss_timeline: List[str] = []
         transcript: List[Dict[str, str]] = []
@@ -1935,10 +1958,11 @@ def create_app(engine: StudioEngine) -> FastAPI:
                 vis_buf.append([lh_vis, rh_vis])
                 ts_buf.append(t_start)
                 frame_counter += 1
-                if live_sign_mode == "continuous" and (frame_counter % 2 == 0):
+                if live_sign_mode == "continuous":
+                    # Preserve every frame (1:1 with coords_buf) at <=512px to match training stride & resolution exactly
                     fh_r, fw_r = rgb.shape[:2]
-                    if max(fh_r, fw_r) > 480:
-                        sc_live = 480.0 / float(max(fh_r, fw_r))
+                    if max(fh_r, fw_r) > 512:
+                        sc_live = 512.0 / float(max(fh_r, fw_r))
                         rgb_buf.append(cv2.resize(rgb, (max(2, int(round(fw_r * sc_live))), max(2, int(round(fh_r * sc_live))))))
                     else:
                         rgb_buf.append(rgb)
@@ -1954,12 +1978,13 @@ def create_app(engine: StudioEngine) -> FastAPI:
                 hands_count = int((lhm is not None) + (rhm is not None))
                 no_hands_count = 0 if hands_count > 0 else (no_hands_count + 1)
 
-                motion_thresh = 0.20 if active_burst else 0.36
+                motion_thresh = 0.20 if active_burst else 0.30
                 if hands_count > 0 and ema_energy > motion_thresh:
                     if not active_burst:
-                        while len(coords_buf) > 16 and (t_start - ts_buf[0]) > 0.65:
+                        pre_roll = 1.80 if live_sign_mode == "continuous" else 0.65
+                        while len(coords_buf) > 16 and (t_start - ts_buf[0]) > pre_roll:
                             coords_buf.popleft(); vis_buf.popleft(); ts_buf.popleft(); vel_buf.popleft()
-                            if live_sign_mode == "continuous" and len(rgb_buf) > max(1, len(coords_buf) // 2):
+                            if live_sign_mode == "continuous" and rgb_buf:
                                 rgb_buf.popleft()
                     active_burst = True
                     last_motion_ts = t_start
@@ -1986,12 +2011,12 @@ def create_app(engine: StudioEngine) -> FastAPI:
                                 last_live_label = "Hold Steady / Ready"
                             else:
                                 last_live_label = "Listening..."
-                        # Continuous ISL sentences run 2.5-8.5s with brief pauses between signs; avoid cutting mid-sentence.
+                        # Continuous ISL sentences (incl. ISLVT) run 2.5-11s with brief between-sign hand drops; avoid premature mid-sentence cuts.
                         sentence_done = (
-                            (dur >= 1.80 and no_hands_count >= 12)
-                            or (dur >= 2.20 and not hand_elevated and idle_dur >= 0.95)
-                            or (dur >= 2.60 and hand_elevated and idle_dur >= 1.65)
-                            or (dur >= 8.50)
+                            (dur >= 2.20 and no_hands_count >= 22)
+                            or (dur >= 2.80 and not hand_elevated and idle_dur >= 1.45)
+                            or (dur >= 3.20 and hand_elevated and idle_dur >= 2.00)
+                            or (dur >= 13.00)
                         )
                         if sentence_done:
                             _launch_bg_continuous(do_commit=auto_commit)

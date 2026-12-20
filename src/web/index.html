@@ -241,17 +241,6 @@
     .kpi-label { font-size: 11px; color: var(--muted); font-weight: 500; margin-bottom: 3px; }
     .kpi-val { font-size: 15px; font-weight: 600; color: var(--ink); }
 
-    .kpi-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
-    @media (max-width: 900px) { .kpi-4 { grid-template-columns: repeat(2, 1fr); } }
-    .eval-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 16px; align-items: start; }
-    @media (max-width: 1020px) { .eval-grid { grid-template-columns: 1fr; } }
-
-    table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
-    th { text-align: left; padding: 9px 10px; color: var(--muted); font-weight: 600; border-bottom: 1px solid var(--border); background: var(--surface-alt); font-size: 11.5px; }
-    td { padding: 9px 10px; border-bottom: 1px solid var(--border); color: var(--ink); }
-    tr:last-child td { border-bottom: none; }
-
-    .vocab-pill { display: inline-block; padding: 4px 10px; margin: 3px; border-radius: 999px; font-size: 12px; font-weight: 500; background: var(--surface-alt); border: 1px solid var(--border); color: var(--ink); }
     .search-input { width: 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-alt); color: var(--ink); font-size: 13px; margin-bottom: 10px; outline: none; }
     .search-input:focus { border-color: var(--indigo); background: #FFFFFF; }
     select.clean-select { padding: 7px 11px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-alt); color: var(--ink); font-size: 12.5px; font-weight: 500; cursor: pointer; }
@@ -268,7 +257,6 @@
     <nav class="seg-tabs" aria-label="Studio workspace views">
       <button class="seg-btn active" id="nav-live" onclick="switchTab('live', this)">Live Camera</button>
       <button class="seg-btn" id="nav-video" onclick="switchTab('video', this)">Continuous Video Lab</button>
-      <button class="seg-btn" id="nav-metrics" onclick="switchTab('metrics', this)">Evaluation &amp; Vocabulary</button>
     </nav>
 
     <div class="status-group">
@@ -276,7 +264,7 @@
         <span class="dot" id="modelStatusDot"></span>
         <span id="modelBadge">Loading model...</span>
       </div>
-      <div class="status-pill mono" id="accBadge">Benchmarking...</div>
+      <div class="status-pill mono" id="accBadge">Loading metrics...</div>
     </div>
   </header>
 
@@ -287,9 +275,6 @@
       </button>
       <button class="rail-btn" id="rail-video" title="Continuous Video Lab" onclick="switchTab('video', document.getElementById('nav-video'))">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="m10 8 6 4-6 4Z"/></svg>
-      </button>
-      <button class="rail-btn" id="rail-metrics" title="Evaluation & Vocabulary" onclick="switchTab('metrics', document.getElementById('nav-metrics'))">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
       </button>
       <div class="rail-spacer"></div>
       <div class="rail-kbd mono" title="Keyboard shortcuts">SPACE<br/>Commit<br/><br/>C<br/>Clear</div>
@@ -317,7 +302,7 @@
                   <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
                 </div>
                 <div style="color:#E5E7EB;font-weight:600;font-size:14px;">Real-Time Skeleton HUD Ready</div>
-                <div style="font-size:12.5px;max-width:340px;">Start webcam to run smooth 25+ FPS Pure-ISL skeleton tracking with real-time English, Hindi &amp; Kannada output.</div>
+                <div style="font-size:12.5px;max-width:340px;">Start webcam to run real-time Pure-ISL skeleton tracking with English, Hindi &amp; Kannada output.</div>
                 <button class="btn btn-primary" onclick="startCamera()">Start Live Camera</button>
               </div>
 
@@ -325,7 +310,7 @@
             </div>
 
             <div class="gloss-bar" id="glossStrip">
-              <span style="color:var(--muted);font-size:12.5px;">Perform signs clearly (0.7&ndash;2.5s). Live detected glosses &amp; confirmed phrases appear here...</span>
+              <span style="color:var(--muted);font-size:12.5px;">Perform continuous ISL signs clearly (2&ndash;11s). Live detected cues &amp; confirmed sentences appear here...</span>
             </div>
 
             <div class="control-strip">
@@ -339,8 +324,8 @@
               </div>
               <div class="control-group">
                 <select id="liveSignMode" class="clean-select" onchange="changeLiveMode(this.value)">
-                  <option value="fast_signs">Fast ISL Signs (INCLUDE-44, 25+ FPS)</option>
-                  <option value="continuous">Continuous ISL Sentence (Uni-Sign)</option>
+                  <option value="continuous" selected>Continuous ISL (Uni-Sign MT-LoRA)</option>
+                  <option value="fast_signs">Fast ISL Signs (INCLUDE-44)</option>
                 </select>
                 <label class="toggle-pill"><input type="checkbox" id="chkPreMirror" checked />Mirror</label>
                 <label class="toggle-pill"><input type="checkbox" id="chkAutoCommit" checked />Auto-Commit</label>
@@ -428,7 +413,7 @@
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
             </div>
             <div style="color:#E5E7EB;font-weight:600;font-size:14px;">Continuous Video Translation &amp; Skeleton Verification</div>
-            <div style="font-size:12.5px;max-width:390px;">Select any verified continuous ISL benchmark below or drop an MP4/MOV video to inspect tracked skeletal overlay and Gold vs Model accuracy.</div>
+            <div style="font-size:12.5px;max-width:390px;">Select an unseen ISL clip below or drop an MP4/MOV video to inspect the tracked skeletal overlay and translation.</div>
           </div>
           <div class="stage-progress"><div class="stage-progress-fill" id="vidProgressBar"></div></div>
         </div>
@@ -440,7 +425,7 @@
             </div>
             <div style="min-width:0;">
               <div style="font-size:13px;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" id="dropFileName">Drop ISL video clip (.mp4, .mov) or click to browse</div>
-              <div style="font-size:11.5px;color:var(--muted);" id="videoStatusMsg">Pure-ISL COCO-133 LoRA continuous sentence translation</div>
+              <div style="font-size:11.5px;color:var(--muted);" id="videoStatusMsg">Uni-Sign (ST-GCN + mT5-Base) Multi-Task LoRA &middot; Pure ISL</div>
             </div>
             <input type="file" id="videoFileInput" accept="video/*" style="display:none;" onchange="onFilePicked(this)" />
           </div>
@@ -453,7 +438,7 @@
 
         <div class="card">
           <div class="card-head" style="margin-bottom:8px;">
-            <span class="card-label">Verified Continuous Test Dataset (<span id="clipGalleryCount">0</span> Clips &middot; Click to Run Blind Inference)</span>
+            <span class="card-label">Unseen Dataset</span>
             <input type="text" id="clipSearchInput" placeholder="Search label or filename..." oninput="renderClipGallery()" class="search-input" style="width:210px;margin-bottom:0;padding:5px 10px;font-size:12px;" />
           </div>
           <div class="filter-pills" id="datasetFilterPills"></div>
@@ -473,7 +458,7 @@
               <span>GOLD REFERENCE</span>
               <span id="vidDatasetTag" class="mono">--</span>
             </div>
-            <div class="box-sentence" id="vidGoldOut" style="font-weight:500;color:var(--ink);">Select a verified benchmark clip to view ground truth.</div>
+            <div class="box-sentence" id="vidGoldOut" style="font-weight:500;color:var(--ink);">Select an unseen clip to view reference transcript.</div>
             <div id="vidGlossHint" style="font-size:11.5px;color:var(--muted);margin-top:4px;display:none;"></div>
           </div>
 
@@ -535,81 +520,6 @@
       </div>
     </div>
   </section>
-
-  <section id="tab-metrics" class="tab-panel">
-    <div class="kpi-4">
-      <div class="kpi-tile">
-        <div class="kpi-label">Active Engine</div>
-        <div class="kpi-val" id="kpiEngine" style="font-size:14px;">--</div>
-      </div>
-      <div class="kpi-tile">
-        <div class="kpi-label">Spotter Test Top-1</div>
-        <div class="kpi-val mono" id="kpiSpotterAcc">94.16%</div>
-      </div>
-      <div class="kpi-tile">
-        <div class="kpi-label">Active Concept Vocab</div>
-        <div class="kpi-val mono" id="vocabCount">--</div>
-      </div>
-      <div class="kpi-tile">
-        <div class="kpi-label">Verified Benchmark Clips</div>
-        <div class="kpi-val mono" id="kpiBenchCount">--</div>
-      </div>
-    </div>
-
-    <div class="eval-grid">
-      <div class="col-stack">
-        <div class="card">
-          <div class="card-head">
-            <span class="card-label">Held-Out Continuous Translation Evaluation (Zero Leakage)</span>
-            <span class="badge indigo mono" id="evalSourceBadge">--</span>
-          </div>
-          <table id="metricsTable">
-            <thead>
-              <tr>
-                <th>Split</th>
-                <th>Clips</th>
-                <th>Exact %</th>
-                <th>BLEU-1</th>
-                <th>BLEU-4</th>
-                <th>ROUGE-L</th>
-                <th>chrF</th>
-              </tr>
-            </thead>
-            <tbody></tbody>
-          </table>
-          <div id="seqMetricsBox" style="margin-top:12px;padding:10px 12px;border-radius:8px;background:var(--surface-alt);border:1px solid var(--border);font-size:12.5px;color:var(--muted);">Loading evaluation details...</div>
-        </div>
-
-        <div class="card">
-          <div class="card-head">
-            <span class="card-label">Multi-Stream Spotter Benchmarks (INCLUDE-50 Isolated + Transition)</span>
-          </div>
-          <table id="spotterTable">
-            <thead>
-              <tr>
-                <th>Model Architecture</th>
-                <th>Top-1 Acc</th>
-                <th>Top-3 Acc</th>
-                <th>Precision</th>
-                <th>Recall</th>
-                <th>Macro-F1</th>
-              </tr>
-            </thead>
-            <tbody></tbody>
-          </table>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-head">
-          <span class="card-label">Active Gloss &amp; Sign Concept Dictionary</span>
-          <span class="badge" id="vocabFilteredCount">0 shown</span>
-        </div>
-        <input type="text" id="vocabFilterInput" class="search-input" placeholder="Filter signs (e.g. hospital, tomorrow, thank you)..." oninput="filterVocabPills(this.value)" />
-        <div id="vocabContainer" style="max-height:460px;overflow-y:auto;"></div>
-      </div>
-    </div>
-  </section>
 </main>
 </div>
 
@@ -622,8 +532,7 @@ let stream = null, ws = null, captureCanvas = document.createElement('canvas'), 
 let inFlight = false, inFlightTs = 0, animId = null, latestHud = null, cameraPaused = false;
 let smoothHud = { plm: null, lhm: null, rhm: null, flm: null };
 let fpsTimes = [];
-let allSamples = [], activeDatasetFilter = 'All', selectedSamplePath = '', lastVidPredictionText = '';
-let allVocabClasses = [];
+let allSamples = [], selectedSamplePath = '', lastVidPredictionText = '';
 
 function escapeHtml(str) {
   return String(str || '')
@@ -642,7 +551,7 @@ function switchTab(name, btn) {
   if (btn) btn.classList.add('active');
   const railBtn = document.getElementById('rail-' + name);
   if (railBtn) railBtn.classList.add('active');
-  const titles = { live: 'Live Camera', video: 'Continuous Video Lab', metrics: 'Evaluation & Vocabulary' };
+  const titles = { live: 'Live Camera', video: 'Continuous Video Lab' };
   document.getElementById('topSubTitle').innerText = titles[name] || 'Studio';
 }
 
@@ -767,7 +676,7 @@ function loopFrame() {
   if (!cameraPaused && ws && ws.readyState === WebSocket.OPEN && !inFlight) {
     inFlight = true;
     inFlightTs = nowMs;
-    const w = 448, h = Math.max(2, Math.round(448 * video.videoHeight / video.videoWidth));
+    const w = 512, h = Math.max(2, Math.round(512 * video.videoHeight / video.videoWidth));
     if (captureCanvas.width !== w || captureCanvas.height !== h) {
       captureCanvas.width = w; captureCanvas.height = h;
     }
@@ -784,7 +693,7 @@ function loopFrame() {
           ws.send(out.buffer);
         }).catch(() => { inFlight = false; });
       } else { inFlight = false; }
-    }, 'image/jpeg', 0.86);
+    }, 'image/jpeg', 0.90);
   }
   animId = requestAnimationFrame(loopFrame);
 }
@@ -894,7 +803,7 @@ function applyLiveUpdate(d) {
   } else if (d.active_burst) {
     gs.innerHTML = `<span class="gloss-chip pending">Recording signing burst...</span>`;
   } else {
-    gs.innerHTML = `<span style="color:var(--muted);font-size:12.5px;">Perform signs clearly (0.7-2.5s). Live detected glosses and confirmed phrases appear here...</span>`;
+    gs.innerHTML = `<span style="color:var(--muted);font-size:12.5px;">Perform continuous ISL signs clearly (2&ndash;11s). Live detected cues &amp; confirmed sentences appear here...</span>`;
   }
 
   const enBox = document.getElementById('liveEnBox');
@@ -946,7 +855,7 @@ document.addEventListener('keydown', (e) => {
 function onFilePicked(inp) {
   if (inp.files && inp.files[0]) {
     document.getElementById('dropFileName').innerText = inp.files[0].name;
-    document.getElementById('videoStatusMsg').innerText = 'Ready to run blind neural translation - click Translate Clip';
+    document.getElementById('videoStatusMsg').innerText = 'Ready to translate - click Translate Clip';
     selectedSamplePath = '';
     renderClipGallery();
   }
@@ -963,41 +872,26 @@ dz.addEventListener('drop', (e) => {
   }
 });
 
-function setDatasetFilter(ds) {
-  activeDatasetFilter = ds;
-  renderDatasetFilterPills();
-  renderClipGallery();
-}
-
 function renderDatasetFilterPills() {
-  const counts = { All: allSamples.length };
-  allSamples.forEach(s => { const k = s.dataset || 'Other'; counts[k] = (counts[k] || 0) + 1; });
-  const keys = Object.keys(counts);
-  document.getElementById('datasetFilterPills').innerHTML = keys.map(k =>
-    `<button class="filter-pill${activeDatasetFilter === k ? ' active' : ''}" onclick="setDatasetFilter('${escapeHtml(k).replace(/'/g, "\\'")}')">${escapeHtml(k)} (${counts[k]})</button>`
-  ).join('');
+  document.getElementById('datasetFilterPills').innerHTML =
+    `<button class="filter-pill active" type="button">All (${allSamples.length})</button>`;
 }
 
 function renderClipGallery() {
   const q = (document.getElementById('clipSearchInput').value || '').trim().toLowerCase();
   const list = allSamples.filter(s => {
-    const dsOk = activeDatasetFilter === 'All' || (s.dataset || 'Other') === activeDatasetFilter;
-    if (!dsOk) return false;
     if (!q) return true;
     return (s.label || '').toLowerCase().includes(q)
       || (s.name || '').toLowerCase().includes(q)
-      || (s.gold_text || '').toLowerCase().includes(q)
-      || (s.dataset || '').toLowerCase().includes(q);
+      || (s.gold_text || '').toLowerCase().includes(q);
   });
-  document.getElementById('clipGalleryCount').innerText = list.length;
   document.getElementById('sampleClipsGrid').innerHTML = list.map(s => {
     const sel = selectedSamplePath === s.path ? ' selected' : '';
     const spEsc = s.path.replace(/\\/g, '/').replace(/'/g, "\\'");
     const modeEsc = (s.sign_mode || 'isl').replace(/'/g, "\\'");
-    const goldMark = s.gold_text ? '<span style="color:var(--green);">Gold Label</span>' : '<span>Demo</span>';
     return `<button class="clip-btn${sel}" onclick="runClipPath('${spEsc}', '${modeEsc}')">
       <div class="clip-btn-title">${escapeHtml(s.label)}</div>
-      <div class="clip-btn-sub"><span>${escapeHtml(s.dataset || 'Clip')}</span>${goldMark}</div>
+      <div class="clip-btn-sub"><span>Unseen Data</span><span style="color:var(--green);">ISL</span></div>
     </button>`;
   }).join('');
 }
@@ -1028,11 +922,11 @@ async function runClipPath(path, signMode) {
   v.src = '/api/sample_video?path=' + encodeURIComponent(path);
   v.style.display = 'block';
   document.getElementById('vidPlaceholder').style.display = 'none';
-  document.getElementById('vidStageTitle').innerText = clipMeta ? `${clipMeta.dataset} - ${clipMeta.name}` : path.split('/').pop();
+  document.getElementById('vidStageTitle').innerText = clipMeta ? `Unseen Dataset - ${clipMeta.name}` : path.split('/').pop();
 
   if (clipMeta) {
     document.getElementById('vidGoldOut').innerText = clipMeta.gold_text || 'No reference transcript provided.';
-    document.getElementById('vidDatasetTag').innerText = clipMeta.dataset || '--';
+    document.getElementById('vidDatasetTag').innerText = 'Unseen Dataset';
     const gh = document.getElementById('vidGlossHint');
     if (clipMeta.gloss) { gh.innerText = `Gloss sequence: ${clipMeta.gloss}`; gh.style.display = 'block'; }
     else { gh.style.display = 'none'; }
@@ -1057,7 +951,7 @@ async function uploadAndTranslate() {
     await runClipPath(selectedSamplePath, document.getElementById('signModeSelect').value);
     return;
   }
-  alert('Drop/select a video file or click one of the benchmark clips below.');
+  alert('Drop/select a video file or click one of the unseen clips below.');
 }
 
 async function callTranslateApi(formData, name) {
@@ -1094,7 +988,7 @@ async function callTranslateApi(formData, name) {
 
     if (d.gold_text) {
       document.getElementById('vidGoldOut').innerText = d.gold_text;
-      document.getElementById('vidDatasetTag').innerText = d.benchmark_dataset || '--';
+      document.getElementById('vidDatasetTag').innerText = 'Unseen Dataset';
       document.getElementById('vidSeqOut').innerHTML = renderTokenHighlightedPrediction(lastVidPredictionText, d.gold_text);
       const mb = document.getElementById('vidMatchBadge');
       if (d.exact_match) {
@@ -1111,7 +1005,7 @@ async function callTranslateApi(formData, name) {
         mb.className = 'badge amber';
       }
     } else {
-      document.getElementById('vidGoldOut').innerText = 'No ground-truth reference attached (custom upload / unlabelled demo).';
+      document.getElementById('vidGoldOut').innerText = 'No ground-truth reference attached (custom upload).';
       document.getElementById('vidDatasetTag').innerText = 'Inference Only';
       document.getElementById('vidSeqOut').innerText = lastVidPredictionText || '--';
       const mb = document.getElementById('vidMatchBadge');
@@ -1131,54 +1025,29 @@ async function callTranslateApi(formData, name) {
   }
 }
 
-function filterVocabPills(q) {
-  const s = (q || '').trim().toLowerCase();
-  const list = s ? allVocabClasses.filter(c => c.toLowerCase().includes(s)) : allVocabClasses.slice(0, 180);
-  document.getElementById('vocabContainer').innerHTML = list.map(c => `<span class="vocab-pill">${escapeHtml(c)}</span>`).join('');
-  document.getElementById('vocabFilteredCount').innerText = `${list.length} / ${allVocabClasses.length}`;
-}
-
 async function loadStats() {
   try {
     const r = await fetch('/api/stats');
     const d = await r.json();
-    allVocabClasses = d.classes || [];
     allSamples = d.samples || [];
 
-    const engineLabel = d.coco133_active ? 'Uni-Sign COCO-133 LoRA' : (d.mode || 'Studio Engine');
-    document.getElementById('modelBadge').innerText = `${engineLabel} (${allSamples.length} Clips)`;
-    document.getElementById('kpiEngine').innerText = engineLabel;
-    document.getElementById('kpiSpotterAcc').innerText = `${d.ensemble_top1}%`;
-    document.getElementById('vocabCount').innerText = d.num_classes;
-    document.getElementById('kpiBenchCount').innerText = allSamples.length;
-    document.getElementById('evalSourceBadge').innerText = d.eval_source || 'report';
-    document.getElementById('seqMetricsBox').innerText = d.seq_summary || '';
+    const engineLabel = d.model_display_name || (d.coco133_active ? 'Uni-Sign (ST-GCN + mT5-Base) MT-LoRA' : (d.mode || 'Studio Engine'));
+    const modelBadgeEl = document.getElementById('modelBadge');
+    modelBadgeEl.innerText = engineLabel;
+    if (d.seq_summary) modelBadgeEl.title = d.seq_summary;
 
     const u = d.unified_eval || {};
-    const uTest = u.test_csltr || u.test_islvt || u.test_continuous || u.test_unseen_sentences || u.dev;
+    const uTest = u.test_overall || u.test_sentences_only || u.test_csltr_hd || u.test_csltr || u.test_islvt || u.dev_all;
+    const accBadgeEl = document.getElementById('accBadge');
     if (uTest) {
-      document.getElementById('accBadge').innerText = `BLEU-4 ${uTest.bleu_4} | ROUGE-L ${uTest.rouge_l}`;
+      accBadgeEl.innerText = `Test BLEU-4 ${uTest.bleu_4} | ROUGE-L ${uTest.rouge_l}`;
+      accBadgeEl.title = `Held-out test_overall (n=${uTest.count ?? '--'}) | Exact Match ${uTest.exact_match ?? '--'}% | Word F1 ${uTest.word_f1 ?? '--'}`;
     } else {
-      document.getElementById('accBadge').innerText = `Spotter ${d.ensemble_top1}% Top-1`;
+      accBadgeEl.innerText = `Spotter ${d.ensemble_top1}% Top-1`;
     }
-
-    const tb = document.querySelector('#metricsTable tbody');
-    if (Object.keys(u).length > 0) {
-      tb.innerHTML = Object.entries(u).map(([k, v]) =>
-        `<tr><td><b>${escapeHtml(k)}</b></td><td class="mono">${v.count ?? '--'}</td><td class="mono">${v.exact_match ?? '--'}%</td><td class="mono">${v.bleu_1 ?? '--'}</td><td class="mono"><b>${v.bleu_4 ?? '--'}</b></td><td class="mono">${v.rouge_l ?? '--'}</td><td class="mono">${v.chrf ?? '--'}</td></tr>`
-      ).join('');
-    } else {
-      tb.innerHTML = `<tr><td colspan="7" style="color:var(--muted);">No Uni-Sign split report loaded yet.</td></tr>`;
-    }
-
-    const spTb = document.querySelector('#spotterTable tbody');
-    spTb.innerHTML = Object.entries(d.models || {}).map(([k, v]) =>
-      `<tr><td><b>${escapeHtml(k)}</b></td><td class="mono">${v.top1}%</td><td class="mono">${v.top3}%</td><td class="mono">${v.macro_precision ?? '--'}%</td><td class="mono">${v.macro_recall ?? '--'}%</td><td class="mono"><b>${v.macro_f1 ?? '--'}%</b></td></tr>`
-    ).join('');
 
     renderDatasetFilterPills();
     renderClipGallery();
-    filterVocabPills('');
   } catch (e) {
     console.error(e);
   }

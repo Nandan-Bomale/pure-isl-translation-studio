@@ -1,0 +1,19 @@
+{
+  "id": "cloudxvi/isl-extract-coco133-cache",
+  "title": "ISL Extract COCO133 Cache",
+  "code_file": "extract_cache.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "biswajit002/isl-video-sentences-dataset-for-recognition",
+    "drblack00/isl-csltr-indian-sign-language-dataset",
+    "manojkumarcs28/indian-sign-language-video-and-text-dataset"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

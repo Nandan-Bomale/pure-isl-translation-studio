@@ -1,0 +1,2732 @@
+{
+  "islvt_excel_sheets": {
+    "xl/worksheets/sheet1.xml": [
+      [
+        "sr.no",
+        "English sentence",
+        "Marathi sentence ",
+        "Indian sign language gloss"
+      ],
+      [
+        "1",
+        "hello how are you",
+        "\u0928\u092e\u0938\u094d\u0915\u093e\u0930 \u0915\u0938\u093e \u0906\u0939\u0947\u0938",
+        "hello you how?"
+      ],
+      [
+        "2",
+        "welcome home",
+        "\u0918\u0930\u093e\u0924 \u0938\u094d\u0935\u093e\u0917\u0924 \u0906\u0939\u0947",
+        "Home welcome"
+      ],
+      [
+        "3",
+        "familly is big",
+        "\u0915\u0941\u091f\u0941\u0902\u092c \u092e\u094b\u0920\u0947 \u0906\u0939\u0947",
+        "family big"
+      ],
+      [
+        "4",
+        "mother cooks food",
+        "\u0906\u0908 \u0905\u0928\u094d\u0928 \u0936\u093f\u091c\u0935\u0924\u0947",
+        "mother food cook"
+      ],
+      [
+        "5",
+        "Boy is short",
+        "\u092e\u0941\u0932\u0917\u093e \u0932\u0939\u093e\u0928 \u0906\u0939\u0947",
+        "boy short"
+      ],
+      [
+        "6",
+        "girl is hungry",
+        "\u092e\u0941\u0932\u0917\u0940 \u092d\u0941\u0915\u0947\u0932\u0940 \u0906\u0939\u0947",
+        "girl hungry"
+      ],
+      [
+        "7",
+        "Marriage is today",
+        "\u0906\u091c \u0932\u0917\u094d\u0928 \u0906\u0939\u0947",
+        "marraige today"
+      ],
+      [
+        "8",
+        "aunty is watring plants",
+        "\u0906\u0902\u091f\u0940 \u091d\u093e\u0921\u093e\u0902\u0928\u093e \u092a\u093e\u0923\u0940 \u0926\u0947\u0924 \u200b\u200b\u0906\u0939\u0947",
+        "aunty plants water "
+      ],
+      [
+        "9",
+        " uncle gets fruits",
+        " \u0915\u093e\u0915\u093e\u0902\u0928\u093e \u092b\u0933\u0947 \u092e\u093f\u0933\u0924\u093e\u0924",
+        "uncle fruits get"
+      ],
+      [
+        "10",
+        "grandfather is sick",
+        "\u0906\u091c\u094b\u092c\u093e \u0906\u091c\u093e\u0930\u0940 \u0906\u0939\u0947\u0924",
+        "grandfather sick"
+      ],
+      [
+        "11",
+        "Grand mother is going to market",
+        "\u0906\u091c\u0940 \u092c\u093e\u091c\u093e\u0930\u093e\u0924 \u091c\u093e\u0923\u093e\u0930 \u0906\u0939\u0947\u0924",
+        "grand mother market go "
+      ],
+      [
+        "12",
+        "Grandmother will go the market",
+        "\u0906\u091c\u0940 \u092c\u093e\u091c\u093e\u0930\u093e\u0924 \u091c\u093e\u0908\u0932",
+        "grandmother market go will"
+      ],
+      [
+        "13",
+        "grandmother had gone to market",
+        "\u0906\u091c\u0940 \u092c\u093e\u091c\u093e\u0930\u093e\u0924 \u0917\u0947\u0932\u0940 \u0939\u094b\u0924\u0940",
+        "before grand mother market go finish"
+      ],
+      [
+        "14",
+        "baby is cute",
+        "\u092c\u093e\u0933 \u0917\u094b\u0902\u0921\u0938 \u0906\u0939\u0947",
+        "baby cute"
+      ],
+      [
+        "15",
+        "the couple just seperated ",
+        "\u0939\u0947 \u091c\u094b\u0921\u092a\u0947 \u0928\u0941\u0915\u0924\u0947\u091a \u0935\u093f\u092d\u0915\u094d\u0924 \u091d\u093e\u0932\u0947",
+        "both just seperate"
+      ],
+      [
+        "16",
+        "they were granted divorced",
+        "\u0924\u094d\u092f\u093e\u0902\u0928\u093e \u0918\u091f\u0938\u094d\u092b\u094b\u091f \u092e\u0902\u091c\u0942\u0930 \u0915\u0930\u0923\u094d\u092f\u093e\u0924 \u0906\u0932\u093e",
+        "they apply divorce"
+      ],
+      [
+        "17",
+        "which places can we go to see",
+        "\u0906\u092a\u0923 \u0915\u094b\u0923\u0924\u094d\u092f\u093e \u0920\u093f\u0915\u093e\u0923\u0940 \u091c\u093e\u090a\u0928 \u092a\u093e\u0939\u0942 \u0936\u0915\u0924\u094b",
+        "we place see go  which "
+      ],
+      [
+        "18",
+        "i came home very late",
+        "\u092e\u0940 \u0916\u0942\u092a \u0909\u0936\u0940\u0930\u093e \u0918\u0930\u0940 \u0906\u0932\u094b",
+        "i home reach very late"
+      ],
+      [
+        "19",
+        "this is not mywork ",
+        "\u0939\u0947 \u092e\u093e\u091d\u0947 \u0915\u093e\u092e \u0928\u093e\u0939\u0940",
+        "this work my not"
+      ],
+      [
+        "20",
+        "i will let you know in a day",
+        "\u092e\u0940 \u0924\u0941\u092e\u094d\u0939\u093e\u0932\u093e \u090f\u0915\u093e \u0926\u093f\u0935\u0938\u093e\u0924 \u0915\u0933\u0935\u0947\u0932",
+        "this day i inform you"
+      ],
+      [
+        "21",
+        "we are going out in night",
+        "\u0906\u092e\u094d\u0939\u0940 \u0930\u093e\u0924\u094d\u0930\u0940 \u092c\u093e\u0939\u0947\u0930 \u091c\u093e\u0924 \u0906\u0939\u094b\u0924",
+        "we night go out"
+      ],
+      [
+        "22",
+        "This week we are having holiday",
+        "\u092f\u093e \u0906\u0920\u0935\u0921\u094d\u092f\u093e\u0924 \u0906\u092e\u094d\u0939\u093e\u0932\u093e \u0938\u0941\u091f\u094d\u091f\u0940 \u0906\u0939\u0947",
+        "we this week holiday"
+      ],
+      [
+        "23",
+        "christmas is a month of celebration",
+        "\u0916\u094d\u0930\u093f\u0938\u092e\u0938 \u0939\u093e \u0909\u0924\u094d\u0938\u0935\u093e\u091a\u093e \u092e\u0939\u093f\u0928\u093e \u0906\u0939\u0947",
+        "christmas month celebration"
+      ],
+      [
+        "24",
+        "this is not a leap year",
+        "\u0939\u0947 \u0932\u0940\u092a \u0935\u0930\u094d\u0937 \u0928\u093e\u0939\u0940",
+        "this year  feb 29 date leap not"
+      ],
+      [
+        "25",
+        "raju came before tanu",
+        "\u0930\u093e\u091c\u0942 \u0924\u0928\u0941\u091a\u094d\u092f\u093e \u0906\u0927\u0940 \u0906\u0932\u093e",
+        "raju first come tanu after"
+      ],
+      [
+        "26",
+        "i will eat after him",
+        "\u092e\u0940 \u0924\u094d\u092f\u093e\u091a\u094d\u092f\u093e \u092e\u093e\u0917\u0947 \u0916\u093e\u0908\u0928",
+        "first him eat after i eat"
+      ],
+      [
+        "28",
+        "finish your work ",
+        "\u0924\u0941\u092e\u091a\u0947 \u0915\u093e\u092e \u092a\u0942\u0930\u094d\u0923 \u0915\u0930\u093e",
+        "you work finish"
+      ],
+      [
+        "29",
+        "the temparature near furnac is hot",
+        "\u092d\u091f\u094d\u091f\u0940\u091c\u0935\u0933\u091a\u0947 \u0924\u093e\u092a\u092e\u093e\u0928 \u0917\u0930\u092e \u0905\u0938\u0924\u0947",
+        "furnac machine near temperature hot"
+      ],
+      [
+        "30",
+        "it is veryhot here",
+        "\u092f\u0947\u0925\u0947 \u0916\u0942\u092a \u0917\u0930\u092e \u0906\u0939\u0947",
+        "hot very here"
+      ],
+      [
+        "31",
+        "food is tastty",
+        "\u0905\u0928\u094d\u0928 \u091a\u0935\u0926\u093e\u0930 \u0906\u0939\u0947",
+        "food taste good"
+      ],
+      [
+        "32",
+        "it is cold coffee ",
+        "\u0924\u0940 \u0925\u0902\u0921 \u0915\u0949\u092b\u0940 \u0906\u0939\u0947",
+        "it cold coffee "
+      ],
+      [
+        "33",
+        "it is cold in pune",
+        "\u092a\u0941\u0928\u0930\u092e\u0927\u094d\u092f\u0947 \u0925\u0902\u0921\u0940 \u0906\u0939\u0947",
+        "pune cold"
+      ],
+      [
+        "34",
+        "pizza is not healhty food",
+        "\u092a\u093f\u091d\u094d\u091d\u093e \u0939\u0947 \u0906\u0930\u094b\u0917\u094d\u092f\u0926\u093e\u092f\u0940 \u0905\u0928\u094d\u0928 \u0928\u093e\u0939\u0940",
+        "pizza food healthy not"
+      ],
+      [
+        "35",
+        "milk is good for health",
+        "\u0926\u0942\u0927 \u0906\u0930\u094b\u0917\u094d\u092f\u093e\u0938\u093e\u0920\u0940 \u091a\u093e\u0902\u0917\u0932\u0947 \u0906\u0939\u0947",
+        "milk health good"
+      ],
+      [
+        "36",
+        "children like to drink milk",
+        "\u092e\u0941\u0932\u093e\u0902\u0928\u093e \u0926\u0942\u0927 \u092a\u094d\u092f\u093e\u092f\u0932\u093e \u0906\u0935\u0921\u0924\u0947",
+        "children milk drink like"
+      ],
+      [
+        "37",
+        "coffee is hot",
+        "\u0915\u0949\u092b\u0940 \u0917\u0930\u092e \u0906\u0939\u0947",
+        "coffee hot"
+      ],
+      [
+        "38",
+        "curd is sweet",
+        "\u0926\u0939\u0940 \u0917\u094b\u0921 \u0906\u0939\u0947",
+        "curd sweet"
+      ],
+      [
+        "39",
+        "eggs are white",
+        "\u0905\u0902\u0921\u0940 \u092a\u093e\u0902\u0922\u0930\u0940 \u0906\u0939\u0947\u0924",
+        "egg white"
+      ],
+      [
+        "40",
+        "my bag is of blue colour",
+        "\u092e\u093e\u091d\u0940 \u092c\u0945\u0917 \u0928\u093f\u0933\u094d\u092f\u093e \u0930\u0902\u0917\u093e\u091a\u0940 \u0906\u0939\u0947",
+        "my bag color blue"
+      ],
+      [
+        "41",
+        "the dress is in green",
+        "\u0921\u094d\u0930\u0947\u0938 \u0939\u093f\u0930\u0935\u094d\u092f\u093e \u0930\u0902\u0917\u093e\u0924 \u0906\u0939\u0947",
+        "dress color green"
+      ],
+      [
+        "43",
+        "Black eyes ",
+        "\u0915\u093e\u0933\u0947 \u0921\u094b\u0933\u0947",
+        "eyescolor black "
+      ],
+      [
+        "44",
+        "i love black  coffee",
+        "\u092e\u0932\u093e \u092c\u094d\u0932\u0945\u0915 \u0915\u0949\u092b\u0940 \u0906\u0935\u0921\u0924\u0947",
+        "i black coffe like"
+      ],
+      [
+        "45",
+        "she has no money",
+        "\u0924\u093f\u091a\u094d\u092f\u093e\u0915\u0921\u0947 \u092a\u0948\u0938\u0947 \u0928\u093e\u0939\u0940\u0924",
+        "she money not"
+      ],
+      [
+        "46",
+        "apple are nutricious",
+        "\u0938\u092b\u0930\u091a\u0902\u0926 \u092a\u094c\u0937\u094d\u091f\u093f\u0915 \u0906\u0939\u0947\u0924",
+        "apple in vitamin-mineral have"
+      ],
+      [
+        "47",
+        "cheese toppings are good",
+        "\u091a\u0940\u091c \u091f\u0949\u092a\u0940 \u091c\u0940\u090f\u0938 \u091a\u093e\u0902\u0917\u0932\u0947 \u0906\u0939\u0947\u0924",
+        "cheese topings good"
+      ],
+      [
+        "48",
+        "he drinks too much",
+        "\u0924\u094b \u0916\u0942\u092a \u092e\u0926\u094d\u092f\u092a\u093e\u0928 \u0915\u0930\u0924\u094b",
+        "he drink more"
+      ],
+      [
+        "49",
+        "she is born with silver spoon ",
+        "\u0924\u0940 \u091a\u093e\u0902\u0926\u0940\u091a\u094d\u092f\u093e \u091a\u092e\u091a\u094d\u092f\u093e\u0928\u0947 \u091c\u0928\u094d\u092e\u0932\u0940 \u0906\u0939\u0947",
+        "she live life like queen"
+      ],
+      [
+        "50",
+        "i eat fruits with fork",
+        "\u092e\u0940 \u0915\u093e\u091f\u094d\u092f\u093e\u0928\u0947 \u092b\u094d\u092f\u0941\u091f\u094d\u0938 \u0916\u093e\u0924\u094b",
+        "i fruit fork eat"
+      ],
+      [
+        "51",
+        "cup is of white colour",
+        "\u0915\u092a \u092a\u093e\u0902\u0922\u0931\u094d\u092f\u093e \u0930\u0902\u0917\u093e\u091a\u093e \u0906\u0939\u0947",
+        "Cup color white light"
+      ],
+      [
+        "52",
+        "cereals have protein",
+        "\u0924\u0943\u0923\u0927\u093e\u0928\u094d\u092f\u093e\u0902\u092e\u0927\u094d\u092f\u0947 \u092a\u094d\u0930\u0925\u093f\u0928\u0947 \u0905\u0938\u0924\u093e\u0924",
+        "cereals protein have "
+      ],
+      [
+        "53",
+        "water is cold",
+        "\u092a\u093e\u0923\u0940 \u0925\u0902\u0921 \u0906\u0939\u0947",
+        "water  cold"
+      ],
+      [
+        "54",
+        "cookies are stale",
+        "\u0915\u0941\u0915\u0940\u091c \u0936\u093f\u0933\u094d\u092f\u093e \u0906\u0939\u0947\u0924",
+        "cookies stale"
+      ],
+      [
+        "55",
+        "cookies are fresh",
+        "\u0915\u0941\u0915\u0940\u091c \u0924\u093e\u091c\u094d\u092f\u093e \u0906\u0939\u0947\u0924",
+        "cookies fresh"
+      ],
+      [
+        "56",
+        "clothes are old",
+        "\u0915\u092a\u0921\u0947 \u091c\u0941\u0928\u0947 \u0906\u0939\u0947\u0924",
+        "clothes old"
+      ],
+      [
+        "57",
+        "shirt is white",
+        "\u0936\u0930\u094d\u091f \u092a\u093e\u0902\u0922\u0930\u093e \u0906\u0939\u0947",
+        "shirt white"
+      ],
+      [
+        "58",
+        "pants are old",
+        "\u092a\u0945\u0902\u091f \u091c\u0941\u0928\u0940 \u0906\u0939\u0947",
+        "pants  old"
+      ],
+      [
+        "59",
+        "socks are torn",
+        "\u092e\u094b\u091c\u0947 \u092b\u093e\u091f\u0932\u0947\u0932\u0947 \u0906\u0939\u0947\u0924",
+        "socks torn"
+      ],
+      [
+        "60",
+        "shoes are dirty",
+        "\u0936\u0942\u091c \u0917\u0932\u093f\u091a\u094d\u091b \u0906\u0939\u0947\u0924",
+        "shoes dirty"
+      ],
+      [
+        "61",
+        "Health is important",
+        "\u0906\u0930\u094b\u0917\u094d\u092f \u092e\u0939\u0924\u094d\u0935\u093e\u091a\u0947 \u0906\u0939\u0947",
+        "Health important"
+      ],
+      [
+        "62",
+        "wash your hands",
+        "\u0906\u092a\u0932\u0947 \u0939\u093e\u0924 \u0927\u0941\u0906",
+        "your hands wash  "
+      ],
+      [
+        "63",
+        "i have to give her ten rupees",
+        "\u092e\u0932\u093e \u0924\u093f\u0932\u093e \u0926\u0939\u093e \u0930\u0941\u092a\u092f\u0947 \u0926\u094d\u092f\u093e\u0935\u0947 \u0932\u093e\u0917\u0924\u0940\u0932.",
+        "i her give ten rupees have "
+      ],
+      [
+        "64",
+        "dollars are american currency",
+        "\u0921\u0949\u0932\u0930 \u0939\u0947 \u0905\u092e\u0947\u0930\u093f\u0915\u0928 \u091a\u0932\u0928 \u0906\u0939\u0947.",
+        "Money american use dollars "
+      ],
+      [
+        "65",
+        "coins are too many",
+        "\u092e\u0932\u093e \u0924\u093f\u0932\u093e \u0926\u0939\u093e \u0930\u0941\u092a\u092f\u0947 \u0926\u094d\u092f\u093e\u0935\u0947 \u0932\u093e\u0917\u0924\u0940\u0932",
+        "coins many too "
+      ],
+      [
+        "66",
+        "what is thecost of tickets",
+        "\u0924\u093f\u0915\u093f\u091f\u093e\u0902\u091a\u0940 \u0915\u093f\u0902\u092e\u0924 \u0915\u093f\u0924\u0940 \u0906\u0939\u0947?",
+        " tickets cost  what "
+      ],
+      [
+        "67",
+        " i have five paisa",
+        "\u0928\u093e\u0923\u0940 \u0916\u0942\u092a \u0906\u0939\u0947\u0924",
+        " i paisa five have "
+      ],
+      [
+        "68",
+        "there are many animals in zoo",
+        "\u0924\u093f\u0915\u093f\u091f\u093e\u0902\u091a\u0940 \u0915\u093f\u0902\u092e\u0924 \u0915\u093e\u092f \u0906\u0939\u0947",
+        "there zoo in animals many  "
+      ],
+      [
+        "69",
+        "Cat is apet animal",
+        "\u092e\u093e\u0902\u091c\u0930 \u0939\u093e \u091a\u092a\u0916\u0932 \u092a\u094d\u0930\u093e\u0923\u0940 \u0906\u0939\u0947",
+        "Cat  apet animal"
+      ],
+      [
+        "70",
+        "dog is a pet animal",
+        "\u0915\u0941\u0924\u094d\u0930\u093e \u0939\u093e \u092a\u093e\u0933\u0940\u0935 \u092a\u094d\u0930\u093e\u0923\u0940 \u0906\u0939\u0947",
+        "dog  pet animal"
+      ],
+      [
+        "71",
+        "birds fly in sky",
+        "\u092a\u0915\u094d\u0937\u0940 \u0906\u0915\u093e\u0936\u093e\u0924 \u0909\u0921\u0924\u093e\u0924",
+        "birds sky fly  "
+      ],
+      [
+        "72",
+        "i go to bathroom ",
+        "\u092e\u0940 \u092c\u093e\u0925\u0930\u0942\u092e\u0932\u093e \u091c\u093e\u0924\u094b",
+        "i  bathroom go  "
+      ],
+      [
+        "73",
+        "i brush  my teeth",
+        "\u092e\u0940 \u0926\u093e\u0924 \u0918\u093e\u0938\u0924\u094b",
+        " my teeth brush  "
+      ],
+      [
+        "74",
+        "she broke her teeth ",
+        "\u0924\u093f\u0928\u0947 \u0924\u093f\u091a\u0947 \u0926\u093e\u0924 \u0924\u094b\u0921\u0932\u0947",
+        "her  teeth  broke "
+      ],
+      [
+        "75",
+        "sleep well ",
+        "\u091a\u093e\u0902\u0917\u0932\u0940 \u091d\u094b\u092a",
+        "sleep well "
+      ],
+      [
+        "76",
+        "he will comb his hair",
+        "\u0924\u094b \u0924\u094d\u092f\u093e\u091a\u0947 \u0915\u0947\u0938 \u091a\u094b\u0933\u0923\u093e\u0930 \u0906\u0939\u0947.",
+        "his hair  comb will "
+      ],
+      [
+        "77",
+        "there is sun light in room",
+        "\u0916\u094b\u0932\u0940\u0924 \u0938\u0942\u0930\u094d\u092f\u092a\u094d\u0930\u0915\u093e\u0936 \u0906\u0939\u0947",
+        "room in sun  light "
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "79",
+        "clean yourTeeth",
+        "\u0906\u092a\u0932\u0947 \u0926\u093e\u0924 \u0938\u094d\u0935\u091a\u094d\u091b \u0915\u0930\u093e",
+        " your Teeth clean "
+      ],
+      [
+        "80",
+        "clean the floor",
+        "\u092b\u0930\u0936\u0940 \u0938\u094d\u0935\u091a\u094d\u091b \u0915\u0930\u093e",
+        "floor clean "
+      ],
+      [
+        "81",
+        "this is a wooden comb ",
+        "\u0939\u0940 \u090f\u0915 \u0932\u093e\u0915\u0921\u0940 \u0915\u0902\u0917\u0935\u093e \u0906\u0939\u0947",
+        "this comb  wooden "
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  "islvt_root": "/kaggle/input/datasets/manojkumarcs28/indian-sign-language-video-and-text-dataset/Indian Sign Language Video and Text dataset for sentences (ISLVT)",
+  "islvt_mp4s": [
+    "1 hello you how 2.mp4",
+    "1 hello you how.mp4",
+    "10 granfather sick(2).mp4",
+    "10 granfather sick.mp4",
+    "11 grand mother market go(2).mp4",
+    "11 grand mother market go.mp4",
+    "12 grandmother market go will(2).mp4",
+    "12 grandmother market go will.mp4",
+    "13 before grand mother market go finish(2).mp4",
+    "13 before grand mother market go finish.mp4",
+    "14 baby cute(2).mp4",
+    "14 baby cute.mp4",
+    "15 both just seperate(2).mp4",
+    "15 both just seperate.mp4",
+    "16 they apply divorce(2).mp4",
+    "16 they apply divorce.mp4",
+    "17 we place see go which(2).mp4",
+    "17 we place see go which.mp4",
+    "18 i home reach very late(2).mp4",
+    "18 i home reach very late.mp4",
+    "19 this work my not(2).mp4",
+    "19 this work my not.mp4",
+    "2 Home welcome- Copy.mp4",
+    "2 Home welcome.mp4",
+    "20 this day i inform you(2).mp4",
+    "20 this day i inform you.mp4",
+    "21 we night go out(2).mp4",
+    "21 we night go out.mp4",
+    "22 we this week holiday(2).mp4",
+    "22 we this week holiday.mp4",
+    "23 christmas month celebration(2).mp4",
+    "23 christmas month celebration.mp4",
+    "24 this year feb 29 date leap not(2).mp4",
+    "24 this year feb 29 date leap not.mp4",
+    "25 raju first come tanu after.mp4",
+    "26 first him eat after i eat(2).mp4",
+    "26 first him eat after i eat.mp4",
+    "28 you work finish(2).mp4",
+    "28 you work finish.mp4",
+    "29 furnac machine near teamrature hot(2).mp4",
+    "29 furnac machine near teamrature hot.mp4",
+    "3 family big(2).mp4",
+    "3 family big.mp4",
+    "30 hot very here(2).mp4",
+    "30 hot very here.mp4",
+    "31 food taste good(2).mp4",
+    "31 food taste good.mp4",
+    "32 it cold coffee(2).mp4",
+    "32 it cold coffee.mp4",
+    "33 pune cold(2).mp4",
+    "33 pune cold.mp4",
+    "34 pizza food healthy not(2).mp4",
+    "34 pizza food healthy not.mp4",
+    "35 milk health good(2).mp4",
+    "35 milk health good.mp4",
+    "36 children milk drink like(2).mp4",
+    "36 children milk drink like.mp4",
+    "37 coffee hot(2).mp4",
+    "37 coffee hot.mp4",
+    "38 curd sweet(2).mp4",
+    "38 curd sweet.mp4",
+    "39 egg white(2).mp4",
+    "39 egg white.mp4",
+    "4 mother food cook- Copy-CokUY0.mp4",
+    "4 mother food cook- Copy.mp4",
+    "40 my bag color blue(2).mp4",
+    "40 my bag color blue.mp4",
+    "41 dress color green(2).mp4",
+    "41 dress color green.mp4",
+    "43 eyescolor black.mp4",
+    "44 i black coffe like(2).mp4",
+    "44 i black coffe like.mp4",
+    "45 she money not(2).mp4",
+    "45 she money not.mp4",
+    "46 apple in vitamin-mineral have(2).mp4",
+    "46 apple in vitamin-mineral have.mp4",
+    "47 cheese topings good(2).mp4",
+    "47 cheese topings good.mp4",
+    "48 he drink more(2).mp4",
+    "48 he drink more.mp4",
+    "49 she live life like queen(2).mp4",
+    "49 she live life like queen.mp4",
+    "5 boy short(2).mp4",
+    "5 boy short.mp4",
+    "50 i fruit fork eat(2).mp4",
+    "50 i fruit fork eat.mp4",
+    "51 Cup color white light(2).mp4",
+    "51 Cup color white light.mp4",
+    "52 cereals protein have(2).mp4",
+    "52 cereals protein have.mp4",
+    "53 water cold- Copy.mp4",
+    "53 water cold.mp4",
+    "54 cookies stale(2).mp4",
+    "54 cookies stale.mp4",
+    "55 cookies fresh(2).mp4",
+    "55 cookies fresh.mp4",
+    "56 clothes old.mp4",
+    "56 clothes old_1.mp4",
+    "57 shirt white(2).mp4",
+    "57 shirt white.mp4",
+    "58 pants old.mp4",
+    "58 pants old_1.mp4",
+    "59 socks torn(2).mp4",
+    "59 socks torn.mp4",
+    "6 girl hungry(2).mp4",
+    "6 girl hungry.mp4",
+    "60 shoes dirty(2).mp4",
+    "60 shoes dirty.mp4",
+    "61 Health important(2).mp4",
+    "61 Health important.mp4",
+    "62 your hands wash(2).mp4",
+    "62 your hands wash.mp4",
+    "63 i her give ten rupees have(2).mp4",
+    "63 i her give ten rupees have.mp4",
+    "64 Money american use dollars-GZoEyI.mp4",
+    "64 Money american use dollars.mp4",
+    "65 coins many too(2).mp4",
+    "65 coins many too.mp4",
+    "66 ticket cost what.mp4",
+    "66 tickets cost what.mp4",
+    "67 i paisa five have(2).mp4",
+    "67 i paisa five have.mp4",
+    "68 there zoo in animals many(2).mp4",
+    "68 there zoo in animals many.mp4",
+    "69 Cat apet animal(2).mp4",
+    "69 Cat apet animal.mp4",
+    "7 marraige today(2).mp4",
+    "7 marraige today.mp4",
+    "70 dog pet animal(2).mp4",
+    "70 dog pet animal.mp4",
+    "71 birds sky fly.mp4",
+    "71 birds sky fly_1.mp4",
+    "72 i bathroom go(2).mp4",
+    "72 i bathroom go.mp4",
+    "73 my teeth brush(2).mp4",
+    "73 my teeth brush.mp4",
+    "74 her teeth broke.mp4",
+    "75 sleep well(2).mp4",
+    "75 sleep well.mp4",
+    "76 his hair comb will(2).mp4",
+    "76 his hair comb will.mp4",
+    "77 room in sun light 2.mp4",
+    "77 room in sun light.mp4",
+    "79 your Teeth clean 2.mp4",
+    "8 aunty plants water(2)- Copy.mp4",
+    "8 aunty plants water(2).mp4",
+    "80 floor clean(2).mp4",
+    "80 floor clean.mp4",
+    "81 this comb wooden(2).mp4",
+    "81 this comb wooden.mp4",
+    "9 uncle friuts get(2).mp4",
+    "9 uncle friuts get.mp4"
+  ],
+  "csltr_gloss_csv": [
+    "Sentence,SIGN GLOSSES",
+    "are you free today,YOU FREE TODAY",
+    "are you hiding something,YOU HIDE SOMETHING",
+    "bring water for me,BRING WATER ME",
+    "can i help you,I HELP YOU",
+    "can you repeat that please,YOU REPEAT PLEASE",
+    "comb your hair,COMB YOU HAIR",
+    "congratulations,CONGRATULATIIONS",
+    "could you please talk slower,YOU PLEASE TALK SLOWER",
+    "do me a favour,DO ME FAVOUR",
+    "do not abuse him,DONOT ABUSE HIM",
+    "do not be stubborn,DONOT BE STUBBORN",
+    "do not hurt me ,DONOT HURT ME",
+    "do not make me angry,DO NOT MAKE ME ANGRY",
+    "do not take it to the heart,DO NOT TAKE IT HEART",
+    "do not worry,DO NOT WORRY",
+    "do you need something,DO YOU NEED SOMETHING",
+    "go and sleep,GO SLEEP",
+    "had your food,YOUR FOOD",
+    "he came by train,HE CAME TRAIN",
+    "He is going into the room,HE GO  INTO  ROOM",
+    "he is on the way,HE ON WAY",
+    "he she is my friend,HE SHE MY FRIEND",
+    "he would be coming today,HE COMING TODAY",
+    "help me,HELP ME",
+    "hi how are you,HI HOW YOU",
+    "how are things,HOW THINGS",
+    "how can i help you,HOW I HELP YOU",
+    "how can i trust you,HOW I TRUST YOU",
+    "how dare you,HOW DARE YOU",
+    "how old are you,HOW OLD YOU",
+    "i am (age),I (AGE)",
+    "i am afraid of that,I AFRAID THAT",
+    "i am crying,I CRY",
+    "i am feeling bored,I FEELING BORED",
+    "i am feeling cold,I FEELING COLD",
+    "i am fine. thank you sir,I FINE. THANK YOU SIR",
+    "i am hungry,I HUNGRY",
+    "i am in dilemma what to do,I IN DILEMMA WHAT TO DO",
+    "i am not really sure,I NOT REALLY SURE",
+    "i am really grateful,I REALLY GRATEFUL",
+    "i am sitting in the class,I SITTING IN THE CLASS",
+    "i am so sorry to hear that,I AM SO SORRY TO HEAR THAT",
+    "i am suffering from fever,I SUFFERING FROM FEVER",
+    "i am tired,I TIRED",
+    "i am very happy,I VERY HAPPY",
+    "i can not help you there,I NOT HELP YOU THERE",
+    "i do not agree,I DONOT AGREE",
+    "i do not like it,I DO NOT LIKE IT",
+    "i do not mean it,I DO NOT MEAN IT",
+    "i dont agree,I DONT AGREE",
+    "i enjoyed a lot,I ENJOYED A LOT",
+    "i got hurt,I GOT HURT",
+    "i like you i love you,I LIKE YOU I LOVE YOU",
+    "i need water,I NEED WATER",
+    "i promise,I PROMISE",
+    "i really appreciate it,I REALLY APPRECIATE IT",
+    "i somehow got to know about it,I SOMEHOW GOT KNOW ABOUT IT",
+    "i was stopped by some one,I STOPPED BY SOMEONE",
+    "it does not make any difference to me,IT DO NOT MAKE ANY DIFFERENCE TO ME",
+    "it was nice chatting with you,IT NICE CHAT WITH YOU",
+    "let him take time,LET HIM TAKE TIME",
+    "my name is xxxxxxxx,MY NAME XXXXXXXX",
+    "nice to meet you,NICE MEET YOU",
+    "No need to worry dont worry,NO NEED WORRY DONT WORRY",
+    "now onwards he will never hurt you,NOW ONWARDS HE NEVER HURT YOU",
+    "pour some more water into the glass,POUR SOME MORE WATER INTO THE GLASS",
+    "prepare the bed,PREPARE BED",
+    "serve the food,SERVE FOOD",
+    "shall we go outside,WE GO OUTSIDE",
+    "speak softly,SPEAK SOFTLY",
+    "take care of yourself,TAKE CARE OF YOURSELF",
+    "tell me truth,TELL ME TRUTH",
+    "thank you so much,THANK YOU SO MUCH",
+    "that is so kind of you,THAT KIND YOU",
+    "This place is beautiful,THIS PLACE BEAUTIFUL",
+    "try to understand,TRY TO UNDERSTAND",
+    "turn on light turn off light,TURN ON LIGHT TURN OFF LIGHT",
+    "we are all with you,WE ALL WITH YOU",
+    "wear the shirt,WEAR SHIRT",
+    "what are you doing,WHAT YOU DO",
+    "what did you tell him,WHAT YOU TELL HIM",
+    "what do you do,WHAT YOU DO",
+    "what do you think,WHAT DO YOU THINK",
+    "what do you want to become,WHAT DO YOU WANT BECOME",
+    "what happened,WHAT HAPPENED",
+    "what have you planned for your career,WHAT HAVE YOU PLAN YOUR CAREER",
+    "what is your phone number,WHAT YOUR PHONE NUMBER",
+    "what you want,WHAT YOU WANT",
+    "when will the train leave,WHEN TRAIN LEAVE",
+    "where are you from,WHERE YOU FROM",
+    "which college school are you from,WHICH COLLEGE SCHOOL YOU FROM",
+    "who are you,WHO YOU",
+    "why are you angry,WHY YOU ANGRY",
+    "why are you crying,WHY YOU CRY",
+    "why are you disappointed,WHY YOU DISAPPOINTED",
+    "you are bad,YOU BAD",
+    "you are good,YOU GOOD",
+    "you are welcome,YOU WELCOME",
+    "you can do it,YOU DO IT",
+    "\"you do anything, i do not care\",\"YOU DO ANYTHING, I DO NOT CARE\"",
+    "\"you need a medicine, take this one\",\"YOU NEED A MEDICINE, TAKE THIS ONE\""
+  ],
+  "csltr_details_sheets": {
+    "xl/worksheets/sheet1.xml": [
+      [
+        "Sentences",
+        "File location"
+      ],
+      [
+        "are you free today",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\are you free today\\free (2).MP4"
+      ],
+      [
+        "are you free today",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\are you free today\\free (3).MP4"
+      ],
+      [
+        "are you free today",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\are you free today\\free (4).MP4"
+      ],
+      [
+        "are you free today",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\are you free today\\free (5).MP4"
+      ],
+      [
+        "are you free today",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\are you free today\\free.MP4"
+      ],
+      [
+        "are you hiding something",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\are you hiding something\\MVI_6209.MP4"
+      ],
+      [
+        "are you hiding something",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\are you hiding something\\MVI_6507.MP4"
+      ],
+      [
+        "are you hiding something",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\are you hiding something\\MVI_6685.MP4"
+      ],
+      [
+        "are you hiding something",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\are you hiding something\\MVI_6817.MP4"
+      ],
+      [
+        "are you hiding something",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\are you hiding something\\MVI_6958.MP4"
+      ],
+      [
+        "bring water for me",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\bring water for me\\bring water for me (1).MP4"
+      ],
+      [
+        "bring water for me",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\bring water for me\\bring water for me (3).MP4"
+      ],
+      [
+        "bring water for me",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\bring water for me\\bring water for me (4).MP4"
+      ],
+      [
+        "bring water for me",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\bring water for me\\bring water for me (5).MP4"
+      ],
+      [
+        "bring water for me",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\bring water for me\\bring water for me (8).MP4"
+      ],
+      [
+        "can i help you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\can i help you\\cannot help.MP4"
+      ],
+      [
+        "can i help you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\can i help you\\help (2).MP4"
+      ],
+      [
+        "can i help you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\can i help you\\help (3).MP4"
+      ],
+      [
+        "can i help you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\can i help you\\help (4).MP4"
+      ],
+      [
+        "can i help you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\can i help you\\help (5).MP4"
+      ],
+      [
+        "can i help you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\can i help you\\help.MP4"
+      ],
+      [
+        "can you repeat that please",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\can you repeat that please\\can you repeat that please (1).MP4"
+      ],
+      [
+        "can you repeat that please",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\can you repeat that please\\can you repeat that please (3).MP4"
+      ],
+      [
+        "can you repeat that please",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\can you repeat that please\\can you repeat that please (4).MP4"
+      ],
+      [
+        "can you repeat that please",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\can you repeat that please\\can you repeat that please (5).MP4"
+      ],
+      [
+        "can you repeat that please",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\can you repeat that please\\can you repeat that please (6).MP4"
+      ],
+      [
+        "comb your hair",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\comb your hair\\comb (2).MP4"
+      ],
+      [
+        "comb your hair",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\comb your hair\\comb (3).MP4"
+      ],
+      [
+        "comb your hair",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\comb your hair\\comb (4).MP4"
+      ],
+      [
+        "comb your hair",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\comb your hair\\comb (5).MP4"
+      ],
+      [
+        "comb your hair",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\comb your hair\\comb.MP4"
+      ],
+      [
+        "congratulations",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\congratulations\\congratulations (3).MP4"
+      ],
+      [
+        "congratulations",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\congratulations\\congratulations (4).MP4"
+      ],
+      [
+        "congratulations",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\congratulations\\congratulations (5).MP4"
+      ],
+      [
+        "congratulations",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\congratulations\\congratulations (6).MP4"
+      ],
+      [
+        "congratulations",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\congratulations\\congratulations (7).MP4"
+      ],
+      [
+        "could you please talk slower",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\could you please talk slower\\could you please talk slower (3).MP4"
+      ],
+      [
+        "could you please talk slower",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\could you please talk slower\\could you please talk slower (4).MP4"
+      ],
+      [
+        "could you please talk slower",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\could you please talk slower\\could you please talk slower (5).MP4"
+      ],
+      [
+        "could you please talk slower",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\could you please talk slower\\could you please talk slower (6).MP4"
+      ],
+      [
+        "could you please talk slower",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\could you please talk slower\\could you please talk slower (7).MP4"
+      ],
+      [
+        "do me a favour",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do me a favour\\favour (2).MP4"
+      ],
+      [
+        "do me a favour",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do me a favour\\favour (3).MP4"
+      ],
+      [
+        "do me a favour",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do me a favour\\favour (4).MP4"
+      ],
+      [
+        "do me a favour",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do me a favour\\favour (5).MP4"
+      ],
+      [
+        "do me a favour",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do me a favour\\favour.MP4"
+      ],
+      [
+        "do not abuse him",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not abuse him\\abuse (2).MP4"
+      ],
+      [
+        "do not abuse him",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not abuse him\\abuse (3).MP4"
+      ],
+      [
+        "do not abuse him",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not abuse him\\abuse (4).MP4"
+      ],
+      [
+        "do not abuse him",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not abuse him\\abuse.MP4"
+      ],
+      [
+        "do not be stubborn",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not be stubborn\\stubborn (2).MP4"
+      ],
+      [
+        "do not be stubborn",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not be stubborn\\stubborn (3).MP4"
+      ],
+      [
+        "do not be stubborn",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not be stubborn\\stubborn (4).MP4"
+      ],
+      [
+        "do not be stubborn",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not be stubborn\\stubborn.MP4"
+      ],
+      [
+        "do not hurt me",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not hurt me\\hurt me (2).MP4"
+      ],
+      [
+        "do not hurt me",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not hurt me\\hurt me (3).MP4"
+      ],
+      [
+        "do not hurt me",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not hurt me\\hurt me (4).MP4"
+      ],
+      [
+        "do not hurt me",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not hurt me\\hurt me.MP4"
+      ],
+      [
+        "do not hurt me",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not hurt me\\hurt.MP4"
+      ],
+      [
+        "do not make me angry",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not make me angry\\me angry (2).MP4"
+      ],
+      [
+        "do not make me angry",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not make me angry\\me angry (3).MP4"
+      ],
+      [
+        "do not make me angry",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not make me angry\\me angry (4).MP4"
+      ],
+      [
+        "do not make me angry",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not make me angry\\me angry (5).MP4"
+      ],
+      [
+        "do not make me angry",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not make me angry\\me angry.MP4"
+      ],
+      [
+        "do not take it to the heart",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not take it to the heart\\heart (2).MP4"
+      ],
+      [
+        "do not take it to the heart",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not take it to the heart\\heart (3).MP4"
+      ],
+      [
+        "do not take it to the heart",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not take it to the heart\\heart (4).MP4"
+      ],
+      [
+        "do not take it to the heart",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not take it to the heart\\heart (5).MP4"
+      ],
+      [
+        "do not take it to the heart",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not take it to the heart\\heart.MP4"
+      ],
+      [
+        "do not worry",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not worry\\MVI_6633.MP4"
+      ],
+      [
+        "do not worry",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not worry\\worry (2).MP4"
+      ],
+      [
+        "do not worry",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not worry\\worry (3).MP4"
+      ],
+      [
+        "do not worry",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not worry\\worry (4).MP4"
+      ],
+      [
+        "do not worry",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do not worry\\worry.MP4"
+      ],
+      [
+        "do you need something",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do you need something\\need something (2).MP4"
+      ],
+      [
+        "do you need something",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do you need something\\need something.MP4"
+      ],
+      [
+        "do you need something",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do you need something\\something (2).MP4"
+      ],
+      [
+        "do you need something",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do you need something\\something (3).MP4"
+      ],
+      [
+        "do you need something",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\do you need something\\something.MP4"
+      ],
+      [
+        "go and sleep",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\go and sleep\\sleep (2).MP4"
+      ],
+      [
+        "go and sleep",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\go and sleep\\sleep (3).MP4"
+      ],
+      [
+        "go and sleep",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\go and sleep\\sleep (4).MP4"
+      ],
+      [
+        "go and sleep",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\go and sleep\\sleep (5).MP4"
+      ],
+      [
+        "go and sleep",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\go and sleep\\sleep (6).MP4"
+      ],
+      [
+        "go and sleep",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\go and sleep\\sleep.MP4"
+      ],
+      [
+        "had your food",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\had your food\\food (2).MP4"
+      ],
+      [
+        "had your food",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\had your food\\food (3).MP4"
+      ],
+      [
+        "had your food",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\had your food\\food (4).MP4"
+      ],
+      [
+        "had your food",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\had your food\\food (5).MP4"
+      ],
+      [
+        "had your food",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\had your food\\food.MP4"
+      ],
+      [
+        "he came by train",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he came by train\\train (2).MP4"
+      ],
+      [
+        "he came by train",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he came by train\\train (3).MP4"
+      ],
+      [
+        "he came by train",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he came by train\\train (4).MP4"
+      ],
+      [
+        "he came by train",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he came by train\\train (5).MP4"
+      ],
+      [
+        "he came by train",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he came by train\\train.MP4"
+      ],
+      [
+        "He is going into the room",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\He is going into the room\\MVI_6503.MP4"
+      ],
+      [
+        "He is going into the room",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\He is going into the room\\room (2).MP4"
+      ],
+      [
+        "He is going into the room",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\He is going into the room\\room (3).MP4"
+      ],
+      [
+        "He is going into the room",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\He is going into the room\\room (4).MP4"
+      ],
+      [
+        "He is going into the room",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\He is going into the room\\room.MP4"
+      ],
+      [
+        "he is on the way",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he is on the way\\way (2).MP4"
+      ],
+      [
+        "he is on the way",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he is on the way\\way (3).MP4"
+      ],
+      [
+        "he is on the way",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he is on the way\\way (4).MP4"
+      ],
+      [
+        "he is on the way",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he is on the way\\way.MP4"
+      ],
+      [
+        "he she is my friend",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he she is my friend\\friend (2).MP4"
+      ],
+      [
+        "he she is my friend",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he she is my friend\\friend (3).MP4"
+      ],
+      [
+        "he she is my friend",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he she is my friend\\friend (4).MP4"
+      ],
+      [
+        "he she is my friend",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he she is my friend\\friend.MP4"
+      ],
+      [
+        "he she is my friend",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he she is my friend\\MVI_6500.MP4"
+      ],
+      [
+        "he would be coming today",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he would be coming today\\today (2).MP4"
+      ],
+      [
+        "he would be coming today",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he would be coming today\\today (3).MP4"
+      ],
+      [
+        "he would be coming today",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he would be coming today\\today (4).MP4"
+      ],
+      [
+        "he would be coming today",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he would be coming today\\today (5).MP4"
+      ],
+      [
+        "he would be coming today",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\he would be coming today\\today.MP4"
+      ],
+      [
+        "help me",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\help me\\help me (1).MP4"
+      ],
+      [
+        "help me",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\help me\\help me (3).MP4"
+      ],
+      [
+        "help me",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\help me\\help me (4).MP4"
+      ],
+      [
+        "help me",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\help me\\help me (5).MP4"
+      ],
+      [
+        "help me",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\help me\\help me (8).MP4"
+      ],
+      [
+        "hi how are you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\hi how are you\\hi how are you (3).MP4"
+      ],
+      [
+        "hi how are you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\hi how are you\\hi how are you (4).MP4"
+      ],
+      [
+        "hi how are you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\hi how are you\\hi how are you (5).MP4"
+      ],
+      [
+        "hi how are you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\hi how are you\\hi how are you (6).MP4"
+      ],
+      [
+        "hi how are you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\hi how are you\\hi how are you (7).MP4"
+      ],
+      [
+        "how are things",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how are things\\things (2).MP4"
+      ],
+      [
+        "how are things",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how are things\\things (3).MP4"
+      ],
+      [
+        "how are things",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how are things\\things (4).MP4"
+      ],
+      [
+        "how are things",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how are things\\things.MP4"
+      ],
+      [
+        "how can i help you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how can i help you\\how can i help you (3).MP4"
+      ],
+      [
+        "how can i help you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how can i help you\\how can i help you (4).MP4"
+      ],
+      [
+        "how can i help you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how can i help you\\how can i help you (5).MP4"
+      ],
+      [
+        "how can i help you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how can i help you\\how can i help you (6).MP4"
+      ],
+      [
+        "how can i help you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how can i help you\\how can i help you (7).MP4"
+      ],
+      [
+        "how can i trust you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how can i trust you\\trust (2).MP4"
+      ],
+      [
+        "how can i trust you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how can i trust you\\trust (3).MP4"
+      ],
+      [
+        "how can i trust you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how can i trust you\\trust (4).MP4"
+      ],
+      [
+        "how can i trust you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how can i trust you\\trust (5).MP4"
+      ],
+      [
+        "how can i trust you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how can i trust you\\trust.MP4"
+      ],
+      [
+        "how dare you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how dare you\\dare (2).MP4"
+      ],
+      [
+        "how dare you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how dare you\\dare (3).MP4"
+      ],
+      [
+        "how dare you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how dare you\\dare (4).MP4"
+      ],
+      [
+        "how dare you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how dare you\\dare (5).MP4"
+      ],
+      [
+        "how dare you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how dare you\\dare.MP4"
+      ],
+      [
+        "how old are you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how old are you\\how old are you (3).MP4"
+      ],
+      [
+        "how old are you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how old are you\\how old are you (4).MP4"
+      ],
+      [
+        "how old are you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how old are you\\how old are you (5).MP4"
+      ],
+      [
+        "how old are you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how old are you\\how old are you (6).MP4"
+      ],
+      [
+        "how old are you",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\how old are you\\how old are you (7).MP4"
+      ],
+      [
+        "i am (age)",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am (age)\\i am (age) (1).MP4"
+      ],
+      [
+        "i am (age)",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am (age)\\i am (age) (2).MP4"
+      ],
+      [
+        "i am (age)",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am (age)\\i am (age) (3).MP4"
+      ],
+      [
+        "i am (age)",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am (age)\\i am (age) (4).MP4"
+      ],
+      [
+        "i am (age)",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am (age)\\i am (age) (5).MP4"
+      ],
+      [
+        "i am afraid of that",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am afraid of that\\afraid (2).MP4"
+      ],
+      [
+        "i am afraid of that",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am afraid of that\\afraid (3).MP4"
+      ],
+      [
+        "i am afraid of that",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am afraid of that\\afraid (4).MP4"
+      ],
+      [
+        "i am afraid of that",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am afraid of that\\afraid (5).MP4"
+      ],
+      [
+        "i am afraid of that",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am afraid of that\\afraid.MP4"
+      ],
+      [
+        "i am crying",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am crying\\i am crying (3).MP4"
+      ],
+      [
+        "i am crying",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am crying\\i am crying (4).MP4"
+      ],
+      [
+        "i am crying",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am crying\\i am crying (5).MP4"
+      ],
+      [
+        "i am crying",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am crying\\i am crying (6).MP4"
+      ],
+      [
+        "i am crying",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am crying\\i am crying (7).MP4"
+      ],
+      [
+        "i am feeling bored",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am feeling bored\\bored (2).MP4"
+      ],
+      [
+        "i am feeling bored",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am feeling bored\\bored (3).MP4"
+      ],
+      [
+        "i am feeling bored",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am feeling bored\\bored (4).MP4"
+      ],
+      [
+        "i am feeling bored",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am feeling bored\\bored (5).MP4"
+      ],
+      [
+        "i am feeling bored",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am feeling bored\\bored.MP4"
+      ],
+      [
+        "i am feeling cold",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am feeling cold\\cold (2).MP4"
+      ],
+      [
+        "i am feeling cold",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am feeling cold\\cold (3).MP4"
+      ],
+      [
+        "i am feeling cold",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am feeling cold\\cold (4).MP4"
+      ],
+      [
+        "i am feeling cold",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am feeling cold\\cold (5).MP4"
+      ],
+      [
+        "i am feeling cold",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am feeling cold\\cold.MP4"
+      ],
+      [
+        "i am fine. thank you sir",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am fine. thank you sir\\fine thank (2).MP4"
+      ],
+      [
+        "i am fine. thank you sir",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am fine. thank you sir\\fine thank (3).MP4"
+      ],
+      [
+        "i am fine. thank you sir",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am fine. thank you sir\\fine thank (4).MP4"
+      ],
+      [
+        "i am fine. thank you sir",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am fine. thank you sir\\fine thank (5).MP4"
+      ],
+      [
+        "i am fine. thank you sir",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am fine. thank you sir\\fine thank.MP4"
+      ],
+      [
+        "i am hungry",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am hungry\\i am hungry   (3).MP4"
+      ],
+      [
+        "i am hungry",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am hungry\\i am hungry   (4).MP4"
+      ],
+      [
+        "i am hungry",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am hungry\\i am hungry   (5).MP4"
+      ],
+      [
+        "i am hungry",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am hungry\\i am hungry   (6).MP4"
+      ],
+      [
+        "i am hungry",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am hungry\\i am hungry   (7).MP4"
+      ],
+      [
+        "i am in dilemma what to do",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am in dilemma what to do\\dilemma (2).MP4"
+      ],
+      [
+        "i am in dilemma what to do",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am in dilemma what to do\\dilemma (3).MP4"
+      ],
+      [
+        "i am in dilemma what to do",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am in dilemma what to do\\dilemma (4).MP4"
+      ],
+      [
+        "i am in dilemma what to do",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am in dilemma what to do\\dilemma (5).MP4"
+      ],
+      [
+        "i am in dilemma what to do",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am in dilemma what to do\\dilemma.MP4"
+      ],
+      [
+        "i am not really sure",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am not really sure\\MVI_6546.MP4"
+      ],
+      [
+        "i am not really sure",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am not really sure\\really sure (2).MP4"
+      ],
+      [
+        "i am not really sure",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am not really sure\\really sure (3).MP4"
+      ],
+      [
+        "i am not really sure",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am not really sure\\really sure (4).MP4"
+      ],
+      [
+        "i am not really sure",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am not really sure\\really sure.MP4"
+      ],
+      [
+        "i am really grateful",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am really grateful\\MVI_6104.MP4"
+      ],
+      [
+        "i am really grateful",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am really grateful\\MVI_6395.MP4"
+      ],
+      [
+        "i am really grateful",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am really grateful\\MVI_6539.MP4"
+      ],
+      [
+        "i am really grateful",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am really grateful\\MVI_6721.MP4"
+      ],
+      [
+        "i am really grateful",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am really grateful\\MVI_6849.MP4"
+      ],
+      [
+        "i am sitting in the class",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am sitting in the class\\sitting (2).MP4"
+      ],
+      [
+        "i am sitting in the class",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am sitting in the class\\sitting (3).MP4"
+      ],
+      [
+        "i am sitting in the class",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am sitting in the class\\sitting (4).MP4"
+      ],
+      [
+        "i am sitting in the class",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am sitting in the class\\sitting (5).MP4"
+      ],
+      [
+        "i am sitting in the class",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am sitting in the class\\sitting.MP4"
+      ],
+      [
+        "i am so sorry to hear that",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am so sorry to hear that\\sorry hear (2).MP4"
+      ],
+      [
+        "i am so sorry to hear that",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am so sorry to hear that\\sorry hear (3).MP4"
+      ],
+      [
+        "i am so sorry to hear that",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am so sorry to hear that\\sorry hear (4).MP4"
+      ],
+      [
+        "i am so sorry to hear that",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am so sorry to hear that\\sorry hear (5).MP4"
+      ],
+      [
+        "i am so sorry to hear that",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am so sorry to hear that\\sorry hear.MP4"
+      ],
+      [
+        "i am suffering from fever",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am suffering from fever\\fever (2).MP4"
+      ],
+      [
+        "i am suffering from fever",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am suffering from fever\\fever (3).MP4"
+      ],
+      [
+        "i am suffering from fever",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am suffering from fever\\fever (4).MP4"
+      ],
+      [
+        "i am suffering from fever",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am suffering from fever\\fever (5).MP4"
+      ],
+      [
+        "i am suffering from fever",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am suffering from fever\\fever.MP4"
+      ],
+      [
+        "i am tired",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am tired\\tired (2).MP4"
+      ],
+      [
+        "i am tired",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am tired\\tired (3).MP4"
+      ],
+      [
+        "i am tired",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am tired\\tired (4).MP4"
+      ],
+      [
+        "i am tired",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am tired\\tired (5).MP4"
+      ],
+      [
+        "i am tired",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am tired\\tired.MP4"
+      ],
+      [
+        "i am very happy",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am very happy\\very happy (2).MP4"
+      ],
+      [
+        "i am very happy",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am very happy\\very happy (3).MP4"
+      ],
+      [
+        "i am very happy",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am very happy\\very happy (4).MP4"
+      ],
+      [
+        "i am very happy",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i am very happy\\very happy.MP4"
+      ],
+      [
+        "i can not help you there",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i can not help you there\\MVI_6109.MP4"
+      ],
+      [
+        "i can not help you there",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i can not help you there\\MVI_6399.MP4"
+      ],
+      [
+        "i can not help you there",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i can not help you there\\MVI_6545.MP4"
+      ],
+      [
+        "i can not help you there",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i can not help you there\\MVI_6725.MP4"
+      ],
+      [
+        "i can not help you there",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i can not help you there\\MVI_6854.MP4"
+      ],
+      [
+        "i do not agree",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i do not agree\\agree (2).MP4"
+      ],
+      [
+        "i do not agree",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i do not agree\\agree (3).MP4"
+      ],
+      [
+        "i do not agree",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i do not agree\\agree (4).MP4"
+      ],
+      [
+        "i do not agree",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i do not agree\\agree (5).MP4"
+      ],
+      [
+        "i do not agree",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i do not agree\\agree.MP4"
+      ],
+      [
+        "i do not like it",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i do not like it\\hate (2).MP4"
+      ],
+      [
+        "i do not like it",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i do not like it\\hate (3).MP4"
+      ],
+      [
+        "i do not like it",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i do not like it\\hate (4).MP4"
+      ],
+      [
+        "i do not like it",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i do not like it\\hate it.MP4"
+      ],
+      [
+        "i do not like it",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i do not like it\\hate.MP4"
+      ],
+      [
+        "i do not mean it",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i do not mean it\\mean (2).MP4"
+      ],
+      [
+        "i do not mean it",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i do not mean it\\mean (3).MP4"
+      ],
+      [
+        "i do not mean it",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i do not mean it\\mean (4).MP4"
+      ],
+      [
+        "i do not mean it",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i do not mean it\\mean (5).MP4"
+      ],
+      [
+        "i do not mean it",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i do not mean it\\mean.MP4"
+      ],
+      [
+        "i dont agree",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i dont agree\\MVI_6494.MP4"
+      ],
+      [
+        "i enjoyed a lot",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i enjoyed a lot\\enjoy (2).MP4"
+      ],
+      [
+        "i enjoyed a lot",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i enjoyed a lot\\enjoy.MP4"
+      ],
+      [
+        "i enjoyed a lot",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i enjoyed a lot\\enjoyed (2).MP4"
+      ],
+      [
+        "i enjoyed a lot",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i enjoyed a lot\\enjoyed (3).MP4"
+      ],
+      [
+        "i enjoyed a lot",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i enjoyed a lot\\enjoyed (4).MP4"
+      ],
+      [
+        "i enjoyed a lot",
+        "ISL_CSLRT_Corpus\\Videos_Sentence_Level\\i enjoyed a lot\\enjoyed.MP4"
+      ]
+    ],
+    "xl/worksheets/sheet2.xml": [],
+    "xl/worksheets/sheet3.xml": []
+  },
+  "csltr_txt": "ISL-CSLRT: Indian Sign Language Dataset for Continuous Sign Language Recognition and Translation\n\nThe sentence-level completely labelled Indian Sign Language dataset for Sign Language Translation and Recognition (SLTR) research is developed. The dataset assists the research community to explore intuitive insights and to build the framework for establishing communication with the deaf and dumb community using advanced deep learning and computer vision methods for SLTR purposes. This ISL-CSLRT dataset aims in contributing the sentence level dataset created with two native signers of Navajeevan,  Residential School for the Deaf, College of Spl. D.Ed & B.Ed, Vocational Centre, and Child Care & Learning Centre, Ayyalurimetta, Andhra Pradesh, India on 28-12-2019 and five student volunteers from SASTRA Deemed University, Thanjavur, Tamilnadu. The ISL-CSLRT corpus consists of a large vocabulary of 700 fully annotated videos, 18863 Sentence level frames and 1036 word level images for 100 Spoken language Sentences performed by 7 different Signers. This corpus is arranged based on signer variants and time boundaries with fully annotated details. This corpus is made available publicly.\n",
+  "csltr_video_folders": {
+    "He is going into the room": [
+      "MVI_6503.MP4",
+      "he is going into the room (2).mp4",
+      "he is going into the room.mp4",
+      "room (2).MP4",
+      "room (3).MP4",
+      "room (4).MP4",
+      "room.MP4"
+    ],
+    "No need to worry dont worry": [
+      "MVI_6496.MP4"
+    ],
+    "This place is beautiful": [
+      "MVI_6502.MP4",
+      "beautiful (2).MP4",
+      "beautiful (3).MP4",
+      "beautiful (4).MP4",
+      "beautiful.MP4",
+      "this place is beautiful (2).mp4",
+      "this place is beautiful.mp4"
+    ],
+    "are you free today": [
+      "are you free today (2).mp4",
+      "are you free today.mp4",
+      "free (2).MP4",
+      "free (3).MP4",
+      "free (4).MP4",
+      "free (5).MP4",
+      "free.MP4"
+    ],
+    "are you hiding something": [
+      "MVI_6209.MP4",
+      "MVI_6507.MP4",
+      "MVI_6685.MP4",
+      "MVI_6817.MP4",
+      "MVI_6958.MP4",
+      "are you hiding something (2).mp4",
+      "are you hiding something.mp4"
+    ],
+    "bring water for me": [
+      "bring water for me (1).MP4",
+      "bring water for me (3).MP4",
+      "bring water for me (4).MP4",
+      "bring water for me (5).MP4",
+      "bring water for me (6).mp4",
+      "bring water for me (7).mp4",
+      "bring water for me (8).MP4"
+    ],
+    "can i help you": [
+      "can i help you (2).mp4",
+      "can i help you.mp4",
+      "cannot help.MP4",
+      "help (2).MP4",
+      "help (3).MP4",
+      "help (4).MP4",
+      "help (5).MP4",
+      "help.MP4"
+    ],
+    "can you repeat that please": [
+      "can you repeat that please (1).MP4",
+      "can you repeat that please (3).MP4",
+      "can you repeat that please (4).MP4",
+      "can you repeat that please (5).MP4",
+      "can you repeat that please (6).MP4",
+      "can you repeat that please (7).mp4",
+      "can you repeat that please (8).mp4"
+    ],
+    "comb your hair": [
+      "comb (2).MP4",
+      "comb (3).MP4",
+      "comb (4).MP4",
+      "comb (5).MP4",
+      "comb your hair (2).mp4",
+      "comb your hair.mp4",
+      "comb.MP4"
+    ],
+    "congratulations": [
+      "congratulations (2).mp4",
+      "congratulations (3).MP4",
+      "congratulations (4).MP4",
+      "congratulations (5).MP4",
+      "congratulations (6).MP4",
+      "congratulations (7).MP4",
+      "congratulations.mp4"
+    ],
+    "could you please talk slower": [
+      "could you please talk slower (1).mp4",
+      "could you please talk slower (2).mp4",
+      "could you please talk slower (3).MP4",
+      "could you please talk slower (4).MP4",
+      "could you please talk slower (5).MP4",
+      "could you please talk slower (6).MP4",
+      "could you please talk slower (7).MP4"
+    ],
+    "do me a favour": [
+      "do me a favour (2).mp4",
+      "do me a favour.mp4",
+      "favour (2).MP4",
+      "favour (3).MP4",
+      "favour (4).MP4",
+      "favour (5).MP4",
+      "favour.MP4"
+    ],
+    "do not abuse him": [
+      "abuse (2).MP4",
+      "abuse (3).MP4",
+      "abuse (4).MP4",
+      "abuse.MP4",
+      "do not abuse him (2).mp4",
+      "do not abuse him.mp4"
+    ],
+    "do not be stubborn": [
+      "do not be stubborn (2).mp4",
+      "do not be stubborn.mp4",
+      "stubborn (2).MP4",
+      "stubborn (3).MP4",
+      "stubborn (4).MP4",
+      "stubborn.MP4"
+    ],
+    "do not hurt me": [
+      "do not hurt me (2).mp4",
+      "do not hurt me.mp4",
+      "hurt me (2).MP4",
+      "hurt me (3).MP4",
+      "hurt me (4).MP4",
+      "hurt me.MP4",
+      "hurt.MP4"
+    ],
+    "do not make me angry": [
+      "do not make me angry (2).mp4",
+      "do not make me angry.mp4",
+      "me angry (2).MP4",
+      "me angry (3).MP4",
+      "me angry (4).MP4",
+      "me angry (5).MP4",
+      "me angry.MP4"
+    ],
+    "do not take it to the heart": [
+      "do not take it to the heart (2).mp4",
+      "do not take it to the heart.mp4",
+      "heart (2).MP4",
+      "heart (3).MP4",
+      "heart (4).MP4",
+      "heart (5).MP4",
+      "heart.MP4"
+    ],
+    "do not worry": [
+      "MVI_6633.MP4",
+      "do not worry (2).mp4",
+      "do not worry.mp4",
+      "worry (2).MP4",
+      "worry (3).MP4",
+      "worry (4).MP4",
+      "worry.MP4"
+    ],
+    "do you need something": [
+      "do you need something (2).mp4",
+      "do you need something.mp4",
+      "need something (2).MP4",
+      "need something.MP4",
+      "something (2).MP4",
+      "something (3).MP4",
+      "something.MP4"
+    ],
+    "go and sleep": [
+      "go and sleep (2).mp4",
+      "go and sleep.mp4",
+      "sleep (2).MP4",
+      "sleep (3).MP4",
+      "sleep (4).MP4",
+      "sleep (5).MP4",
+      "sleep (6).MP4",
+      "sleep.MP4"
+    ],
+    "had your food": [
+      "food (2).MP4",
+      "food (3).MP4",
+      "food (4).MP4",
+      "food (5).MP4",
+      "food.MP4",
+      "had your food (2).mp4",
+      "had your food.mp4"
+    ],
+    "he came by train": [
+      "he came by train (2).mp4",
+      "he came by train.mp4",
+      "train (2).MP4",
+      "train (3).MP4",
+      "train (4).MP4",
+      "train (5).MP4",
+      "train.MP4"
+    ],
+    "he is on the way": [
+      "he is on the way (2).mp4",
+      "he is on the way.mp4",
+      "way (2).MP4",
+      "way (3).MP4",
+      "way (4).MP4",
+      "way.MP4"
+    ],
+    "he she is my friend": [
+      "MVI_6500.MP4",
+      "friend (2).MP4",
+      "friend (3).MP4",
+      "friend (4).MP4",
+      "friend.MP4",
+      "heshe is my friend.mp4",
+      "she is my friend.mp4"
+    ],
+    "he would be coming today": [
+      "he would be coming today (2).mp4",
+      "he would be coming today.mp4",
+      "today (2).MP4",
+      "today (3).MP4",
+      "today (4).MP4",
+      "today (5).MP4",
+      "today.MP4"
+    ],
+    "help me": [
+      "help me (1).MP4",
+      "help me (3).MP4",
+      "help me (4).MP4",
+      "help me (5).MP4",
+      "help me (6).mp4",
+      "help me (7).mp4",
+      "help me (8).MP4"
+    ],
+    "hi how are you": [
+      "hi how are you (1).mp4",
+      "hi how are you (2).mp4",
+      "hi how are you (3).MP4",
+      "hi how are you (4).MP4",
+      "hi how are you (5).MP4",
+      "hi how are you (6).MP4",
+      "hi how are you (7).MP4"
+    ],
+    "how are things": [
+      "how are things (2).mp4",
+      "how are things.mp4",
+      "things (2).MP4",
+      "things (3).MP4",
+      "things (4).MP4",
+      "things.MP4"
+    ],
+    "how can i help you": [
+      "how can i help you (1).mp4",
+      "how can i help you (2).mp4",
+      "how can i help you (3).MP4",
+      "how can i help you (4).MP4",
+      "how can i help you (5).MP4",
+      "how can i help you (6).MP4",
+      "how can i help you (7).MP4"
+    ],
+    "how can i trust you": [
+      "how can i trust you (2).mp4",
+      "how can i trust you.mp4",
+      "trust (2).MP4",
+      "trust (3).MP4",
+      "trust (4).MP4",
+      "trust (5).MP4",
+      "trust.MP4"
+    ],
+    "how dare you": [
+      "dare (2).MP4",
+      "dare (3).MP4",
+      "dare (4).MP4",
+      "dare (5).MP4",
+      "dare.MP4",
+      "how dare you (2).mp4",
+      "how dare you.mp4"
+    ],
+    "how old are you": [
+      "how old are you (1).mp4",
+      "how old are you (2).mp4",
+      "how old are you (3).MP4",
+      "how old are you (4).MP4",
+      "how old are you (5).MP4",
+      "how old are you (6).MP4",
+      "how old are you (7).MP4"
+    ],
+    "i am (age)": [
+      "i am (age) (1).MP4",
+      "i am (age) (2).MP4",
+      "i am (age) (3).MP4",
+      "i am (age) (4).MP4",
+      "i am (age) (5).MP4",
+      "i am (age) (6).mp4"
+    ],
+    "i am afraid of that": [
+      "afraid (2).MP4",
+      "afraid (3).MP4",
+      "afraid (4).MP4",
+      "afraid (5).MP4",
+      "afraid.MP4",
+      "i am afraid of that (2).mp4",
+      "i am afraid of that.mp4"
+    ],
+    "i am crying": [
+      "i am crying (2).mp4",
+      "i am crying (3).MP4",
+      "i am crying (4).MP4",
+      "i am crying (5).MP4",
+      "i am crying (6).MP4",
+      "i am crying (7).MP4",
+      "i am crying.mp4"
+    ],
+    "i am feeling bored": [
+      "bored (2).MP4",
+      "bored (3).MP4",
+      "bored (4).MP4",
+      "bored (5).MP4",
+      "bored.MP4",
+      "i am feeling bored (2).mp4",
+      "i am feeling bored.mp4"
+    ],
+    "i am feeling cold": [
+      "cold (2).MP4",
+      "cold (3).MP4",
+      "cold (4).MP4",
+      "cold (5).MP4",
+      "cold.MP4",
+      "i am feeling cold (2).mp4",
+      "i am feeling cold.mp4"
+    ],
+    "i am fine. thank you sir": [
+      "fine thank (2).MP4",
+      "fine thank (3).MP4",
+      "fine thank (4).MP4",
+      "fine thank (5).MP4",
+      "fine thank.MP4",
+      "i am fine. thank you sir (2).mp4",
+      "i am fine. thank you sir.mp4"
+    ],
+    "i am hungry": [
+      "i am hungry   (1).mp4",
+      "i am hungry   (2).mp4",
+      "i am hungry   (3).MP4",
+      "i am hungry   (4).MP4",
+      "i am hungry   (5).MP4",
+      "i am hungry   (6).MP4",
+      "i am hungry   (7).MP4"
+    ],
+    "i am in dilemma what to do": [
+      "dilemma (2).MP4",
+      "dilemma (3).MP4",
+      "dilemma (4).MP4",
+      "dilemma (5).MP4",
+      "dilemma.MP4",
+      "i am in dilemma what to do (2).mp4",
+      "i am in dilemma what to do.mp4"
+    ],
+    "i am not really sure": [
+      "MVI_6546.MP4",
+      "i am not really sure (2).mp4",
+      "i am not really sure.mp4",
+      "really sure (2).MP4",
+      "really sure (3).MP4",
+      "really sure (4).MP4",
+      "really sure.MP4"
+    ],
+    "i am really grateful": [
+      "MVI_6104.MP4",
+      "MVI_6395.MP4",
+      "MVI_6539.MP4",
+      "MVI_6721.MP4",
+      "MVI_6849.MP4",
+      "i am really grateful (2).mp4",
+      "i am really grateful.mp4"
+    ],
+    "i am sitting in the class": [
+      "i am sitting in the class (2).mp4",
+      "i am sitting in the class.mp4",
+      "sitting (2).MP4",
+      "sitting (3).MP4",
+      "sitting (4).MP4",
+      "sitting (5).MP4",
+      "sitting.MP4"
+    ],
+    "i am so sorry to hear that": [
+      "i am so sorry to hear that (2).mp4",
+      "i am so sorry to hear that.mp4",
+      "sorry hear (2).MP4",
+      "sorry hear (3).MP4",
+      "sorry hear (4).MP4",
+      "sorry hear (5).MP4",
+      "sorry hear.MP4"
+    ],
+    "i am suffering from fever": [
+      "fever (2).MP4",
+      "fever (3).MP4",
+      "fever (4).MP4",
+      "fever (5).MP4",
+      "fever.MP4",
+      "i am suffering from fever (2).mp4",
+      "i am suffering from fever.mp4"
+    ],
+    "i am tired": [
+      "i am tired (2).mp4",
+      "i am tired.mp4",
+      "tired (2).MP4",
+      "tired (3).MP4",
+      "tired (4).MP4",
+      "tired (5).MP4",
+      "tired.MP4"
+    ],
+    "i am very happy": [
+      "i am very happy (2).mp4",
+      "i am very happy.mp4",
+      "very happy (2).MP4",
+      "very happy (3).MP4",
+      "very happy (4).MP4",
+      "very happy.MP4"
+    ],
+    "i can not help you there": [
+      "MVI_6109.MP4",
+      "MVI_6399.MP4",
+      "MVI_6545.MP4",
+      "MVI_6725.MP4",
+      "MVI_6854.MP4",
+      "i can not help you there (2).mp4",
+      "i can not help you there.mp4"
+    ],
+    "i do not agree": [
+      "agree (2).MP4",
+      "agree (3).MP4",
+      "agree (4).MP4",
+      "agree (5).MP4",
+      "agree.MP4",
+      "i do not agree (2).mp4",
+      "i do not agree.mp4"
+    ],
+    "i do not like it": [
+      "hate (2).MP4",
+      "hate (3).MP4",
+      "hate (4).MP4",
+      "hate it.MP4",
+      "hate.MP4",
+      "i do not like it (2).mp4",
+      "i do not like it.mp4"
+    ],
+    "i do not mean it": [
+      "i do not mean it (3).mp4",
+      "i do not mean it.mp4",
+      "mean (2).MP4",
+      "mean (3).MP4",
+      "mean (4).MP4",
+      "mean (5).MP4",
+      "mean.MP4"
+    ],
+    "i dont agree": [
+      "MVI_6494.MP4"
+    ],
+    "i enjoyed a lot": [
+      "enjoy (2).MP4",
+      "enjoy.MP4",
+      "enjoyed (2).MP4",
+      "enjoyed (3).MP4",
+      "enjoyed (4).MP4",
+      "enjoyed.MP4",
+      "i enjoyed a lot (2).mp4",
+      "i enjoyed a lot.mp4"
+    ],
+    "i got hurt": [
+      "got hurt (2).MP4",
+      "got hurt (3).MP4",
+      "got hurt (4).MP4",
+      "got hurt (5).MP4",
+      "got hurt.MP4",
+      "i got hurt (2).mp4",
+      "i got hurt.mp4"
+    ],
+    "i like you i love you": [
+      "MVI_6207.MP4",
+      "MVI_6505.MP4",
+      "MVI_6682.MP4",
+      "MVI_6814.MP4",
+      "MVI_6956.MP4",
+      "i love you (2).mp4",
+      "i love you.mp4",
+      "love.MP4"
+    ],
+    "i need water": [
+      "i need water 1.mp4",
+      "i need water 2.mp4",
+      "i need water 3.MP4",
+      "i need water 4.MP4",
+      "i need water 5.MP4",
+      "i need water 6.MP4",
+      "i need water 7.MP4"
+    ],
+    "i promise": [
+      "i promise (2).mp4",
+      "i promise.mp4",
+      "promise (2).MP4",
+      "promise (3).MP4",
+      "promise (4).MP4",
+      "promise (5).MP4",
+      "promise.MP4"
+    ],
+    "i really appreciate it": [
+      "i really appreciate it (1).mp4",
+      "i really appreciate it (2).mp4",
+      "i really appreciate it (3).MP4",
+      "i really appreciate it (4).MP4",
+      "i really appreciate it (5).MP4",
+      "i really appreciate it (6).MP4",
+      "i really appreciate it (7).MP4"
+    ],
+    "i somehow got to know about it": [
+      "i somehow got to know about it..mp4",
+      "i somehow got to know about it.mp4",
+      "somehow (2).MP4",
+      "somehow (3).MP4",
+      "somehow (4).MP4",
+      "somehow (5).MP4",
+      "somehow.MP4"
+    ],
+    "i was stopped by some one": [
+      "MVI_6504.MP4",
+      "MVI_6955.MP4",
+      "i was stopped by someone (2).mp4",
+      "i was stopped by someone.mp4",
+      "stopped (2).MP4",
+      "stopped (3).MP4",
+      "stopped.MP4"
+    ],
+    "it does not make any difference to me": [
+      "difference (2).MP4",
+      "difference (3).MP4",
+      "difference (4).MP4",
+      "difference (5).MP4",
+      "difference.MP4",
+      "it does not make any difference to me (2).mp4",
+      "it does not make any difference to me.mp4"
+    ],
+    "it was nice chatting with you": [
+      "MVI_6107.MP4",
+      "MVI_6398.MP4",
+      "MVI_6542.MP4",
+      "MVI_6724.MP4",
+      "MVI_6853.MP4",
+      "it was nice chatting with you (2).mp4",
+      "it was nice chatting with you.mp4"
+    ],
+    "let him take time": [
+      "let him take time (2).mp4",
+      "let him take time.mp4",
+      "time (2).MP4",
+      "time (3).MP4",
+      "time (4).MP4",
+      "time (5).MP4",
+      "time.MP4"
+    ],
+    "my name is xxxxxxxx": [
+      "my name is xxxxxxxx (1).MP4",
+      "my name is xxxxxxxx (2).MP4",
+      "my name is xxxxxxxx (3).MP4",
+      "my name is xxxxxxxx (4).MP4",
+      "my name is xxxxxxxx (5).MP4",
+      "my name is xxxxxxxx (6).mp4",
+      "my name is xxxxxxxx (7).mp4"
+    ],
+    "nice to meet you": [
+      "nice to meet you (1).MP4",
+      "nice to meet you (3).MP4",
+      "nice to meet you (4).MP4",
+      "nice to meet you (5).MP4",
+      "nice to meet you (6).MP4",
+      "nice to meet you (7).mp4",
+      "nice to meet you (8).mp4"
+    ],
+    "now onwards he will never hurt you": [
+      "never hurt (2).MP4",
+      "never hurt (3).MP4",
+      "never hurt (4).MP4",
+      "never hurt (5).MP4",
+      "never hurt.MP4",
+      "now onwards he will never hurt you.mp4"
+    ],
+    "pour some more water into the glass": [
+      "pour (2).MP4",
+      "pour (3).MP4",
+      "pour (4).MP4",
+      "pour (5).MP4",
+      "pour some more water into the glass (2).mp4",
+      "pour some more water into the glass.mp4",
+      "pour.MP4"
+    ],
+    "prepare the bed": [
+      "bed (2).MP4",
+      "bed (3).MP4",
+      "bed (4).MP4",
+      "bed (5).MP4",
+      "bed.MP4",
+      "prepare the bed (2).mp4",
+      "prepare the bed.mp4"
+    ],
+    "serve the food": [
+      "serve (2).MP4",
+      "serve (3).MP4",
+      "serve (4).MP4",
+      "serve (5).MP4",
+      "serve 1.MP4",
+      "serve food.MP4",
+      "serve the food (2).mp4",
+      "serve the food.mp4",
+      "serve.MP4"
+    ],
+    "shall we go outside": [
+      "MVI_6498.MP4",
+      "outside (2).MP4",
+      "outside (3).MP4",
+      "outside (4).MP4",
+      "outside.MP4",
+      "shall we go outside (2).mp4",
+      "shall we go outside.mp4"
+    ],
+    "speak softly": [
+      "softly (2).MP4",
+      "softly (3).MP4",
+      "softly (4).MP4",
+      "softly (5).MP4",
+      "softly 1.MP4",
+      "softly.MP4",
+      "speak softly (2).mp4",
+      "speak softly.mp4"
+    ],
+    "take care of yourself": [
+      "Take care (2).MP4",
+      "take care (3).MP4",
+      "take care (4).MP4",
+      "take care (5).MP4",
+      "take care of yourself (2).mp4",
+      "take care of yourself.mp4",
+      "take care.MP4"
+    ],
+    "tell me truth": [
+      "tell me truth (2).mp4",
+      "tell me truth.mp4",
+      "truth (2).MP4",
+      "truth (3).MP4",
+      "truth (4).MP4",
+      "truth.MP4"
+    ],
+    "thank you so much": [
+      "thank you so much (1).MP4",
+      "thank you so much (3).MP4",
+      "thank you so much (4).MP4",
+      "thank you so much (5).MP4",
+      "thank you so much (6).MP4",
+      "thank you so much (7).mp4",
+      "thank you so much (8).mp4"
+    ],
+    "that is so kind of you": [
+      "MVI_6106.MP4",
+      "MVI_6396.MP4",
+      "MVI_6540.MP4",
+      "MVI_6722.MP4",
+      "MVI_6850.MP4",
+      "that is so kind of you (2).mp4",
+      "that is so kind of you.mp4"
+    ],
+    "try to understand": [
+      "try to understand (2).mp4",
+      "try to understand.mp4",
+      "understand (2).MP4",
+      "understand (3).MP4",
+      "understand (4).MP4",
+      "understand (5).MP4",
+      "understand.MP4"
+    ],
+    "turn on light turn off light": [
+      "turn on (2).MP4",
+      "turn on (3).MP4",
+      "turn on (4).MP4",
+      "turn on (5).MP4",
+      "turn on light turn off light.mp4",
+      "turn on lightturn off light.mp4",
+      "turn on.MP4"
+    ],
+    "we are all with you": [
+      "MVI_6208.MP4",
+      "MVI_6506.MP4",
+      "MVI_6684.MP4",
+      "MVI_6957.MP4",
+      "all.MP4",
+      "we are all with you (2).mp4",
+      "we are all with you.mp4"
+    ],
+    "wear the shirt": [
+      "shirt (2).MP4",
+      "shirt (3).MP4",
+      "shirt (4).MP4",
+      "shirt (5).MP4",
+      "shirt.MP4",
+      "wear the shirt (2).mp4",
+      "wear the shirt.mp4"
+    ],
+    "what are you doing": [
+      "what are you doing (1).MP4",
+      "what are you doing (3).MP4",
+      "what are you doing (4).MP4",
+      "what are you doing (5).MP4",
+      "what are you doing (6).MP4",
+      "what are you doing (7).mp4",
+      "what are you doing (8).mp4"
+    ],
+    "what did you tell him": [
+      "MVI_6497.MP4",
+      "tell him (2).MP4",
+      "tell him (3).MP4",
+      "tell him (4).MP4",
+      "tell him.MP4",
+      "what did you tell him (2).mp4",
+      "what did you tell him.mp4"
+    ],
+    "what do you do": [
+      "what do you do (1).MP4",
+      "what do you do (3).MP4",
+      "what do you do (4).MP4",
+      "what do you do (5).MP4",
+      "what do you do (6).mp4",
+      "what do you do (7).mp4"
+    ],
+    "what do you think": [
+      "what do you think (1).MP4",
+      "what do you think (3).MP4",
+      "what do you think (4).MP4",
+      "what do you think (5).MP4",
+      "what do you think (6).MP4",
+      "what do you think (7).mp4",
+      "what do you think (8).mp4"
+    ],
+    "what do you want to become": [
+      "become (2).MP4",
+      "become (3).MP4",
+      "become (4).MP4",
+      "become (5).MP4",
+      "become.MP4",
+      "what do you want to become (2).mp4",
+      "what do you want to become.mp4"
+    ],
+    "what happened": [
+      "MVI_6495.MP4",
+      "happen.MP4",
+      "happened (2).MP4",
+      "happened (3).MP4",
+      "happened.MP4",
+      "what happened.mp4"
+    ],
+    "what have you planned for your career": [
+      "MVI_6499.MP4",
+      "what have you planned for your career (2).mp4",
+      "what have you planned for your career.mp4"
+    ],
+    "what is your phone number": [
+      "what is your phone number (1).MP4",
+      "what is your phone number (3).MP4",
+      "what is your phone number (4).MP4",
+      "what is your phone number (5).MP4",
+      "what is your phone number (6).MP4",
+      "what is your phone number (7).mp4",
+      "what is your phone number (8).mp4"
+    ],
+    "what you want": [
+      "what you want (1).MP4",
+      "what you want (3).MP4",
+      "what you want (4).MP4",
+      "what you want (5).MP4",
+      "what you want (6).MP4",
+      "what you want (7).mp4",
+      "what you want (8).mp4"
+    ],
+    "when will the train leave": [
+      "leave (2).MP4",
+      "leave (3).MP4",
+      "leave (4).MP4",
+      "leave (5).MP4",
+      "leave.MP4",
+      "when will the train leave (2).mp4",
+      "when will the train leave.mp4"
+    ],
+    "where are you from": [
+      "where are you from (1).MP4",
+      "where are you from (3).MP4",
+      "where are you from (4).MP4",
+      "where are you from (5).MP4",
+      "where are you from (6).mp4",
+      "where are you from (7).mp4"
+    ],
+    "which collegeschool are you from": [
+      "college school (2).MP4",
+      "college school (3).MP4",
+      "college school.MP4",
+      "school college (2).MP4",
+      "school college.MP4",
+      "which collegeschool are you from (2).mp4",
+      "which collegeschool are you from.mp4"
+    ],
+    "who are you": [
+      "who are you (1).MP4",
+      "who are you (3).MP4",
+      "who are you (4).MP4",
+      "who are you (5).MP4",
+      "who are you (6).MP4",
+      "who are you (7).mp4",
+      "who are you (8).mp4"
+    ],
+    "why are you angry": [
+      "angry (2).MP4",
+      "angry (3).MP4",
+      "angry (4).MP4",
+      "angry (5).MP4",
+      "angry.MP4",
+      "why are you angry (2).mp4",
+      "why are you angry.mp4"
+    ],
+    "why are you crying": [
+      "crying (2).MP4",
+      "crying (3).MP4",
+      "crying (4).MP4",
+      "crying (5).MP4",
+      "crying.MP4",
+      "why are you crying (2).mp4",
+      "why are you crying.mp4"
+    ],
+    "why are you disappointed": [
+      "disappointed (2).MP4",
+      "disappointed (3).MP4",
+      "disappointed (4).MP4",
+      "disappointed (5).MP4",
+      "disappointed.MP4",
+      "why are you disappointed (2).mp4",
+      "why are you disappointed.mp4"
+    ],
+    "you are bad": [
+      "bad (2).MP4",
+      "bad (3).MP4",
+      "bad (4).MP4",
+      "bad (5).MP4",
+      "bad 1.MP4",
+      "bad.MP4",
+      "you are bad (2).mp4",
+      "you are bad.mp4"
+    ],
+    "you are good": [
+      "good (2).MP4",
+      "good (3).MP4",
+      "good (4).MP4",
+      "good (5).MP4",
+      "good.MP4",
+      "you are good (2).mp4",
+      "you are good.mp4"
+    ],
+    "you are welcome": [
+      "welcome (2).MP4",
+      "welcome (3).MP4",
+      "welcome (4).MP4",
+      "welcome (5).MP4",
+      "welcome.MP4",
+      "you are welcome (2).mp4",
+      "you are welcome.mp4"
+    ],
+    "you can do it": [
+      "can do (2).MP4",
+      "can do (3).MP4",
+      "can do (4).MP4",
+      "can do (5).MP4",
+      "can do.MP4",
+      "you can do it (2).mp4",
+      "you can do it.mp4"
+    ],
+    "you do anything, i do not care": [
+      "care.MP4",
+      "donotcare.MP4",
+      "dont care (2).MP4",
+      "dont care.MP4",
+      "you do anything, i do not care (2).mp4",
+      "you do anything, i do not care.mp4"
+    ],
+    "you need a medicine, take this one": [
+      "medicine (2).MP4",
+      "medicine (3).MP4",
+      "medicine (4).MP4",
+      "medicine (5).MP4",
+      "medicine.MP4",
+      "you need a medicine, take this one..mp4",
+      "you need a medicine, take this one.mp4"
+    ]
+  },
+  "biswajit_sessions": {
+    "Are you Free Today": {
+      "sess_20241003": 12,
+      "sess_20241004": 14,
+      "sess_VID202410": 25
+    },
+    "Can you repeat that please": {
+      "sess_20241003": 11,
+      "sess_20241004": 14,
+      "sess_VID202410": 26
+    },
+    "Congratulations": {
+      "sess_20241003": 12,
+      "sess_20241004": 14,
+      "sess_VID202410": 24
+    },
+    "Help Me Please": {
+      "sess_20241003": 12,
+      "sess_20241004": 14,
+      "sess_VID202410": 25
+    },
+    "I am fine": {
+      "sess_20241003": 11,
+      "sess_20241004": 12,
+      "sess_VID202410": 25
+    },
+    "I love you": {
+      "sess_20241003": 12,
+      "sess_20241004": 14,
+      "sess_VID202410": 25
+    },
+    "Please come,Welcome": {
+      "sess_20241003": 12,
+      "sess_20241004": 14,
+      "sess_VID202410": 26
+    },
+    "Talk slower please": {
+      "sess_20241003": 12,
+      "sess_20241004": 14,
+      "sess_VID202410": 24
+    },
+    "Thank You": {
+      "sess_20241003": 10,
+      "sess_20241004": 14,
+      "sess_VID202410": 25
+    },
+    "What Happened": {
+      "sess_20241003": 12,
+      "sess_20241004": 14,
+      "sess_VID202410": 24
+    },
+    "What are you doing": {
+      "sess_20241003": 12,
+      "sess_20241004": 14,
+      "sess_VID202410": 24
+    },
+    "What do you do": {
+      "sess_20241003": 12,
+      "sess_20241004": 14,
+      "sess_VID202410": 25
+    },
+    "how are you": {
+      "sess_20241003": 12,
+      "sess_20241004": 14,
+      "sess_VID202410": 24
+    },
+    "no": {
+      "sess_20241003": 12,
+      "sess_20241004": 14,
+      "sess_VID202410": 24
+    },
+    "yes": {
+      "sess_20241003": 12,
+      "sess_20241004": 14,
+      "sess_VID202410": 24
+    }
+  }
+}

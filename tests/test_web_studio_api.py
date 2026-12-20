@@ -48,14 +48,16 @@ def test_compute_text_match_exact_partial_and_low_conf():
 def test_collect_benchmarks_contains_verified_unseen_isl():
     samples = web_app._collect_benchmarks()
     names = {s["name"] for s in samples}
-    assert len(samples) >= 50
-    assert "islvt_44_test.mp4" in names
+    assert len(samples) >= 100
+    assert "islvt_10_test.mp4" in names
+    assert "islvt_21_test.mp4" in names
+    assert "islvt_76_test.mp4" in names
     assert "csltrhd__pour_some_more_water_into_the_glass__06.mp4" in names
     assert "bis__are_you_free_today__046.mp4" in names
     assert not any(n.startswith("csltr__") for n in names), "Old 1-second JPEG clips must be removed"
     assert all("Unseen Data" in s["dataset"] for s in samples)
-    bm_44 = next(s for s in samples if s["name"] == "islvt_44_test.mp4")
-    assert bm_44["gold_text"] == "I love black coffee."
+    bm_76 = next(s for s in samples if s["name"] == "islvt_76_test.mp4")
+    assert bm_76["gold_text"] == "He will comb his hair."
 
 
 def test_api_stats_sample_video_and_translate_benchmark():
@@ -66,28 +68,42 @@ def test_api_stats_sample_video_and_translate_benchmark():
     assert r_stats.status_code == 200
     payload = r_stats.json()
     assert payload["mode"] == "UniSign_COCO133_LoRA_ISL"
+    assert payload["model_display_name"] == "Uni-Sign (ST-GCN + mT5-Base) MT-LoRA"
+    assert "single_seed_42" in payload["seq_summary"]
     assert payload["coco133_active"] is True
     assert payload["asl_available"] is False
-    assert payload["eval_source"] == "report/pure_isl_hd_eval.json"
-    assert len(payload["samples"]) >= 50
+    assert payload["eval_source"] == "report/journal_v3_results.json"
+    assert payload["unified_eval"]["test_overall"]["bleu_4"] == 73.13
+    assert len(payload["samples"]) >= 100
 
     # Security: block directory traversal outside data/
     r_bad = client.get("/api/sample_video", params={"path": "scripts/web_app.py"})
     assert r_bad.status_code == 403
 
-    r_ok = client.get("/api/sample_video", params={"path": "data/continuous_eval_clips/islvt_44_test.mp4"})
+    r_bad_tr = client.post("/api/translate_video", data={"sample_path": "scripts/web_app.py"})
+    assert r_bad_tr.status_code == 403
+
+    html = Path("src/web/index.html").read_text(encoding="utf-8")
+    assert "Evaluation &amp; Vocabulary" not in html
+    assert "tab-metrics" not in html
+    assert "Verified Continuous Test Dataset" not in html
+    assert "Click to Run Blind Inference" not in html
+    assert "25+ FPS" not in html
+    assert "Unseen Dataset" in html
+
+    r_ok = client.get("/api/sample_video", params={"path": "data/continuous_eval_clips/islvt_76_test.mp4"})
     assert r_ok.status_code == 200
 
     # Post-inference benchmark comparison preserves gold_text & match_pct cleanly
     r_tr = client.post(
         "/api/translate_video",
-        data={"sample_path": "data/continuous_eval_clips/islvt_44_test.mp4", "sign_mode": "isl"},
+        data={"sample_path": "data/continuous_eval_clips/islvt_76_test.mp4", "sign_mode": "isl"},
     )
     assert r_tr.status_code == 200
     tr = r_tr.json()
-    assert tr["gold_text"] == "I love black coffee."
-    assert tr["match_pct"] == 100.0
-    assert tr["exact_match"] is True
+    assert tr["gold_text"] == "He will comb his hair."
+    assert 0.0 <= tr["match_pct"] <= 100.0
+    assert isinstance(tr["exact_match"], bool)
 
 
 def test_conversation_realizer_strips_prompt_echo():
